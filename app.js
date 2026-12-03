@@ -1,133 +1,478 @@
 (function () {
+  "use strict";
+
+  var REGS = window.TRACKER_REGULATIONS || [];
+  var ENTRIES = (window.TRACKER_ENTRIES || []).slice().sort(function (a, b) {
+    return b.date.localeCompare(a.date) || (b.importance || 1) - (a.importance || 1);
+  });
+  var META = window.TRACKER_META || {};
+  var REG_BY_ID = {};
+  REGS.forEach(function (r) { REG_BY_ID[r.id] = r; });
+
+  var REGION_ORDER = ["europe", "asia", "americas", "intl"];
+  var STATUS_ORDER = ["inforce", "phased", "pending", "policy", "notenacted"];
+  var REGION_COLOR = { europe: "var(--europe)", asia: "var(--asia)", americas: "var(--americas)", intl: "var(--intl)" };
+  var REGION_SOFT = { europe: "var(--europe-soft)", asia: "var(--asia-soft)", americas: "var(--americas-soft)", intl: "var(--intl-soft)" };
+  var REGION_GRAD = {
+    europe: "linear-gradient(135deg,#1b2a8f,#3d5afe)",
+    asia: "linear-gradient(135deg,#7a1f2b,#e2513f)",
+    americas: "linear-gradient(135deg,#0b3f45,#0d9488)",
+    intl: "linear-gradient(135deg,#3b1a7a,#7c3aed)"
+  };
+  var STATUS_COLOR = { inforce: "var(--s-inforce)", phased: "var(--s-phased)", pending: "var(--s-pending)", policy: "var(--s-policy)", notenacted: "var(--s-notenacted)" };
+
   var T = {
     ko: {
       brand: "AI 규제 트래커",
-      heroTitle: "한국·EU AI 규제, 한눈에",
-      heroSub: "AI 법·가이드라인·집행 소식을 매주 한국어와 영어로 정리합니다.",
-      lastUpdated: "최종 업데이트",
-      deadlines: "다가오는 주요 일정",
-      search: "검색 (예: 과태료, GPAI, 투명성)",
-      all: "전체",
-      jur: { KR: "한국", EU: "EU", GLOBAL: "글로벌" },
-      cat: { law: "법령", guidance: "가이드라인", enforcement: "집행", education: "교육·리터러시" },
-      count: function (n) { return n + "건"; },
+      navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "업데이트",
+      eyebrow: "세계 AI 규제 현황", heroA: "전 세계 AI 규제를", heroB: "한눈에, 두 언어로",
+      lead: "EU, 한국, 일본, 중국, 미국 각 주 등 주요 AI 법과 정책의 의무, 시행 일정, 제재를 한국어와 영어로 정리합니다.",
+      ctaLaws: "규제 목록 보기", ctaTimeline: "타임라인 보기",
+      stLaws: "추적 중인 규제", stJur: "국가·지역", stInforce: "시행 중", stUpcoming: "다가오는 기한",
+      nextDeadline: "다음 주요 기한", daysLeft: "일 남음", upcoming: "다가오는 일정", seeAll: "전체 보기 →",
+      byRegion: "지역별 현황", byRegionSub: "지역을 눌러 해당 규제만 볼 수 있습니다.",
+      byStatus: "시행 상태", byStatusSub: "추적 중인 규제의 현재 단계",
+      latest: "최신 업데이트", latestSub: "최근 변화부터 순서대로",
+      featured: "주요 규제", featuredSub: "지금 가장 많이 묻는 법들",
+      regions: { europe: "유럽", asia: "아시아·태평양", americas: "미주", intl: "국제" },
+      regLbl: "개 규제",
+      status: { inforce: "시행 중", phased: "단계적 시행", pending: "계류·미발효", policy: "정책·행정명령", notenacted: "법 없음" },
+      lawsTitle: "AI 규제 목록", lawsSub: "국가·지역별 AI 법과 정책. 카드를 눌러 의무, 일정, 제재를 자세히 볼 수 있습니다.",
+      search: "검색 (예: 딥페이크, 고위험, 투명성)", searchUpd: "업데이트 검색",
+      fRegion: "지역", fStatus: "상태", fType: "유형", all: "전체",
+      nLaws: function (n) { return n + "개 규제"; }, nItems: function (n) { return n + "건"; },
       empty: "조건에 맞는 항목이 없습니다.",
-      source: "출처",
+      inForce: "시행", enacted: "제정·채택", next: "다음 일정",
+      back: "← 규제 목록", overview: "개요", scope: "적용 대상", obligations: "주요 의무", penalties: "제재·집행",
+      timeline: "주요 일정", latestStatus: "최신 동향", related: "관련 업데이트", sources: "출처",
+      jur: "관할", type: "유형", authority: "주관기관", official: "공식 명칭",
+      today: "오늘", prev: "이전 규제", nextLaw: "다음 규제",
+      tlTitle: "AI 규제 타임라인", tlSub: "모든 규제의 주요 일정을 시간순으로 모았습니다. 점선은 앞으로 다가올 일정입니다.",
+      updTitle: "업데이트", updSub: "AI 규제 관련 최신 소식을 정리합니다.",
+      cat: { law: "법령", guidance: "가이드라인", enforcement: "집행", policy: "정책" },
+      viewLaw: "규제 상세 →", source: "출처",
       dLeft: function (d) { return d > 0 ? "D-" + d : d === 0 ? "D-day" : "지남"; },
-      footer: "요약은 원문을 바탕으로 직접 작성했으며 법률 자문이 아닙니다. 정확한 내용은 출처를 확인하세요."
+      footer: "요약은 각 출처를 바탕으로 직접 작성했으며 법률 자문이 아닙니다. 정확한 내용은 원문과 출처를 확인하세요. 상태가 '확정 전'인 일정은 바뀔 수 있습니다.",
+      lastUpdated: "최종 업데이트", notFound: "해당 규제를 찾을 수 없습니다."
     },
     en: {
       brand: "AI Regulation Tracker",
-      heroTitle: "Korea & EU AI regulation at a glance",
-      heroSub: "Weekly updates on AI laws, guidance and enforcement, in Korean and English.",
-      lastUpdated: "Last updated",
-      deadlines: "Upcoming key dates",
-      search: "Search (e.g. fines, GPAI, transparency)",
-      all: "All",
-      jur: { KR: "Korea", EU: "EU", GLOBAL: "Global" },
-      cat: { law: "Law", guidance: "Guidance", enforcement: "Enforcement", education: "Education & literacy" },
-      count: function (n) { return n + (n === 1 ? " item" : " items"); },
-      empty: "No items match these filters.",
-      source: "Source",
+      navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "Updates",
+      eyebrow: "Global AI rules", heroA: "Every major AI law,", heroB: "one clear view",
+      lead: "Obligations, deadlines and penalties for the AI laws and policies that matter — the EU, Korea, Japan, China, US states and more — in English and Korean.",
+      ctaLaws: "Browse laws", ctaTimeline: "See timeline",
+      stLaws: "Laws tracked", stJur: "Jurisdictions", stInforce: "In force", stUpcoming: "Upcoming deadlines",
+      nextDeadline: "Next key deadline", daysLeft: "days left", upcoming: "Upcoming dates", seeAll: "See all →",
+      byRegion: "By region", byRegionSub: "Pick a region to filter the list.",
+      byStatus: "Where things stand", byStatusSub: "Current stage of every law we track",
+      latest: "Latest updates", latestSub: "Most recent first",
+      featured: "Key laws", featuredSub: "The ones people ask about most",
+      regions: { europe: "Europe", asia: "Asia-Pacific", americas: "Americas", intl: "International" },
+      regLbl: " laws",
+      status: { inforce: "In force", phased: "Phasing in", pending: "Pending", policy: "Policy / EO", notenacted: "No law" },
+      lawsTitle: "AI laws and policies", lawsSub: "AI rules by country and region. Open a card for obligations, deadlines and penalties.",
+      search: "Search (e.g. deepfake, high-risk, transparency)", searchUpd: "Search updates",
+      fRegion: "Region", fStatus: "Status", fType: "Type", all: "All",
+      nLaws: function (n) { return n + (n === 1 ? " law" : " laws"); }, nItems: function (n) { return n + (n === 1 ? " item" : " items"); },
+      empty: "Nothing matches these filters.",
+      inForce: "In force", enacted: "Adopted", next: "Next date",
+      back: "← All laws", overview: "Overview", scope: "Who it applies to", obligations: "Key obligations", penalties: "Penalties & enforcement",
+      timeline: "Timeline", latestStatus: "Latest", related: "Related updates", sources: "Sources",
+      jur: "Jurisdiction", type: "Type", authority: "Authority", official: "Official name",
+      today: "Today", prev: "Previous", nextLaw: "Next",
+      tlTitle: "AI regulation timeline", tlSub: "Every key date across all tracked laws, in order. Dashed rows are still ahead.",
+      updTitle: "Updates", updSub: "The latest AI regulation news, summarised.",
+      cat: { law: "Law", guidance: "Guidance", enforcement: "Enforcement", policy: "Policy" },
+      viewLaw: "Law details →", source: "Source",
       dLeft: function (d) { return d > 0 ? d + " days" : d === 0 ? "Today" : "Passed"; },
-      footer: "Summaries are written from the original sources and are not legal advice. Check the source for exact wording."
+      footer: "Summaries are written from the cited sources and are not legal advice. Check the original text. Dates marked as not yet confirmed may change.",
+      lastUpdated: "Last updated", notFound: "We couldn't find that law."
     }
   };
 
-  var entries = (window.TRACKER_ENTRIES || []).slice().sort(function (a, b) {
-    return b.date.localeCompare(a.date) || b.importance - a.importance;
-  });
-  var meta = window.TRACKER_META || {};
-  var state = { lang: "ko", jur: "all", cat: "all", q: "" };
-
+  var MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var lang = "ko";
   try {
     var saved = localStorage.getItem("tracker-lang");
-    if (saved === "ko" || saved === "en") state.lang = saved;
-    else if ((navigator.language || "").indexOf("ko") !== 0) state.lang = "en";
+    if (saved === "ko" || saved === "en") lang = saved;
+    else if ((navigator.language || "").indexOf("ko") !== 0) lang = "en";
   } catch (e) {}
 
+  var state = {
+    laws: { region: "all", status: "all", q: "" },
+    upd: { region: "all", cat: "all", q: "" },
+    tl: { region: "all" }
+  };
+
+  /* ---------- helpers ---------- */
+  function t() { return T[lang]; }
+  function L(o) { return o ? (o[lang] != null ? o[lang] : o.en) : ""; }
   function $(id) { return document.getElementById(id); }
   function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
-
-  function chips(el, key, values, labels) {
-    var t = T[state.lang];
-    var html = '<button class="chip' + (state[key] === "all" ? " on" : "") + '" data-v="all">' + t.all + "</button>";
+  function todayStr() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function today() { var d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+  function toDate(s) {
+    var p = String(s).split("-");
+    return new Date(+p[0], p[1] ? +p[1] - 1 : 0, p[2] ? +p[2] : 1);
+  }
+  function sortKey(s) { var p = String(s).split("-"); return p[0] + "-" + (p[1] || "00") + "-" + (p[2] || "00"); }
+  function daysUntil(s) { return Math.round((toDate(s) - today()) / 86400000); }
+  function isFuture(s) {
+    var p = String(s).split("-");
+    if (p.length === 3) return daysUntil(s) > 0;
+    var now = today();
+    if (p.length === 2) return +p[0] > now.getFullYear() || (+p[0] === now.getFullYear() && +p[1] - 1 > now.getMonth());
+    return +p[0] > now.getFullYear();
+  }
+  function fmt(s) {
+    if (!s) return "—";
+    var p = String(s).split("-");
+    if (lang === "ko") {
+      return p[0] + "년" + (p[1] ? " " + (+p[1]) + "월" : "") + (p[2] ? " " + (+p[2]) + "일" : "");
+    }
+    return (p[2] ? (+p[2]) + " " : "") + (p[1] ? MONTHS_EN[+p[1] - 1] + " " : "") + p[0];
+  }
+  function pill(status) { return '<span class="pill ' + status + '">' + esc(t().status[status]) + "</span>"; }
+  function regionTag(r) {
+    return '<span class="rtag" style="color:' + REGION_COLOR[r] + ";background:" + REGION_SOFT[r] + '">' + esc(t().regions[r]) + "</span>";
+  }
+  function searchBox(id, ph, val) {
+    return '<div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>' +
+      '<input type="search" id="' + id + '" autocomplete="off" placeholder="' + esc(ph) + '" value="' + esc(val) + '"></div>';
+  }
+  function chipRow(label, key, values, labels, current) {
+    var h = '<div class="chips" data-key="' + key + '"><span class="lbl">' + esc(label) + "</span>";
+    h += '<button class="chip' + (current === "all" ? " on" : "") + '" data-v="all">' + esc(t().all) + "</button>";
     values.forEach(function (v) {
-      html += '<button class="chip' + (state[key] === v ? " on" : "") + '" data-v="' + v + '">' + esc(labels[v] || v) + "</button>";
+      h += '<button class="chip' + (current === v ? " on" : "") + '" data-v="' + v + '">' + esc(labels[v]) + "</button>";
     });
-    el.innerHTML = html;
-    el.onclick = function (ev) {
-      var b = ev.target.closest(".chip");
-      if (!b) return;
-      state[key] = b.getAttribute("data-v");
-      render();
-    };
+    return h + "</div>";
+  }
+  function upcomingDeadlines() {
+    return (META.deadlines || []).filter(function (d) { return daysUntil(d.date) >= 0; })
+      .sort(function (a, b) { return a.date.localeCompare(b.date); });
+  }
+  function lawCard(r) {
+    var key = r.nextDate && daysUntil(r.nextDate.date) >= 0
+      ? '<span>' + esc(t().next) + ' <b>' + fmt(r.nextDate.date) + "</b></span>"
+      : r.inForce ? '<span>' + esc(t().inForce) + ' <b>' + fmt(r.inForce) + "</b></span>"
+      : r.enacted ? '<span>' + esc(t().enacted) + ' <b>' + fmt(r.enacted) + "</b></span>" : "<span></span>";
+    return '<a class="card law fade" href="#/law/' + r.id + '">' +
+      '<span class="bar" style="background:' + REGION_COLOR[r.region] + '"></span>' +
+      '<div class="top"><span class="jur"><span class="flag">' + r.flag + "</span>" + esc(L(r.jurisdiction)) + "</span>" + pill(r.status) + "</div>" +
+      "<h3>" + esc(L(r.name)) + "</h3><p>" + esc(L(r.summary)) + "</p>" +
+      '<div class="meta">' + key + "<span>" + esc(L(r.type)) + "</span></div></a>";
+  }
+  function updCard(e) {
+    var r = e.reg && REG_BY_ID[e.reg];
+    var region = e.region || (r && r.region) || "intl";
+    var d = toDate(e.date);
+    var sub = lang === "ko" ? ["일", "월", "화", "수", "목", "금", "토"][d.getDay()] + "요일" : d.toLocaleDateString("en-GB", { weekday: "long" });
+    return '<article class="card upd fade"><div class="date">' + fmt(e.date) + "<small>" + sub + "</small></div><div>" +
+      "<h3>" + (r ? '<span class="flag">' + r.flag + "</span> " : "") + esc(L(e.title)) + "</h3>" +
+      "<p>" + esc(L(e.summary)) + "</p>" +
+      '<div class="row">' + regionTag(region) +
+      '<span class="rtag" style="background:var(--bg);color:var(--ink-2)">' + esc(t().cat[e.category] || e.category) + "</span>" +
+      '<span class="imp" title="importance">' + "●".repeat(e.importance || 1) + "</span>" +
+      (r ? '<a href="#/law/' + r.id + '">' + esc(t().viewLaw) + "</a>" : "") +
+      (e.source ? '<a href="' + esc(e.source.url) + '" target="_blank" rel="noopener">' + esc(t().source) + ": " + esc(e.source.name) + " ↗</a>" : "") +
+      "</div></div></article>";
+  }
+  function bindChips(scope, st, rerender) {
+    scope.querySelectorAll(".chips").forEach(function (row) {
+      row.addEventListener("click", function (ev) {
+        var b = ev.target.closest(".chip");
+        if (!b) return;
+        st[row.getAttribute("data-key")] = b.getAttribute("data-v");
+        rerender();
+      });
+    });
   }
 
-  function renderDeadlines() {
-    var t = T[state.lang];
-    var list = (meta.deadlines || []).slice().sort(function (a, b) { return a.date.localeCompare(b.date); });
-    $("deadlines-section").style.display = list.length ? "" : "none";
-    var today = new Date(); today.setHours(0, 0, 0, 0);
-    $("deadlines").innerHTML = list.map(function (d) {
-      var diff = Math.round((new Date(d.date + "T00:00:00") - today) / 86400000);
-      return '<li><span class="days">' + t.dLeft(diff) + "</span><span>" + esc(d.date) + " · " +
-        esc(d.label[state.lang]) + "</span></li>";
-    }).join("");
+  /* ---------- pages ---------- */
+  function pageHome() {
+    var tt = t();
+    var jurs = {};
+    REGS.forEach(function (r) { jurs[L(r.jurisdiction).split(" (")[0]] = 1; });
+    var inforce = REGS.filter(function (r) { return r.status === "inforce" || r.status === "phased"; }).length;
+    var ups = upcomingDeadlines();
+    var nx = ups[0];
+
+    var h = '<section class="hero"><div class="wrap">' +
+      '<span class="eyebrow"><span class="pulse"></span>' + esc(tt.eyebrow) + "</span>" +
+      "<h1>" + esc(tt.heroA) + "<br><em>" + esc(tt.heroB) + "</em></h1>" +
+      '<p class="lead">' + esc(tt.lead) + "</p>" +
+      '<div class="cta"><a class="btn primary" href="#/laws">' + esc(tt.ctaLaws) + ' →</a><a class="btn ghost" href="#/timeline">' + esc(tt.ctaTimeline) + "</a></div>" +
+      '<div class="stats">' +
+      '<div class="stat"><b>' + REGS.length + "</b><span>" + esc(tt.stLaws) + "</span></div>" +
+      '<div class="stat"><b>' + Object.keys(jurs).length + "</b><span>" + esc(tt.stJur) + "</span></div>" +
+      '<div class="stat"><b>' + inforce + "</b><span>" + esc(tt.stInforce) + "</span></div>" +
+      '<div class="stat"><b>' + ups.length + "</b><span>" + esc(tt.stUpcoming) + "</span></div>" +
+      "</div></div></section>";
+
+    h += '<div class="wrap">';
+    if (nx) {
+      var nr = REG_BY_ID[nx.reg];
+      h += '<section class="block"><div class="dl-wrap">' +
+        '<div class="card dl-hero"><div class="k">' + esc(tt.nextDeadline) + '</div><div class="big">' + daysUntil(nx.date) + "<small>" + esc(tt.daysLeft) + "</small></div>" +
+        "<h3>" + (nr ? nr.flag + " " : "") + esc(L(nx.label)) + "</h3><div>" + fmt(nx.date) + "</div>" +
+        (nr ? '<p><a href="#/law/' + nr.id + '">' + esc(tt.viewLaw) + "</a></p>" : "") + "</div>" +
+        '<div class="card dl-list"><div class="sec-head" style="padding:10px 14px 0;margin:0"><h2 style="font-size:18px">' + esc(tt.upcoming) + '</h2><a href="#/timeline">' + esc(tt.seeAll) + "</a></div>";
+      ups.slice(0, 6).forEach(function (d) {
+        var r = REG_BY_ID[d.reg];
+        h += '<a class="dl-row" href="' + (r ? "#/law/" + r.id : "#/timeline") + '"><span class="dl-days">' + esc(tt.dLeft(daysUntil(d.date))) + "</span>" +
+          '<span><div class="t">' + esc(L(d.label)) + '</div><div class="d">' + fmt(d.date) + "</div></span>" +
+          '<span class="flag">' + (r ? r.flag : "") + "</span></a>";
+      });
+      h += "</div></div></section>";
+    }
+
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.byRegion) + "</h2><p>" + esc(tt.byRegionSub) + '</p></div></div><div class="regions">';
+    REGION_ORDER.forEach(function (rg) {
+      var list = REGS.filter(function (r) { return r.region === rg; });
+      var flags = [];
+      list.forEach(function (r) { if (flags.indexOf(r.flag) < 0) flags.push(r.flag); });
+      h += '<a class="card region" href="#/laws?region=' + rg + '"><span class="bar" style="background:' + REGION_COLOR[rg] + '"></span>' +
+        '<div class="lbl">' + esc(tt.regions[rg]) + '</div><div class="n" style="color:' + REGION_COLOR[rg] + '">' + list.length +
+        '<span class="lbl" style="font-size:14px;font-weight:600"> ' + esc(tt.regLbl.trim()) + "</span></div>" +
+        '<div class="flags">' + flags.join(" ") + "</div></a>";
+    });
+    h += "</div></section>";
+
+    h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0"><div><h2 style="font-size:20px">' + esc(tt.byStatus) + "</h2><p>" + esc(tt.byStatusSub) + '</p></div></div><div class="statusbar">';
+    var leg = '<div class="legend">';
+    STATUS_ORDER.forEach(function (s) {
+      var n = REGS.filter(function (r) { return r.status === s; }).length;
+      if (!n) return;
+      h += '<span title="' + esc(tt.status[s]) + '" style="flex:' + n + ";background:" + STATUS_COLOR[s] + '"></span>';
+      leg += '<span><i style="background:' + STATUS_COLOR[s] + '"></i>' + esc(tt.status[s]) + " <b>" + n + "</b></span>";
+    });
+    h += "</div>" + leg + "</div></div></section>";
+
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.featured) + "</h2><p>" + esc(tt.featuredSub) + '</p></div><a href="#/laws">' + esc(tt.seeAll) + '</a></div><div class="grid">';
+    ["eu-ai-act", "kr-ai-basic-act", "jp-ai-promotion-act", "cn-ai-labeling", "us-ca-sb53", "vn-ai-law"].forEach(function (id) {
+      if (REG_BY_ID[id]) h += lawCard(REG_BY_ID[id]);
+    });
+    h += "</div></section>";
+
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.latest) + "</h2><p>" + esc(tt.latestSub) + '</p></div><a href="#/updates">' + esc(tt.seeAll) + '</a></div><div class="feed">';
+    ENTRIES.slice(0, 5).forEach(function (e) { h += updCard(e); });
+    h += "</div></section></div>";
+    return h;
   }
 
-  function render() {
-    var t = T[state.lang];
-    document.documentElement.lang = state.lang;
+  function pageLaws(params) {
+    var tt = t(), st = state.laws;
+    if (params.region) { st.region = params.region; }
+    var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.lawsTitle) + "</h1><p>" + esc(tt.lawsSub) + "</p></div></section>" +
+      '<div class="wrap"><div class="filters">' + searchBox("q-laws", tt.search, st.q) +
+      chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) +
+      chipRow(tt.fStatus, "status", STATUS_ORDER, tt.status, st.status) +
+      '</div><p class="count" id="laws-count"></p><div class="grid" id="laws-grid"></div></div>';
+    return { html: h, after: function () {
+      var q = $("q-laws");
+      function draw() {
+        var s = st.q.trim().toLowerCase();
+        var list = REGS.filter(function (r) {
+          if (st.region !== "all" && r.region !== st.region) return false;
+          if (st.status !== "all" && r.status !== st.status) return false;
+          if (!s) return true;
+          var hay = [r.name.ko, r.name.en, r.summary.ko, r.summary.en, r.jurisdiction.ko, r.jurisdiction.en, r.official || "",
+            (r.obligations.ko || []).join(" "), (r.obligations.en || []).join(" ")].join(" ").toLowerCase();
+          return hay.indexOf(s) !== -1;
+        });
+        $("laws-count").textContent = tt.nLaws(list.length);
+        $("laws-grid").innerHTML = list.length ? list.map(lawCard).join("") : '<p class="empty">' + esc(tt.empty) + "</p>";
+        document.querySelectorAll(".chips").forEach(function (row) {
+          var key = row.getAttribute("data-key");
+          row.querySelectorAll(".chip").forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-v") === st[key]); });
+        });
+      }
+      q.addEventListener("input", function () { st.q = q.value; draw(); });
+      bindChips(document, st, draw);
+      draw();
+    } };
+  }
+
+  function pageLaw(id) {
+    var tt = t(), r = REG_BY_ID[id];
+    if (!r) return '<div class="wrap"><p class="empty">' + esc(tt.notFound) + ' <a href="#/laws">' + esc(tt.back) + "</a></p></div>";
+    var idx = REGS.indexOf(r), prev = REGS[(idx - 1 + REGS.length) % REGS.length], next = REGS[(idx + 1) % REGS.length];
+    var color = REGION_COLOR[r.region];
+
+    var h = '<section class="law-hero" style="background:' + REGION_GRAD[r.region] + '"><div class="wrap">' +
+      '<a class="crumb" href="#/laws">' + esc(tt.back) + "</a>" +
+      '<div class="bigflag">' + r.flag + "</div><h1>" + esc(L(r.name)) + "</h1>" +
+      (r.official ? '<div class="official">' + esc(r.official) + "</div>" : "") +
+      '<div class="tags">' + pill(r.status) + '<span class="tag">' + esc(L(r.jurisdiction)) + '</span><span class="tag">' + esc(L(r.type)) + '</span><span class="tag">' + esc(tt.regions[r.region]) + "</span></div>" +
+      "</div></section>";
+
+    h += '<div class="wrap"><div class="detail"><article class="article">';
+    var n = 0;
+    function sec(title, body) { n++; return '<section><h2><span class="num">' + String(n).padStart(2, "0") + "</span>" + esc(title) + "</h2>" + body + "</section>"; }
+
+    h += sec(tt.overview, '<p class="lede">' + esc(L(r.summary)) + "</p>");
+    h += sec(tt.scope, "<p>" + esc(L(r.scope)) + "</p>");
+    var ob = (r.obligations[lang] || r.obligations.en || []);
+    h += sec(tt.obligations, '<ol class="oblig">' + ob.map(function (o, i) {
+      return '<li><b style="background:' + color + '">' + (i + 1) + "</b><span>" + esc(o) + "</span></li>";
+    }).join("") + "</ol>");
+    h += sec(tt.penalties, '<div class="callout warn"><p>' + esc(L(r.penalties)) + "</p></div>");
+
+    var tl = (r.timeline || []).slice().sort(function (a, b) { return sortKey(a.date).localeCompare(sortKey(b.date)); });
+    var tlh = '<ol class="tl">', todayPlaced = false;
+    tl.forEach(function (ev) {
+      var fut = isFuture(ev.date);
+      if (fut && !todayPlaced) { tlh += '<li class="today"><div class="when">' + fmt(todayStr()) + '</div><div class="what">' + esc(tt.today) + "</div></li>"; todayPlaced = true; }
+      tlh += '<li class="' + (fut ? "future" : "past") + '"><div class="when">' + fmt(ev.date) + (fut && ev.date.length === 10 ? " · " + esc(tt.dLeft(daysUntil(ev.date))) : "") + '</div><div class="what">' + esc(ev[lang] || ev.en) + "</div></li>";
+    });
+    if (!todayPlaced) tlh += '<li class="today"><div class="when">' + fmt(todayStr()) + '</div><div class="what">' + esc(tt.today) + "</div></li>";
+    h += sec(tt.timeline, tlh + "</ol>");
+
+    if (r.latest) h += sec(tt.latestStatus, '<div class="callout" style="border-left-color:' + color + '"><p>' + esc(L(r.latest)) + "</p></div>");
+
+    var rel = ENTRIES.filter(function (e) { return e.reg === r.id; });
+    if (rel.length) h += sec(tt.related, '<div class="feed">' + rel.map(updCard).join("") + "</div>");
+
+    h += sec(tt.sources, '<ul class="sources">' + (r.sources || []).map(function (s) {
+      return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener"><span>' + esc(s.name) + "</span><span>↗</span></a></li>";
+    }).join("") + "</ul>");
+
+    h += '<div class="pager"><a class="card" href="#/law/' + prev.id + '"><span>← ' + esc(tt.prev) + "</span><div>" + prev.flag + " " + esc(L(prev.name)) + "</div></a>" +
+      '<a class="card next" href="#/law/' + next.id + '"><span>' + esc(tt.nextLaw) + " →</span><div>" + next.flag + " " + esc(L(next.name)) + "</div></a></div>";
+    h += "</article>";
+
+    // facts sidebar
+    h += '<aside class="card facts">';
+    if (r.nextDate && daysUntil(r.nextDate.date) >= 0) {
+      h += '<div class="count-box"><b>' + esc(tt.dLeft(daysUntil(r.nextDate.date))) + "</b><span>" + esc(L(r.nextDate.label)) + "<br>" + fmt(r.nextDate.date) + "</span></div>";
+    }
+    h += "<dl>" +
+      "<dt>" + esc(tt.jur) + "</dt><dd>" + r.flag + " " + esc(L(r.jurisdiction)) + "</dd>" +
+      "<dt>" + esc(tt.type) + "</dt><dd>" + esc(L(r.type)) + "</dd>" +
+      (r.official ? "<dt>" + esc(tt.official) + "</dt><dd>" + esc(r.official) + "</dd>" : "") +
+      "<dt>" + esc(tt.authority) + "</dt><dd>" + esc(L(r.authority)) + "</dd>" +
+      (r.enacted ? "<dt>" + esc(tt.enacted) + "</dt><dd>" + fmt(r.enacted) + "</dd>" : "") +
+      (r.inForce ? "<dt>" + esc(tt.inForce) + "</dt><dd>" + fmt(r.inForce) + "</dd>" : "") +
+      "<dt>" + esc(tt.fStatus) + "</dt><dd>" + pill(r.status) + "</dd>" +
+      "</dl><div style='height:14px'></div></aside>";
+    h += "</div></div>";
+    return h;
+  }
+
+  function pageTimeline() {
+    var tt = t(), st = state.tl;
+    var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.tlTitle) + "</h1><p>" + esc(tt.tlSub) + "</p></div></section>" +
+      '<div class="wrap"><div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div><div id="tl-body"></div></div>';
+    return { html: h, after: function () {
+      function draw() {
+        var evs = [];
+        REGS.forEach(function (r) {
+          if (st.region !== "all" && r.region !== st.region) return;
+          (r.timeline || []).forEach(function (ev) { evs.push({ date: ev.date, text: ev[lang] || ev.en, r: r }); });
+        });
+        evs.sort(function (a, b) { return sortKey(a.date).localeCompare(sortKey(b.date)); });
+        var out = "", year = null, open = false, todayPlaced = false;
+        evs.forEach(function (ev) {
+          var y = ev.date.slice(0, 4), fut = isFuture(ev.date);
+          if (fut && !todayPlaced) {
+            if (open) { out += "</ul>"; open = false; }
+            out += '<div class="today-line" id="today">' + esc(tt.today) + " · " + fmt(todayStr()) + "</div>";
+            todayPlaced = true;
+          }
+          if (y !== year) {
+            if (open) { out += "</ul>"; open = false; }
+            out += '<div class="year"><h2>' + y + "</h2></div>";
+            year = y;
+          }
+          if (!open) { out += "<ul class='tl-big'>"; open = true; }
+          out += '<li class="' + (fut ? "future" : "past") + '"><a href="#/law/' + ev.r.id + '"><span class="when">' + fmt(ev.date) + '</span><span class="flag">' + ev.r.flag +
+            '</span><span class="w">' + esc(ev.text) + "<small>" + esc(L(ev.r.name)) + "</small></span>" + pill(ev.r.status) + "</a></li>";
+        });
+        if (open) out += "</ul>";
+        $("tl-body").innerHTML = out || '<p class="empty">' + esc(tt.empty) + "</p>";
+        document.querySelectorAll(".chips .chip").forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-v") === st.region); });
+      }
+      bindChips(document, st, draw);
+      draw();
+    } };
+  }
+
+  function pageUpdates() {
+    var tt = t(), st = state.upd;
+    var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.updTitle) + "</h1><p>" + esc(tt.updSub) + "</p></div></section>" +
+      '<div class="wrap"><div class="filters">' + searchBox("q-upd", tt.searchUpd, st.q) +
+      chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) +
+      chipRow(tt.fType, "cat", ["law", "guidance", "enforcement", "policy"], tt.cat, st.cat) +
+      '</div><p class="count" id="upd-count"></p><div class="feed" id="upd-list"></div></div>';
+    return { html: h, after: function () {
+      var q = $("q-upd");
+      function draw() {
+        var s = st.q.trim().toLowerCase();
+        var list = ENTRIES.filter(function (e) {
+          var r = e.reg && REG_BY_ID[e.reg];
+          var region = e.region || (r && r.region);
+          if (st.region !== "all" && region !== st.region) return false;
+          if (st.cat !== "all" && e.category !== st.cat) return false;
+          if (!s) return true;
+          return [e.title.ko, e.title.en, e.summary.ko, e.summary.en, e.source ? e.source.name : ""].join(" ").toLowerCase().indexOf(s) !== -1;
+        });
+        $("upd-count").textContent = tt.nItems(list.length);
+        $("upd-list").innerHTML = list.length ? list.map(updCard).join("") : '<p class="empty">' + esc(tt.empty) + "</p>";
+        document.querySelectorAll(".chips").forEach(function (row) {
+          var key = row.getAttribute("data-key");
+          row.querySelectorAll(".chip").forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-v") === st[key]); });
+        });
+      }
+      q.addEventListener("input", function () { st.q = q.value; draw(); });
+      bindChips(document, st, draw);
+      draw();
+    } };
+  }
+
+  /* ---------- router ---------- */
+  function parseHash() {
+    var raw = (location.hash || "#/").slice(1);
+    var parts = raw.split("?"), path = parts[0] || "/", params = {};
+    (parts[1] || "").split("&").forEach(function (kv) { if (!kv) return; var p = kv.split("="); params[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || ""); });
+    return { path: path, params: params };
+  }
+
+  function render(keepScroll) {
+    var tt = t(), route = parseHash(), app = $("app"), out, name = "home";
+    document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      var v = t[el.getAttribute("data-i18n")];
+      var v = tt[el.getAttribute("data-i18n")];
       if (typeof v === "string") el.textContent = v;
     });
-    document.querySelectorAll(".lang button").forEach(function (b) {
-      b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
-    });
-    $("search").placeholder = t.search;
-    $("last-updated").textContent = meta.lastUpdated || "";
+    document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-lang") === lang); });
+    $("foot-updated").textContent = fmt(META.lastUpdated);
 
-    chips($("jur-chips"), "jur", ["KR", "EU", "GLOBAL"], t.jur);
-    chips($("cat-chips"), "cat", ["law", "guidance", "enforcement", "education"], t.cat);
-    renderDeadlines();
+    var m;
+    if (route.path === "/laws") { out = pageLaws(route.params); name = "laws"; }
+    else if ((m = route.path.match(/^\/law\/(.+)$/))) { out = pageLaw(m[1]); name = "laws"; var rr = REG_BY_ID[m[1]]; document.title = (rr ? L(rr.name) + " · " : "") + tt.brand; }
+    else if (route.path === "/timeline") { out = pageTimeline(); name = "timeline"; }
+    else if (route.path === "/updates") { out = pageUpdates(); name = "updates"; }
+    else { out = pageHome(); }
+    if (name !== "laws" || !m) document.title = tt.brand + " · AI Regulation Tracker";
 
-    var q = state.q.trim().toLowerCase();
-    var shown = entries.filter(function (e) {
-      if (state.jur !== "all" && e.jurisdiction !== state.jur) return false;
-      if (state.cat !== "all" && e.category !== state.cat) return false;
-      if (!q) return true;
-      var hay = [e.title.ko, e.title.en, e.summary.ko, e.summary.en, e.source.name].join(" ").toLowerCase();
-      return hay.indexOf(q) !== -1;
-    });
-
-    $("count").textContent = t.count(shown.length);
-    $("list").innerHTML = shown.length ? shown.map(function (e) {
-      return '<article class="card">' +
-        '<div class="meta"><span class="tag ' + e.jurisdiction + '">' + esc(t.jur[e.jurisdiction] || e.jurisdiction) + "</span>" +
-        '<span class="tag cat">' + esc(t.cat[e.category] || e.category) + "</span>" +
-        "<span>" + esc(e.date) + "</span>" +
-        '<span class="imp" title="importance">' + "●".repeat(e.importance || 1) + "</span></div>" +
-        "<h3>" + esc(e.title[state.lang]) + "</h3>" +
-        "<p>" + esc(e.summary[state.lang]) + "</p>" +
-        '<a href="' + esc(e.source.url) + '" target="_blank" rel="noopener">' + t.source + ": " + esc(e.source.name) + " ↗</a>" +
-        "</article>";
-    }).join("") : '<p class="empty">' + t.empty + "</p>";
+    document.querySelectorAll("#nav-links a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-route") === name); });
+    if (typeof out === "string") { app.innerHTML = '<div class="fade">' + out + "</div>"; }
+    else { app.innerHTML = '<div class="fade">' + out.html + "</div>"; out.after(); }
+    if (!keepScroll) window.scrollTo(0, 0);
   }
 
   document.querySelectorAll(".lang button").forEach(function (b) {
     b.addEventListener("click", function () {
-      state.lang = b.getAttribute("data-lang");
-      try { localStorage.setItem("tracker-lang", state.lang); } catch (e) {}
-      render();
+      lang = b.getAttribute("data-lang");
+      try { localStorage.setItem("tracker-lang", lang); } catch (e) {}
+      render(true);
     });
   });
-  $("search").addEventListener("input", function (ev) { state.q = ev.target.value; render(); });
-
-  render();
+  window.addEventListener("hashchange", function () { render(false); });
+  render(false);
 })();

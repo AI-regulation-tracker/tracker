@@ -1,98 +1,161 @@
-// Tracker data. Add new entries at the top. The site sorts by date automatically.
-// Fields: id, date (YYYY-MM-DD), jurisdiction (KR | EU | GLOBAL), category (law | guidance | enforcement | education),
+// News feed + key dates. Add new updates at the top of TRACKER_ENTRIES.
+// Fields: id, date (YYYY-MM-DD), reg (regulation id from regulations.js, optional),
+// region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
   lastUpdated: "2026-12-03",
   deadlines: [
-    {
-      date: "2027-01-22",
-      jurisdiction: "KR",
-      label: {
-        ko: "AI기본법 과태료 유예기간 종료 (최소 1년, 이후 시점 확정 예정)",
-        en: "Korea AI Basic Act fine grace period ends (at least 1 year; exact date TBC)"
-      }
-    }
+    { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
+    { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
+    { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (확정 전)", en: "Korea AI Basic Act fine grace period expected to end (TBC)" } },
+    { date: "2027-09-01", reg: "vn-ai-law", label: { ko: "베트남 기존 의료·교육·금융 AI 유예 종료 (예상)", en: "Vietnam grace for legacy healthcare, education and finance AI ends (expected)" } },
+    { date: "2027-12-02", reg: "eu-ai-act", label: { ko: "EU AI법 부속서 III 고위험 의무 적용", en: "EU AI Act Annex III high-risk obligations apply" } },
+    { date: "2028-08-02", reg: "eu-ai-act", label: { ko: "EU AI법 제품 내장형 고위험 의무 적용", en: "EU AI Act high-risk rules for AI in regulated products apply" } }
   ]
 };
 window.TRACKER_ENTRIES = [
   {
-    id: "kr-2026-01-grace",
-    date: "2026-01-22",
-    jurisdiction: "KR",
-    category: "enforcement",
-    importance: 3,
-    title: {
-      ko: "과기정통부, 과태료 부과 최소 1년 유예",
-      en: "MSIT delays administrative fines for at least one year"
-    },
-    summary: {
-      ko: "법 시행과 함께 최소 1년간 과태료 부과와 사실조사를 유예하고, 그 기간 동안 안내·지원 중심으로 운영합니다. 과태료 상한은 3천만 원입니다.",
-      en: "Fines and fact-finding are suspended for at least a year after the law takes effect, with the government focusing on guidance and support. The maximum fine is KRW 30 million."
-    },
+    id: "uk-2026-11-committee", date: "2026-11-18", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
+    title: { ko: "영국 의회 위원회, 'AI 안전·보안법' 제정 권고", en: "UK parliamentary committee calls for an AI Safety and Security Bill" },
+    summary: { ko: "프런티어 모델의 위해 방지 의무, 모델 접근 요건, 중대 사고 보고 의무를 담은 법안을 정부에 권고했습니다.", en: "The committee urged a bill with a duty to prevent harm from frontier models, model-access requirements and mandatory reporting of serious incidents." },
+    source: { name: "Akin", url: "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed" }
+  },
+  {
+    id: "kr-2026-11-revise", date: "2026-11-16", reg: "kr-ai-basic-act", region: "asia", category: "guidance", importance: 3,
+    title: { ko: "과기정통부, AI기본법 하위 법령 정비 예고", en: "MSIT to revise AI Basic Act subordinate rules" },
+    summary: { ko: "제도개선 연구반에서 모은 현장 의견을 반영해, 기업 혁신을 막지 않으면서 기본권을 보호하도록 세부 규정을 손보겠다고 밝혔습니다.", en: "Drawing on its review group's findings, the ministry said it will rework detailed rules so they protect rights without blocking business innovation." },
+    source: { name: "ZDNet Korea", url: "https://zdnet.co.kr/view?no=20261116144303" }
+  },
+  {
+    id: "br-2026-11-stalled", date: "2026-11-05", reg: "br-pl-2338", region: "americas", category: "law", importance: 1,
+    title: { ko: "브라질 AI 법안, 하원 위원회에서 여전히 계류", en: "Brazil's AI bill still stuck in Chamber committee" },
+    summary: { ko: "상원 통과 2년이 지났지만 하원 특별위원회는 보고관 의견을 기다리고 있으며, 표결 일정은 없습니다.", en: "Two years after Senate approval, the Chamber's special committee is still waiting for the rapporteur's opinion, with no vote scheduled." },
+    source: { name: "The Rio Times", url: "https://www.riotimesonline.com/brazil-ai-bill-news-copyright/" }
+  },
+  {
+    id: "eu-2026-08-art50", date: "2026-08-02", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 3,
+    title: { ko: "EU AI법 투명성 의무(제50조)와 집행 권한 본격 가동", en: "EU AI Act transparency duties (Art. 50) and enforcement powers kick in" },
+    summary: { ko: "챗봇 고지, 딥페이크 표시 의무가 적용되고 범용 AI 모델에 대한 집행 권한이 가동됐습니다. 고위험 AI 의무는 옴니버스로 연기되었습니다.", en: "Chatbot disclosure and deepfake labelling now apply, and enforcement powers over general-purpose AI models are live. High-risk duties were postponed by the Omnibus." },
+    source: { name: "법률신문 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" }
+  },
+  {
+    id: "eu-2026-07-omnibus", date: "2026-07-27", reg: "eu-ai-act", region: "europe", category: "law", importance: 3,
+    title: { ko: "EU 'AI 디지털 옴니버스' 발효: 고위험 의무 2027~2028년으로 연기", en: "EU Digital Omnibus on AI in force: high-risk duties pushed to 2027–2028" },
+    summary: { ko: "단독형 고위험 AI는 2027년 12월 2일, 제품 내장형은 2028년 8월 2일부터 적용됩니다. 성적 딥페이크 금지도 추가되었습니다.", en: "Stand-alone high-risk AI rules now apply from 2 December 2027 and product-embedded ones from 2 August 2028. A ban on sexual deepfakes was also added." },
+    source: { name: "Orrick", url: "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes" }
+  },
+  {
+    id: "kr-2026-07-amended", date: "2026-07-21", reg: "kr-ai-basic-act", region: "asia", category: "law", importance: 2,
+    title: { ko: "개정 AI기본법 시행: 공공조달 우대, AI 제품·서비스 확인제", en: "Amended Korean AI Basic Act applies: procurement preference and AI product confirmation" },
+    summary: { ko: "공공 분야 AI 도입 촉진, AI 취약계층 지원, AI연구소 설립 요건 등 진흥 조항이 시행령과 함께 시행되었습니다.", en: "Promotion provisions — public-sector AI adoption, support for AI-vulnerable groups, rules for AI research institutes — took effect with the revised decree." },
+    source: { name: "법률신문 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" }
+  },
+  {
+    id: "jp-2026-07-plan2", date: "2026-07-14", reg: "jp-ai-promotion-act", region: "asia", category: "policy", importance: 2,
+    title: { ko: "일본, 제2차 AI 기본계획 각의 결정", en: "Japan adopts its second AI Basic Plan" },
+    summary: { ko: "'AI 전환(AX)'과 신뢰할 수 있는 AI로 국가 경쟁력을 높이겠다는 방향을 제시했습니다.", en: "The plan centres on AI transformation and trustworthy AI as levers for national competitiveness." },
+    source: { name: "Cabinet Office (Japan)", url: "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf" }
+  },
+  {
+    id: "ca-2026-06-strategy", date: "2026-06-04", reg: "ca-ai-strategy", region: "americas", category: "policy", importance: 2,
+    title: { ko: "캐나다, 국가 AI 전략 'AI for All' 발표", en: "Canada launches 'AI for All' national AI strategy" },
+    summary: { ko: "AIDA 폐기 후 공백을 메우는 전략으로, 포괄적 AI법 대신 개인정보·아동 보호 입법을 예고했습니다.", en: "The strategy fills the gap left by AIDA, promising privacy and child-protection laws rather than a comprehensive AI act." },
+    source: { name: "Baker McKenzie", url: "https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy" }
+  },
+  {
+    id: "us-2026-06-gaaia", date: "2026-06-04", reg: "us-eo-14365", region: "americas", category: "law", importance: 2,
+    title: { ko: "미 하원, 주 AI법 3년 선점 담은 초당적 법안 초안 공개", en: "Bipartisan US House draft would preempt state AI laws for three years" },
+    summary: { ko: "'그레이트 아메리칸 AI법' 초안은 프런티어 모델 안전 규정과 함께, AI 모델 개발을 직접 규율하는 주법을 3년간 선점합니다.", en: "The Great American AI Act draft pairs frontier-model safety rules with a three-year preemption of state laws that regulate AI model development." },
+    source: { name: "FPF", url: "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/" }
+  },
+  {
+    id: "us-co-2026-05-replace", date: "2026-05-14", reg: "us-co-admt", region: "americas", category: "law", importance: 3,
+    title: { ko: "콜로라도, 시행 직전 AI법 폐지하고 축소된 ADMT법으로 대체", en: "Colorado repeals its AI Act weeks before launch, replaces it with narrower ADMT law" },
+    summary: { ko: "영향평가와 차별 방지 주의의무가 사라지고, 중대한 결정에 쓰이는 자동화 의사결정 기술만 규율합니다. 2027년 1월 시행.", en: "Impact assessments and the anti-discrimination duty of care are gone; only automated decision tools used in consequential decisions are covered. Effective January 2027." },
+    source: { name: "DLA Piper", url: "https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation" }
+  },
+  {
+    id: "vn-2026-05-decree", date: "2026-05-01", reg: "vn-ai-law", region: "asia", category: "guidance", importance: 1,
+    title: { ko: "베트남 AI법 시행령(제142/2026호) 시행", en: "Vietnam's AI Law implementing decree (No. 142/2026) takes effect" },
+    summary: { ko: "외국 기업을 포함해 AI 제공자·개발자·배포자·이용자 모두에 적용되는 세부 규정입니다.", en: "Detailed rules applying to all AI providers, developers, deployers and users, including foreign companies." },
+    source: { name: "Morrison Foerster", url: "https://www.mofo.com/artificial-intelligence/vietnam" }
+  },
+  {
+    id: "us-ny-2026-03-final", date: "2026-03-27", reg: "us-ny-raise", region: "americas", category: "law", importance: 2,
+    title: { ko: "뉴욕 RAISE법 최종 개정안 서명", en: "New York signs final RAISE Act amendments" },
+    summary: { ko: "캘리포니아 SB 53과 유사한 구조로 정비되었고, 금융서비스국에 감독기구가 신설됩니다. 2027년 1월 1일 시행.", en: "The law now closely mirrors California's SB 53 and sets up an oversight office in the Department of Financial Services. Effective 1 January 2027." },
+    source: { name: "Cooley", url: "https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences" }
+  },
+  {
+    id: "vn-2026-03-effective", date: "2026-03-01", reg: "vn-ai-law", region: "asia", category: "law", importance: 2,
+    title: { ko: "베트남 AI법 시행, 동남아 최초", en: "Vietnam's AI Law takes effect — a first in Southeast Asia" },
+    summary: { ko: "EU AI법의 영향을 받은 3단계 위험 분류, 국가 AI 데이터베이스, 샌드박스를 도입했습니다.", en: "Brings in an EU-influenced three-tier risk classification, a national AI database and a sandbox." },
+    source: { name: "Hogan Lovells", url: "https://www.hoganlovells.com/en/publications/vietnams-ai-law-now-in-force" }
+  },
+  {
+    id: "in-2026-02-sgi", date: "2026-02-20", reg: "in-it-rules-sgi", region: "asia", category: "law", importance: 2,
+    title: { ko: "인도, AI 생성 콘텐츠 표시·신속 삭제 규칙 시행", en: "India's AI-content labelling and fast-takedown rules take effect" },
+    summary: { ko: "딥페이크 등 합성 생성 정보에 표시와 메타데이터를 의무화하고, 대형 플랫폼에 검증 책임을 지웠습니다.", en: "Labels and metadata are now mandatory for deepfakes and other synthetic content, and large platforms must verify user declarations." },
+    source: { name: "Hogan Lovells", url: "https://www.hoganlovells.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content" }
+  },
+  {
+    id: "kr-2026-01-grace", date: "2026-01-22", reg: "kr-ai-basic-act", region: "asia", category: "enforcement", importance: 3,
+    title: { ko: "과기정통부, 과태료 부과 최소 1년 유예", en: "MSIT delays administrative fines for at least one year" },
+    summary: { ko: "시행과 함께 최소 1년간 과태료 부과와 사실조사를 유예하고, 그 기간 동안 안내·지원 중심으로 운영합니다. 과태료 상한은 3천만 원입니다.", en: "Fines and fact-finding are suspended for at least a year after the law takes effect, with the government focusing on guidance and support. The maximum fine is KRW 30 million." },
     source: { name: "Korea.net", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" }
   },
   {
-    id: "kr-2026-01-effective",
-    date: "2026-01-22",
-    jurisdiction: "KR",
-    category: "law",
-    importance: 3,
-    title: {
-      ko: "AI기본법 및 시행령 시행",
-      en: "Korea AI Basic Act and Enforcement Decree take effect"
-    },
-    summary: {
-      ko: "산업 진흥과 신뢰·안전·투명성 의무를 함께 담은 국가 AI 법체계가 시행되었습니다. 시행령과 함께 사업자 의무 관련 가이드라인도 공개되었습니다.",
-      en: "Korea's national AI framework, combining industry promotion with trust, safety and transparency duties, is now in force. Guidelines on operator obligations were published alongside the decree."
-    },
+    id: "kr-2026-01-effective", date: "2026-01-22", reg: "kr-ai-basic-act", region: "asia", category: "law", importance: 3,
+    title: { ko: "AI기본법 및 시행령 시행", en: "Korea AI Basic Act and Enforcement Decree take effect" },
+    summary: { ko: "산업 진흥과 신뢰·안전·투명성 의무를 함께 담은 국가 AI 법체계가 시행되었고, 사업자 의무에 관한 가이드라인 5종도 공개되었습니다.", en: "Korea's national AI framework, combining industry promotion with trust, safety and transparency duties, is now in force, along with five guidelines on operator obligations." },
     source: { name: "U.S. Trade.gov", url: "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act" }
   },
   {
-    id: "eu-2025-08-gpai",
-    date: "2025-08-02",
-    jurisdiction: "EU",
-    category: "law",
-    importance: 2,
-    title: {
-      ko: "EU AI Act 범용 AI(GPAI) 모델 의무 적용 시작",
-      en: "EU AI Act obligations for general-purpose AI models apply"
-    },
-    summary: {
-      ko: "범용 AI 모델 제공자에 대한 투명성·문서화 의무가 적용되기 시작했습니다.",
-      en: "Transparency and documentation duties for providers of general-purpose AI models begin to apply."
-    },
+    id: "tw-2026-01-effective", date: "2026-01-14", reg: "tw-ai-basic-act", region: "asia", category: "law", importance: 2,
+    title: { ko: "대만 AI 기본법 공포·시행", en: "Taiwan's AI Basic Act promulgated and in force" },
+    summary: { ko: "국가과학기술위원회를 주관기관으로, 7대 원칙과 위험 분류 체계 마련을 규정했습니다.", en: "Names the NSTC as lead authority and sets seven principles plus a risk-classification framework." },
+    source: { name: "Stanford FSI", url: "https://fsi.stanford.edu/publication/taiwans-ai-basic-act-can-be-model-asia" }
+  },
+  {
+    id: "us-2026-01-statelaws", date: "2026-01-01", reg: "us-ca-sb53", region: "americas", category: "law", importance: 3,
+    title: { ko: "캘리포니아 SB 53·텍사스 TRAIGA 동시 시행", en: "California SB 53 and Texas TRAIGA take effect" },
+    summary: { ko: "프런티어 AI 투명성(캘리포니아)과 유해 목적 AI 금지(텍사스)가 같은 날 시행되며 미국 주 단위 AI 규제가 본격화했습니다.", en: "Frontier-AI transparency in California and bans on harmful-purpose AI in Texas started on the same day, marking the arrival of state-level AI rules in the US." },
+    source: { name: "Texas Attorney General", url: "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights" }
+  },
+  {
+    id: "us-2025-12-eo", date: "2025-12-11", reg: "us-eo-14365", region: "americas", category: "policy", importance: 3,
+    title: { ko: "트럼프, 주 AI법 견제 행정명령 14365호 서명", en: "Trump signs EO 14365 targeting state AI laws" },
+    summary: { ko: "법무부 AI 소송 태스크포스를 만들고, 상충하는 주법을 가진 주의 일부 연방 보조금을 제한할 수 있도록 했습니다.", en: "Creates a DOJ AI Litigation Task Force and allows some federal funding to be withheld from states with conflicting AI laws." },
+    source: { name: "GovInfo", url: "https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm" }
+  },
+  {
+    id: "jp-2025-12-plan1", date: "2025-12-23", reg: "jp-ai-promotion-act", region: "asia", category: "policy", importance: 1,
+    title: { ko: "일본, 첫 AI 기본계획 각의 결정", en: "Japan adopts its first AI Basic Plan" },
+    summary: { ko: "'신뢰할 수 있는 AI'를 통한 일본 재도약을 내걸고 AI 활용·개발 전략을 정리했습니다.", en: "Sets out strategies to adopt and build AI under the banner of rebooting Japan through trustworthy AI." },
+    source: { name: "OECD.AI", url: "https://oecd.ai/en/dashboards/policy-initiatives/ai-basic-plan" }
+  },
+  {
+    id: "it-2025-10-effective", date: "2025-10-10", reg: "italy-ai-law", region: "europe", category: "law", importance: 2,
+    title: { ko: "이탈리아, EU 최초 국가 AI법 시행", en: "Italy's national AI law — the EU's first — takes effect" },
+    summary: { ko: "AgID와 ACN을 감독기관으로 지정하고 의료·노동·저작권 분야 규칙과 딥페이크 처벌 조항을 신설했습니다.", en: "Names AgID and ACN as supervisors and adds rules for healthcare, work and copyright, plus a deepfake offence." },
+    source: { name: "OECD.AI", url: "https://oecd.ai/en/dashboards/policy-initiatives/italy-ai-law-1322025" }
+  },
+  {
+    id: "cn-2025-09-labels", date: "2025-09-01", reg: "cn-ai-labeling", region: "asia", category: "law", importance: 2,
+    title: { ko: "중국, AI 생성 콘텐츠 표시 의무 시행", en: "China's mandatory AI-content labelling takes effect" },
+    summary: { ko: "AI가 만든 텍스트·이미지·음성·영상에 보이는 표시와 메타데이터 표시를 모두 요구합니다.", en: "Visible labels and metadata labels are now required on AI-generated text, images, audio and video." },
+    source: { name: "Caixin Global", url: "https://www.caixinglobal.com/2025-09-03/china-enforces-ai-content-labeling-rules-to-curb-misuse-102358308.html" }
+  },
+  {
+    id: "eu-2025-08-gpai", date: "2025-08-02", reg: "eu-ai-act", region: "europe", category: "law", importance: 2,
+    title: { ko: "EU AI법 범용 AI(GPAI) 모델 의무 적용", en: "EU AI Act obligations for general-purpose AI models apply" },
+    summary: { ko: "범용 AI 모델 제공자의 기술 문서, 저작권 정책, 학습 데이터 요약 공개 의무가 시작됐습니다.", en: "Providers of general-purpose AI models must now keep technical documentation, adopt a copyright policy and publish a training-data summary." },
     source: { name: "EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
   },
   {
-    id: "eu-2025-02-prohibited",
-    date: "2025-02-02",
-    jurisdiction: "EU",
-    category: "law",
-    importance: 2,
-    title: {
-      ko: "EU AI Act 금지 관행 조항 및 AI 리터러시 의무 적용",
-      en: "EU AI Act bans on prohibited practices and AI literacy duty apply"
-    },
-    summary: {
-      ko: "용납할 수 없는 위험의 AI 관행 금지와 함께, 사업자의 AI 리터러시 확보 의무가 적용되기 시작했습니다.",
-      en: "Bans on unacceptable-risk AI practices take effect, together with the obligation for organisations to ensure AI literacy among staff."
-    },
-    source: { name: "EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
-  },
-  {
-    id: "eu-2024-08-force",
-    date: "2024-08-01",
-    jurisdiction: "EU",
-    category: "law",
-    importance: 1,
-    title: {
-      ko: "EU AI Act 발효",
-      en: "EU AI Act enters into force"
-    },
-    summary: {
-      ko: "규정 (EU) 2024/1689가 발효되었으며, 의무는 단계적으로 적용됩니다.",
-      en: "Regulation (EU) 2024/1689 enters into force, with obligations phased in over the following years."
-    },
+    id: "eu-2025-02-prohibited", date: "2025-02-02", reg: "eu-ai-act", region: "europe", category: "law", importance: 2,
+    title: { ko: "EU AI법 금지 관행 및 AI 리터러시 의무 적용", en: "EU AI Act bans and AI literacy duty apply" },
+    summary: { ko: "용납할 수 없는 위험의 AI 관행이 금지되고, 사업자의 직원 AI 리터러시 확보 의무가 시작됐습니다.", en: "Unacceptable-risk AI practices are banned, and organisations must ensure AI literacy among staff." },
     source: { name: "EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
   }
 ];

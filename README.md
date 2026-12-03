@@ -1,27 +1,16 @@
 # AI Regulation Tracker / AI 규제 트래커
 
-A bilingual (Korean/English) static website. No server or build step is needed.
+Bilingual (Korean/English) static site tracking AI laws worldwide. Live at https://sara-ml.github.io/ai-reg-tracker/
 
-## Open it
-Double-click `index.html`. It works directly from your computer.
+## Pages
+- `#/` Home: stats, next deadline countdown, regions, status overview, key laws, latest updates
+- `#/laws` Catalog with region/status filters and search
+- `#/law/<id>` Article page per law: overview, scope, obligations, penalties, timeline, latest, sources
+- `#/timeline` All key dates across all laws
+- `#/updates` News feed
 
-## Add an update
-Edit `data/entries.js`:
-1. Copy an existing entry block and paste it at the top of `TRACKER_ENTRIES`.
-2. Change `id`, `date`, `jurisdiction` (KR / EU / GLOBAL), `category` (law / guidance / enforcement / education),
-   `importance` (1–3), the Korean and English `title` and `summary`, and `source`.
-3. Update `lastUpdated` in `TRACKER_META`. Add or remove upcoming dates under `deadlines`.
+## Edit content
+- `data/regulations.js` — one object per law (add a new law by copying an existing block)
+- `data/entries.js` — news updates (`TRACKER_ENTRIES`) and upcoming deadlines (`TRACKER_META.deadlines`)
 
-## Files
-- `index.html`: page structure
-- `style.css`: design (light and dark mode)
-- `app.js`: language switch, filters, search, countdown
-- `data/entries.js`: all content. This is the only file an automation needs to update.
-
-## Put it online (free)
-- GitHub Pages: push this folder to a GitHub repository, then Settings → Pages → deploy from the main branch.
-- Netlify or Cloudflare Pages: drag and drop the folder.
-
-## Automate later
-A scheduled job (GitHub Actions) can collect news, draft new entries with AI,
-and open a pull request that changes `data/entries.js` for you to review and merge.
+Dates accept `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Push to `main` and the site updates in about a minute.
