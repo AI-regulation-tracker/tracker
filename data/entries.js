@@ -14,7 +14,6 @@ window.TRACKER_META = {
     }
   ]
 };
-
 window.TRACKER_ENTRIES = [
   {
     id: "kr-2026-01-grace",
