@@ -235,3 +235,4 @@ section.block{padding:48px 0 8px}
 .foot p{max-width:620px;color:var(--muted);font-size:13.5px;margin:10px 0 0}
 .fade{animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:760px){.nav{backdrop-filter:none;-webkit-backdrop-filter:none}.links a{font-size:12px;padding:6px 6px;text-align:center;line-height:1.25}}
