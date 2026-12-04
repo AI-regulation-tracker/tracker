@@ -238,7 +238,7 @@
       list.forEach(function (r) { if (flags.indexOf(r.flag) < 0) flags.push(r.flag); });
       h += '<a class="card region" href="#/laws?region=' + rg + '"><span class="bar" style="background:' + REGION_COLOR[rg] + '"></span>' +
         '<div class="lbl">' + esc(tt.regions[rg]) + '</div><div class="n" style="color:' + REGION_COLOR[rg] + '">' + list.length +
-        '<span class="lbl" style="font-size:14px;font-weight:600"> ' + esc(tt.regLbl.trim()) + "</span></div>" +
+        '<span class="lbl" style="font-size:14px;font-weight:600"> ' + esc(lang === "en" ? (list.length === 1 ? "law" : "laws") : tt.regLbl.trim()) + "</span></div>" +
         '<div class="flags">' + flags.join(" ") + "</div></a>";
     });
     h += "</div></section>";
