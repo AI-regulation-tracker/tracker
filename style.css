@@ -236,3 +236,25 @@ section.block{padding:48px 0 8px}
 .fade{animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (max-width:760px){.nav{backdrop-filter:none;-webkit-backdrop-filter:none}.links a{font-size:12px;padding:6px 6px;text-align:center;line-height:1.25}}
+
+/* ===== Theme: Civic midnight ===== */
+:root{--ink:#0F172A;--ink-2:#334155;--muted:#64748B;--line:#E2E8F0;--bg:#F5F7FA;--card:#fff;--navy:#0B1324;--navy-2:#111C33;
+  --brand:#2563EB;--hi:#93C5FD;--mint:#93C5FD;--deadline:#F59E0B;--shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -14px rgba(15,23,42,.14)}
+@media (prefers-color-scheme: dark){:root{--ink:#E2E8F0;--ink-2:#CBD5E1;--muted:#94A3B8;--line:#1E293B;--bg:#0B1120;--card:#111A2E;--brand:#3B82F6;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.5)}}
+.nav{background:rgba(11,19,36,.97)}
+.logo{background:var(--brand);box-shadow:none}
+.logo svg{stroke:#fff}.logo svg circle{fill:#fff}
+.lang button.active{background:#fff;color:#0B1324}
+.hero{background:radial-gradient(900px 420px at 88% -10%,rgba(147,197,253,.14),transparent 60%),#111C33}
+.page-head,.tool-hero{background:#111C33}
+.hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--hi)}
+.eyebrow{color:var(--hi);background:rgba(147,197,253,.1);border-color:rgba(147,197,253,.3)}
+.pulse{background:var(--hi);box-shadow:0 0 0 0 rgba(147,197,253,.6)}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.dl-hero{background:#111C33;border-left:4px solid var(--deadline)}
+.dl-hero .k{color:var(--deadline)}
+@media (max-width:760px){.links{background:#0B1324}}
+:root{--accent:#2563EB;--europe:#2563EB;--europe-soft:#E6EEFD}
+@media (prefers-color-scheme: dark){:root{--accent:#60A5FA;--europe:#60A5FA;--europe-soft:#172554}}

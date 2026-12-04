@@ -14,10 +14,10 @@
   var REGION_COLOR = { europe: "var(--europe)", asia: "var(--asia)", americas: "var(--americas)", intl: "var(--intl)" };
   var REGION_SOFT = { europe: "var(--europe-soft)", asia: "var(--asia-soft)", americas: "var(--americas-soft)", intl: "var(--intl-soft)" };
   var REGION_GRAD = {
-    europe: "linear-gradient(135deg,#1b2a8f,#3d5afe)",
-    asia: "linear-gradient(135deg,#7a1f2b,#e2513f)",
-    americas: "linear-gradient(135deg,#0b3f45,#0d9488)",
-    intl: "linear-gradient(135deg,#3b1a7a,#7c3aed)"
+    europe: "linear-gradient(135deg,#111C33,#2563EB)",
+    asia: "linear-gradient(135deg,#111C33,#C2412D)",
+    americas: "linear-gradient(135deg,#111C33,#0D9488)",
+    intl: "linear-gradient(135deg,#111C33,#7C3AED)"
   };
   var STATUS_COLOR = { inforce: "var(--s-inforce)", phased: "var(--s-phased)", pending: "var(--s-pending)", policy: "var(--s-policy)", notenacted: "var(--s-notenacted)" };
 
