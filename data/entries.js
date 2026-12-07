@@ -3,17 +3,36 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-03",
+  lastUpdated: "2026-12-07",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
-    { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (확정 전)", en: "Korea AI Basic Act fine grace period expected to end (TBC)" } },
+    { date: "2027-01-08", reg: "eu-ai-act", label: { ko: "EU AI법 신규 금지 조항 지침 초안 의견 마감", en: "Comments close on EU draft guidelines for the new AI Act bans" } },
+    { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Korea AI Basic Act fine grace period expected to end (extension under review; TBC)" } },
     { date: "2027-09-01", reg: "vn-ai-law", label: { ko: "베트남 기존 의료·교육·금융 AI 유예 종료 (예상)", en: "Vietnam grace for legacy healthcare, education and finance AI ends (expected)" } },
     { date: "2027-12-02", reg: "eu-ai-act", label: { ko: "EU AI법 부속서 III 고위험 의무 적용", en: "EU AI Act Annex III high-risk obligations apply" } },
     { date: "2028-08-02", reg: "eu-ai-act", label: { ko: "EU AI법 제품 내장형 고위험 의무 적용", en: "EU AI Act high-risk rules for AI in regulated products apply" } }
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "uk-2026-12-nolaw", date: "2026-12-06", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
+    title: { ko: "영국 산업부 장관, 독립 AI법 제정 요구 거부", en: "UK Business Secretary rejects calls for a standalone AI law" },
+    summary: { ko: "조너선 레이놀즈 장관은 BBC 인터뷰에서 새 AI법을 만들면 해외에서 개발되는 프런티어 모델을 쓰지 못하게 될 수 있다며 역효과를 우려했습니다. 의회 위원회의 입법 권고가 나온 지 3주 만입니다.", en: "Speaking to the BBC, Jonathan Reynolds said a new AI law could backfire by costing Britain access to frontier models built abroad. It comes three weeks after a parliamentary committee urged legislation." },
+    source: { name: "The Guardian", url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai" }
+  },
+  {
+    id: "kr-2026-12-grace-review", date: "2026-12-03", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
+    title: { ko: "과기정통부, AI기본법 과태료 계도기간 연장 검토", en: "MSIT weighs extending the AI Basic Act fine grace period" },
+    summary: { ko: "내년 초 끝나는 계도기간을 늘릴지 논의 중이지만 연장 여부와 기간은 정해지지 않았습니다. 12월 중하순 공청회에서 제도 개선안을 공개할 예정입니다.", en: "The ministry is discussing whether to extend the grace period that ends early next year, with no decision yet on whether or how long. Proposed revisions are due at a public hearing in mid-to-late December." },
+    source: { name: "디지털투데이", url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018" }
+  },
+  {
+    id: "eu-2026-12-nudify", date: "2026-12-02", reg: "eu-ai-act", region: "europe", category: "law", importance: 3,
+    title: { ko: "EU AI법 '누디파이' 앱 금지 적용 시작", en: "EU AI Act ban on 'nudification' apps starts to apply" },
+    summary: { ko: "동의 없는 성적 딥페이크나 아동 성착취물을 만드는 AI는 EU에서 출시·사용할 수 없으며, 위반 시 최대 3,500만 유로 또는 전 세계 매출 7%의 과징금이 부과될 수 있습니다. 지침 초안 의견은 2027년 1월 8일까지 받습니다.", en: "AI that creates non-consensual intimate deepfakes or child sexual abuse material can no longer be sold or used in the EU, with fines of up to €35 million or 7% of global turnover. Comments on draft guidelines are open until 8 January 2027." },
+    source: { name: "European Commission", url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" }
+  },
   {
     id: "uk-2026-11-committee", date: "2026-11-18", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
     title: { ko: "영국 의회 위원회, 'AI 안전·보안법' 제정 권고", en: "UK parliamentary committee calls for an AI Safety and Security Bill" },

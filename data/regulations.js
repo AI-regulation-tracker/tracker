@@ -50,17 +50,18 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-08-02", ko: "범용 AI 모델 의무 적용", en: "General-purpose AI model obligations apply" },
       { date: "2026-07-27", ko: "디지털 옴니버스(AI) 개정 발효", en: "Digital Omnibus on AI amendment enters into force" },
       { date: "2026-08-02", ko: "제50조 투명성 의무 및 집행 권한 본격 가동", en: "Article 50 transparency duties and enforcement powers start" },
-      { date: "2026-12-02", ko: "기존 출시 시스템의 기계판독 워터마크 유예 종료", en: "Machine-readable marking grace period ends for systems already on the market" },
+      { date: "2026-12-02", ko: "누디파이 앱 등 비동의 성적 딥페이크·아동 성착취물 생성 AI 금지 적용, 기존 출시 시스템의 기계판독 워터마크 유예 종료", en: "Ban on AI that generates non-consensual intimate deepfakes (e.g. nudification apps) or child sexual abuse material applies; marking grace period ends for systems already on the market" },
       { date: "2027-12-02", ko: "부속서 III 단독형 고위험 AI 의무 적용", en: "Stand-alone (Annex III) high-risk obligations apply" },
       { date: "2028-08-02", ko: "제품 내장형 고위험 AI 의무 적용", en: "High-risk obligations for AI embedded in regulated products apply" }
     ],
     latest: {
-      ko: "디지털 옴니버스 개정으로 고위험 의무가 연기되었고, 성적 딥페이크 금지가 추가되었으며, 편향 탐지를 위한 개인정보 처리 근거가 마련되었습니다. 연기된 것은 시한이지 요건 자체가 아닙니다.",
-      en: "The Digital Omnibus postponed the high-risk deadlines, added a ban on sexual deepfakes and created a legal basis for processing personal data to detect bias. The deadlines moved; the requirements did not."
+      ko: "옴니버스로 추가된 '누디파이' 앱 금지가 2026년 12월 2일부터 적용됐습니다. 집행위원회는 새 금지 조항 지침 초안에 대해 2027년 1월 8일까지 의견을 받습니다. 고위험 의무는 연기됐지만, 연기된 것은 시한이지 요건 자체가 아닙니다.",
+      en: "The Omnibus ban on 'nudification' apps has applied since 2 December 2026, and the Commission is taking comments on draft guidelines for the new bans until 8 January 2027. High-risk duties were postponed — the deadlines moved, not the requirements."
     },
     sources: [
       { name: "EUR-Lex — Regulation (EU) 2024/1689", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       { name: "Council of the EU — Omnibus final approval", url: "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en" },
+      { name: "European Commission — nudification ban applies (Dec 2026)", url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" },
       { name: "Orrick — 8 Omnibus changes", url: "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes" }
     ]
   },
@@ -156,14 +157,16 @@ window.TRACKER_REGULATIONS = [
     timeline: [
       { date: "2026-05", ko: "국왕연설: 독립 AI법 미포함", en: "King's Speech: no standalone AI Bill" },
       { date: "2026-10", ko: "사이버보안 법안에 AI 권한 조항 제안", en: "AI powers clause tabled in Cyber Security and Resilience Bill" },
-      { date: "2026-11-18", ko: "의회 위원회, 'AI 안전·보안법' 제정 권고", en: "Parliamentary committee recommends an AI Safety and Security Bill" }
+      { date: "2026-11-18", ko: "의회 위원회, 'AI 안전·보안법' 제정 권고", en: "Parliamentary committee recommends an AI Safety and Security Bill" },
+      { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" }
     ],
     latest: {
-      ko: "의회 위원회가 프런티어 모델에 대한 위해 방지 의무와 사고 보고 의무를 담은 법안을 권고했지만, 정부 법안은 아직 없습니다.",
-      en: "A parliamentary committee has recommended a bill with a duty to prevent harm and mandatory incident reporting for frontier models, but no government bill exists yet."
+      ko: "의회 위원회가 프런티어 모델 규제 법안을 권고했지만, 정부는 2026년 12월 새 AI법이 프런티어 모델 접근을 막을 수 있다며 선을 그었습니다. 정부 법안은 여전히 없습니다.",
+      en: "A parliamentary committee recommended a frontier-AI bill, but in December 2026 the government pushed back, saying a new AI law could cost the UK access to frontier models. There is still no government bill."
     },
     sources: [
       { name: "Akin — UK committee report (Nov 2026)", url: "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed" },
+      { name: "The Guardian — Reynolds rejects new AI law (Dec 2026)", url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai" },
       { name: "Lewis Silkin — UK lawmakers", url: "https://www.lewissilkin.com/insights/2026/09/14/ai-judgment-day-on-the-horizon-while-uk-lawmakers-play-catch-up" }
     ]
   },
@@ -180,7 +183,7 @@ window.TRACKER_REGULATIONS = [
     authority: { ko: "과학기술정보통신부", en: "Ministry of Science and ICT (MSIT)" },
     enacted: "2025-01-21",
     inForce: "2026-01-22",
-    nextDate: { date: "2027-01-22", label: { ko: "과태료 계도기간 종료 예상 (최소 1년)", en: "Fine grace period expected to end (at least 1 year)" } },
+    nextDate: { date: "2027-01-22", label: { ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" } },
     summary: {
       ko: "AI 산업 진흥과 신뢰·안전 의무를 한 법에 담은 한국의 AI 기본법입니다. EU보다 먼저 포괄적 AI 규제를 전면 시행했으며, 고영향 AI와 생성형 AI에 고지·표시 의무를 부과합니다. 과태료는 최소 1년간 유예됩니다.",
       en: "Korea's framework law combining AI industry promotion with trust and safety duties. It took full effect before the EU's rules, imposing notice and labelling duties on high-impact and generative AI. Fines are suspended for at least one year."
@@ -215,15 +218,18 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-12-30", ko: "개정안 국회 통과 (진흥 조항 보강)", en: "Amendment passed (strengthened promotion provisions)" },
       { date: "2026-01-22", ko: "법·시행령 시행, 가이드라인 5종 공개", en: "Act and decree take effect; five guidelines published" },
       { date: "2026-07-21", ko: "개정법 시행: 공공조달 우대, AI 제품·서비스 확인제 신설", en: "Amended act applies: public-procurement preference and an AI product/service confirmation scheme" },
-      { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (최소 1년, 확정 전)", en: "Fine grace period expected to end (at least 1 year; not yet confirmed)" }
+      { date: "2026-12", ko: "제도개선 공청회 예정 (12월 중하순, 날짜 미정)", en: "Public hearing on revisions planned (mid-to-late December; date TBC)" },
+      { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" }
     ],
     latest: {
-      ko: "2026년 11월 과기정통부는 제도개선 연구반 의견을 반영해 하위 법령을 정비하겠다고 밝혔습니다. 계도기간 종료 시점과 연장 여부를 지켜볼 필요가 있습니다.",
-      en: "In November 2026 MSIT said it will revise the subordinate rules based on its review group's findings. Watch whether the grace period ends on schedule or is extended."
+      ko: "과기정통부는 내년 초 끝나는 과태료 계도기간을 늘릴지 검토하고 있지만, 연장 여부와 기간은 아직 정하지 않았습니다. 12월 중하순 공청회에서 고영향 AI 판단 기준 등 제도 개선안을 내놓을 예정입니다.",
+      en: "MSIT is weighing whether to extend the fine grace period that ends early next year, but has not decided whether or for how long. It plans a public hearing in mid-to-late December on revisions, including how high-impact AI is defined."
     },
     sources: [
       { name: "Korea.net — grace period", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" },
       { name: "법률신문 — 시행령 개정 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" },
+      { name: "디지털투데이 — 계도기간 연장 검토 (2026.12)", url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018" },
+      { name: "시사저널e — 12월 공청회 (2026.11)", url: "https://www.sisajournal-e.com/news/articleView.html?idxno=425423" },
       { name: "ZDNet Korea — 하위법령 정비 (2026.11)", url: "https://zdnet.co.kr/view?no=20261116144303" },
       { name: "U.S. Trade.gov — Korea AI Basic Act", url: "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act" }
     ]
