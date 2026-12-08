@@ -25,6 +25,10 @@
     ko: {
       brand: "AI 규제 트래커",
       navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교",
+      dExplore: "둘러보기", dLawsT: "규제 목록", dLawsH: function (n, j) { return j + "개 관할, " + n + "개 법·정책"; }, dLawsS: "의무·제재·적용 범위를 한 장에",
+      dTlT: "타임라인", dTlH: function (d) { return "다음 마감까지 " + d; }, dTlS: "지난 일정과 다가올 시행일",
+      dCmpT: "나라별 비교", dCmpH: "누가 무엇을 요구하나", dCmpS: "신뢰성 요건 11개 × 12개 법·제도",
+      dNewsT: "뉴스", dNewsS: "2일마다 업데이트", heroUpd: "업데이트",
       kNew: "NEW", kTop: "주요 소식", kRead: "자세히 →", kKey: "핵심 요약",
       kInforce: "시행 중인 법", kNextDl: "다음 마감", kLatest: "최근 변화", kDays: function (n) { return n === 0 ? "오늘" : "D-" + n; },
       kStatus: "현재 상태", kBinding: "의무 요건", kBindingSub: function (n) { return "신뢰성 요건 11개 중 " + n + "개가 의무"; }, kPenalty: "최대 제재", kNoNext: "예정된 일정 없음", kNoNews: "관련 뉴스 없음",
@@ -82,6 +86,10 @@
     en: {
       brand: "AI Regulation Tracker",
       navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare",
+      dExplore: "Explore", dLawsT: "Laws", dLawsH: function (n, j) { return n + " laws across " + j + " jurisdictions"; }, dLawsS: "Obligations, penalties and scope on one page each",
+      dTlT: "Timeline", dTlH: function (d) { return "Next deadline in " + d; }, dTlS: "Past milestones and upcoming dates",
+      dCmpT: "Compare", dCmpH: "Who requires what", dCmpS: "11 trust requirements × 12 laws",
+      dNewsT: "News", dNewsS: "Updated every 2 days", heroUpd: "Updated",
       kNew: "NEW", kTop: "Top story", kRead: "Read more →", kKey: "Key points",
       kInforce: "Laws in force", kNextDl: "Next deadline", kLatest: "Latest change", kDays: function (n) { return n === 0 ? "Today" : n + (n === 1 ? " day" : " days"); },
       kStatus: "Status", kBinding: "Binding requirements", kBindingSub: function (n) { return n + " of 11 trust requirements are binding"; }, kPenalty: "Maximum penalty", kNoNext: "No upcoming date", kNoNews: "No related news",
@@ -298,78 +306,34 @@
 
   function pageHome() {
     var tt = t();
-    var jurs = {};
-    REGS.forEach(function (r) { jurs[L(r.jurisdiction).split(" (")[0]] = 1; });
-    var inforce = REGS.filter(function (r) { return r.status === "inforce" || r.status === "phased"; }).length;
-    var ups = upcomingDeadlines();
-    var nx = ups[0];
-
-    var h = '<section class="hero"><div class="wrap">' +
-      '<span class="eyebrow"><span class="pulse"></span>' + esc(tt.eyebrow) + "</span>" +
+    var jurs = {}; REGS.forEach(function (r) { jurs[L(r.jurisdiction).split(" (")[0]] = 1; });
+    var nj = Object.keys(jurs).length, ups = upcomingDeadlines(), nx = ups[0], nr = nx && REG_BY_ID[nx.reg];
+    var top = latestMajor(), tr = top && top.reg && REG_BY_ID[top.reg], last = (window.TRACKER_META || {}).lastUpdated;
+    var h = '<section class="hero hero-min"><div class="wrap">' +
+      '<span class="eyebrow"><span class="pulse"></span>' + esc(tt.heroUpd) + " · " + fmt(last) + "</span>" +
       "<h1>" + esc(tt.heroA) + "<br><em>" + esc(tt.heroB) + "</em></h1>" +
       '<p class="lead">' + esc(tt.lead) + "</p>" +
-      '<div class="cta"><a class="btn primary" href="#/laws">' + esc(tt.ctaLaws) + ' →</a><a class="btn ghost" href="#/timeline">' + esc(tt.ctaTimeline) + "</a></div>" +
-      '<div class="stats">' +
-      '<div class="stat"><b>' + REGS.length + "</b><span>" + esc(tt.stLaws) + "</span></div>" +
-      '<div class="stat"><b>' + Object.keys(jurs).length + "</b><span>" + esc(tt.stJur) + "</span></div>" +
-      '<div class="stat"><b>' + inforce + "</b><span>" + esc(tt.stInforce) + "</span></div>" +
-      '<div class="stat"><b>' + ups.length + "</b><span>" + esc(tt.stUpcoming) + "</span></div>" +
-      "</div></div></section>";
-
-    h += '<div class="wrap"><section class="block" style="padding-bottom:0">' + topStory(latestMajor()) + "</section>";
-    if (nx) {
-      var nr = REG_BY_ID[nx.reg];
-      h += '<section class="block"><div class="dl-wrap">' +
-        '<div class="card dl-hero"><div class="k">' + esc(tt.nextDeadline) + '</div><div class="big">' + daysUntil(nx.date) + "<small>" + esc(tt.daysLeft) + "</small></div>" +
-        "<h3>" + (nr ? nr.flag + " " : "") + esc(L(nx.label)) + "</h3><div>" + fmt(nx.date) + "</div>" +
-        (nr ? '<p><a href="#/law/' + nr.id + '">' + esc(tt.viewLaw) + "</a></p>" : "") + "</div>" +
-        '<div class="card dl-list"><div class="sec-head" style="padding:10px 14px 0;margin:0"><h2 style="font-size:18px">' + esc(tt.upcoming) + '</h2><a href="#/timeline">' + esc(tt.seeAll) + "</a></div>";
-      ups.slice(0, 6).forEach(function (d) {
-        var r = REG_BY_ID[d.reg];
-        h += '<a class="dl-row" href="' + (r ? "#/law/" + r.id : "#/timeline") + '"><span class="dl-days">' + esc(tt.dLeft(daysUntil(d.date))) + "</span>" +
-          '<span><div class="t">' + esc(L(d.label)) + '</div><div class="d">' + fmt(d.date) + "</div></span>" +
-          '<span class="flag">' + (r ? r.flag : "") + "</span></a>";
-      });
-      h += "</div></div></section>";
+      '<div class="cta"><a class="btn primary" href="#/laws">' + esc(tt.ctaLaws) + ' →</a><a class="btn ghost" href="#/compare">' + esc(tt.dCmpH) + "</a></div>" +
+      (top ? '<a class="ticker" href="#/updates/' + esc(top.id) + '"><span class="tk-k">' + (isNew(top.date) ? esc(tt.kNew) : esc(tt.kTop)) + '</span><span class="tk-t">' + (tr ? tr.flag + " " : "") + esc(L(top.title)) + '</span><span class="tk-d">' + fmt(top.date) + " →</span></a>" : "") +
+      "</div></section>";
+    // doors
+    var flags = []; REGS.forEach(function (r) { if (flags.indexOf(r.flag) < 0) flags.push(r.flag); });
+    var mini = "";
+    if (window.CMP_JURIS) {
+      var J = window.CMP_JURIS.slice(0, 6), Q = window.CMP_REQS.slice(0, 5);
+      mini = '<div class="door-mx">' + Q.map(function (q) { return J.map(function (j) { return '<i class="m lv' + cmpCell(j.id, q.id).lv + '"></i>'; }).join(""); }).join("") + "</div>";
     }
-
-    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.byRegion) + "</h2><p>" + esc(tt.byRegionSub) + '</p></div></div><div class="regions">';
-    REGION_ORDER.forEach(function (rg) {
-      var list = REGS.filter(function (r) { return r.region === rg; });
-      var flags = [];
-      list.forEach(function (r) { if (flags.indexOf(r.flag) < 0) flags.push(r.flag); });
-      h += '<a class="card region" href="#/laws?region=' + rg + '"><span class="bar" style="background:' + REGION_COLOR[rg] + '"></span>' +
-        '<div class="lbl">' + esc(tt.regions[rg]) + '</div><div class="n" style="color:' + REGION_COLOR[rg] + '">' + list.length +
-        '<span class="lbl" style="font-size:14px;font-weight:600"> ' + esc(lang === "en" ? (list.length === 1 ? "law" : "laws") : tt.regLbl.trim()) + "</span></div>" +
-        '<div class="flags">' + flags.join(" ") + "</div></a>";
-    });
-    h += "</div></section>";
-
-    h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0 0 8px"><div><h2 style="font-size:20px">' + esc(tt.vGrowth) + "</h2><p>" + esc(tt.vGrowthSub) + "</p></div></div>" + growthChart() + "</div></section>";
-    h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0"><div><h2 style="font-size:20px">' + esc(tt.byStatus) + "</h2><p>" + esc(tt.byStatusSub) + '</p></div></div><div class="statusbar">';
-    var leg = '<div class="legend">';
-    STATUS_ORDER.forEach(function (s) {
-      var n = REGS.filter(function (r) { return r.status === s; }).length;
-      if (!n) return;
-      h += '<span title="' + esc(tt.status[s]) + '" style="flex:' + n + ";background:" + STATUS_COLOR[s] + '"></span>';
-      leg += '<span><i style="background:' + STATUS_COLOR[s] + '"></i>' + esc(tt.status[s]) + " <b>" + n + "</b></span>";
-    });
-    h += "</div>" + leg + "</div></div></section>";
-
-    if (window.CMP) {
-      h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0 0 6px"><div><h2 style="font-size:20px">' + esc(tt.cHomeTitle) + "</h2><p>" + esc(tt.cHomeSub) + '</p></div><a href="#/compare">' + esc(tt.cHomeCta) + "</a></div>" + cmpAgreeChart(true) + "</div></section>";
-    }
-    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.featured) + "</h2><p>" + esc(tt.featuredSub) + '</p></div><a href="#/laws">' + esc(tt.seeAll) + '</a></div><div class="grid">';
-    ["eu-ai-act", "kr-ai-basic-act", "jp-ai-promotion-act", "cn-ai-labeling", "us-ca-sb53", "vn-ai-law"].forEach(function (id) {
-      if (REG_BY_ID[id]) h += lawCard(REG_BY_ID[id]);
-    });
-    h += "</div></section>";
-
-    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.latest) + "</h2><p>" + esc(tt.latestSub) + '</p></div><a href="#/updates">' + esc(tt.seeAll) + '</a></div><div class="feed">';
-    ENTRIES.slice(0, 5).forEach(function (e) { h += updCard(e); });
-    h += "</div></section></div>";
+    var dots = '<div class="door-dots">' + ups.slice(0, 6).map(function (d, i) { return '<i style="left:' + (6 + i * 17) + '%"></i>'; }).join("") + "<span></span></div>";
+    var le = ENTRIES[0], ler = le && le.reg && REG_BY_ID[le.reg];
+    h += '<div class="wrap"><section class="block doors-sec"><div class="kp-lbl">' + esc(tt.dExplore) + '</div><div class="doors">' +
+      '<a class="door d-laws" href="#/laws"><span class="door-k">' + esc(tt.dLawsT) + '</span><b class="door-h">' + esc(tt.dLawsH(REGS.length, nj)) + '</b><span class="door-s">' + esc(tt.dLawsS) + '</span><span class="door-v flags">' + flags.join(" ") + '</span><span class="door-go">→</span></a>' +
+      '<a class="door d-tl" href="#/timeline"><span class="door-k">' + esc(tt.dTlT) + '</span><b class="door-h">' + (nx ? esc(tt.dTlH(tt.kDays(daysUntil(nx.date)))) : esc(tt.dTlS)) + '</b><span class="door-s">' + (nx ? (nr ? nr.flag + " " : "") + esc(L(nx.label)) : "") + '</span><span class="door-v">' + dots + '</span><span class="door-go">→</span></a>' +
+      '<a class="door d-cmp" href="#/compare"><span class="door-k">' + esc(tt.dCmpT) + '</span><b class="door-h">' + esc(tt.dCmpH) + '</b><span class="door-s">' + esc(tt.dCmpS) + '</span><span class="door-v">' + mini + '</span><span class="door-go">→</span></a>' +
+      '<a class="door d-news" href="#/updates"><span class="door-k">' + esc(tt.dNewsT) + (le ? newBadge(le.date) : "") + '</span><b class="door-h">' + (le ? (ler ? ler.flag + " " : "") + esc(L(le.title)) : "") + '</b><span class="door-s">' + (le ? fmt(le.date) + " · " : "") + esc(tt.dNewsS) + '</span><span class="door-go">→</span></a>' +
+      "</div></section></div>";
     return h;
   }
+
 
   function pageLaws(params) {
     var tt = t(), st = state.laws;
@@ -378,7 +342,6 @@
       '<div class="wrap">' + (function () {
         var nx = upcomingDeadlines()[0], nr = nx && REG_BY_ID[nx.reg], le = ENTRIES[0], lr = le && le.reg && REG_BY_ID[le.reg];
         return kp([
-          { k: tt.kInforce, v: REGS.filter(function (r) { return r.status === "inforce" || r.status === "phased"; }).length + '<small> / ' + REGS.length + "</small>", sub: esc(tt.status.inforce + " · " + tt.status.phased), href: "#/laws", tone: "green" },
           nx ? { k: tt.kNextDl, v: esc(tt.kDays(daysUntil(nx.date))), sub: (nr ? nr.flag + " " : "") + esc(L(nx.label)), href: nr ? "#/law/" + nr.id : "#/timeline", tone: "amber" } : { k: tt.kNextDl, v: "—", sub: esc(tt.kNoNext), tone: "amber" },
           le ? { k: tt.kLatest, v: fmt(le.date) + newBadge(le.date), sub: (lr ? lr.flag + " " : "") + esc(L(le.title)), href: "#/updates/" + le.id, tone: "blue" } : null
         ].filter(Boolean));
@@ -480,9 +443,6 @@
 
     // facts sidebar
     h += '<aside class="card facts">';
-    if (r.nextDate && daysUntil(r.nextDate.date) >= 0) {
-      h += '<div class="count-box"><b>' + esc(tt.dLeft(daysUntil(r.nextDate.date))) + "</b><span>" + esc(L(r.nextDate.label)) + "<br>" + fmt(r.nextDate.date) + "</span></div>";
-    }
     h += "<dl>" +
       "<dt>" + esc(tt.jur) + "</dt><dd>" + r.flag + " " + esc(L(r.jurisdiction)) + "</dd>" +
       "<dt>" + esc(tt.type) + "</dt><dd>" + esc(L(r.type)) + "</dd>" +
@@ -546,15 +506,6 @@
     var a = params.a || "eu", b = params.b || "kr";
     var TK = "https://ai-regulation-tracker.github.io/toolkit/#/trust/";
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.cTitle) + "</h1><p>" + esc(tt.cSub) + "</p></div></section><div class=\"wrap\">";
-    (function () {
-      var rs = R.map(function (q) { return { q: q, n: J.filter(function (j) { return cmpCell(j.id, q.id).lv >= 2; }).length }; }).sort(function (x, y) { return y.n - x.n; });
-      var js = J.map(function (j) { return { j: j, n: R.filter(function (q) { return cmpCell(j.id, q.id).lv >= 2; }).length }; }).sort(function (x, y) { return y.n - x.n; });
-      h += kp([
-        { k: tt.kMost, v: '<span class="kp-txt">' + esc(L(rs[0].q)) + "</span>", sub: esc(tt.kOf(rs[0].n, J.length)), tone: "blue" },
-        { k: tt.kRare, v: '<span class="kp-txt">' + esc(L(rs[rs.length - 1].q)) + "</span>", sub: esc(tt.kOf(rs[rs.length - 1].n, J.length)), tone: "red" },
-        { k: tt.kWidest, v: js[0].j.flag + " " + esc(L(js[0].j)), sub: esc(tt.kReqs(js[0].n)), href: "#/law/" + js[0].j.regs[0], tone: "teal" }
-      ]);
-    })();
     h += '<section class="block"><div class="cmp-figs"><div class="card fig"><h2>' + esc(tt.cFig1) + "</h2><p class=\"muted\">" + esc(tt.cFig1Sub) + "</p>" + cmpAgreeChart(false) + "</div>" +
       '<div class="card fig"><h2>' + esc(tt.cFig2) + "</h2><p class=\"muted\">" + esc(tt.cFig2Sub) + "</p>" + cmpCoverChart() + "</div></div></section>";
     // matrix
@@ -622,6 +573,7 @@
         if (!soon.length) return kp([{ k: tt.kSoon, v: "—", sub: esc(tt.kNone90), tone: "amber" }]);
         return kp(soon.map(function (d) { var r = REG_BY_ID[d.reg]; return { k: tt.kSoon + " · " + fmt(d.date), v: esc(tt.kDays(daysUntil(d.date))), sub: (r ? r.flag + " " : "") + esc(L(d.label)), href: r ? "#/law/" + r.id : "#/timeline", tone: daysUntil(d.date) <= 30 ? "red" : "amber" }; }));
       })() + '<div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div>' +
+      '<section class="block"><div class="card fig"><h2>' + esc(tt.vGrowth) + '</h2><p class="muted">' + esc(tt.vGrowthSub) + "</p>" + growthChart() + "</div></section>" +
       '<section class="block"><div class="card fig"><h2>' + esc(tt.vGantt) + '</h2><p class="muted">' + esc(tt.vGanttSub) + '</p><div id="tl-gantt"></div></div></section><div id="tl-body"></div></div>';
     return { html: h, after: function () {
       function draw() {
@@ -697,8 +649,7 @@
         var top = Object.keys(byR).sort(function (a, b) { return byR[b] - byR[a]; })[0];
         return '<section class="block" style="padding-bottom:0">' + topStory(latestMajor()) + "</section>" + kp([
           { k: tt.k30, v: String(c30.length), sub: esc(tt.k30Sub(maj)), tone: "blue" },
-          { k: tt.kActive, v: top ? esc(tt.regions[top]) : "—", sub: top ? esc(tt.kActiveSub) + " · " + byR[top] + " " + esc(tt.vItems) : "", tone: "teal" },
-          { k: tt.nLast, v: fmt(last), sub: esc(tt.updSub.split(".")[0]), tone: "amber" }
+          { k: tt.kActive, v: top ? esc(tt.regions[top]) : "—", sub: top ? esc(tt.kActiveSub) + " · " + byR[top] + " " + esc(tt.vItems) : "", tone: "teal" }
         ]);
       })() + '<section class="block"><div class="news-vis">' + newsVis() + "</div></section>" +
       '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.nRecent) + "</h2><p>" + esc(tt.nRecentSub) + '</p></div></div><div class="feed">' +
