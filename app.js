@@ -25,6 +25,12 @@
     ko: {
       brand: "AI 규제 트래커",
       navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교",
+      kNew: "NEW", kTop: "주요 소식", kRead: "자세히 →", kKey: "핵심 요약",
+      kInforce: "시행 중인 법", kNextDl: "다음 마감", kLatest: "최근 변화", kDays: function (n) { return n === 0 ? "오늘" : "D-" + n; },
+      kStatus: "현재 상태", kBinding: "의무 요건", kBindingSub: function (n) { return "신뢰성 요건 11개 중 " + n + "개가 의무"; }, kPenalty: "최대 제재", kNoNext: "예정된 일정 없음", kNoNews: "관련 뉴스 없음",
+      kSoon: "다가오는 일정", kSoonSub: "90일 이내", kNone90: "90일 안에 예정된 일정이 없습니다",
+      k30: "최근 30일 소식", k30Sub: function (n) { return "그중 주요 소식 " + n + "건"; }, kActive: "가장 활발한 지역", kActiveSub: "최근 30일 기준",
+      kMost: "가장 흔한 의무", kRare: "가장 드문 의무", kWidest: "가장 넓은 규제", kOf: function (n, all) { return all + "곳 중 " + n + "곳"; }, kReqs: function (n) { return "요건 " + n + "개 의무"; },
       vGrowth: "AI 법은 얼마나 빨리 늘고 있나", vGrowthSub: "이 사이트가 추적하는 규제의 연도별 누적 수", vPassed: "제정·공포", vLive: "시행",
       vMix: "지금 보고 있는 목록", vByStatus: "상태별", vByRegion: "지역별", vLaws: "개",
       vProfile: "신뢰성 요건 프로필", vProfileCta: "다른 나라와 비교 →", vNews: "월별 뉴스", vNewsNone: "아직 관련 뉴스가 없습니다.",
@@ -76,6 +82,12 @@
     en: {
       brand: "AI Regulation Tracker",
       navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare",
+      kNew: "NEW", kTop: "Top story", kRead: "Read more →", kKey: "Key points",
+      kInforce: "Laws in force", kNextDl: "Next deadline", kLatest: "Latest change", kDays: function (n) { return n === 0 ? "Today" : n + (n === 1 ? " day" : " days"); },
+      kStatus: "Status", kBinding: "Binding requirements", kBindingSub: function (n) { return n + " of 11 trust requirements are binding"; }, kPenalty: "Maximum penalty", kNoNext: "No upcoming date", kNoNews: "No related news",
+      kSoon: "Coming up", kSoonSub: "Within 90 days", kNone90: "Nothing scheduled in the next 90 days",
+      k30: "News in the last 30 days", k30Sub: function (n) { return n + " of them major"; }, kActive: "Most active region", kActiveSub: "Last 30 days",
+      kMost: "Most common duty", kRare: "Rarest duty", kWidest: "Broadest rules", kOf: function (n, all) { return n + " of " + all; }, kReqs: function (n) { return n + " binding requirements"; },
       vGrowth: "How fast AI laws are arriving", vGrowthSub: "Cumulative number of tracked regulations, by year", vPassed: "Passed", vLive: "In force",
       vMix: "What's in this list", vByStatus: "By status", vByRegion: "By region", vLaws: "laws",
       vProfile: "Trust requirements profile", vProfileCta: "Compare with another jurisdiction →", vNews: "News by month", vNewsNone: "No related news yet.",
@@ -210,7 +222,7 @@
     var sub = lang === "ko" ? ["일", "월", "화", "수", "목", "금", "토"][d.getDay()] + "요일" : d.toLocaleDateString("en-GB", { weekday: "long" });
     var im = e.importance || 1;
     return '<article class="card upd fade imp-' + im + (hl ? " hl" : "") + '"><div class="date">' + fmt(e.date) + "<small>" + sub + "</small></div><div>" +
-      '<span class="impb impb-' + im + '">' + esc(t().imp[im]) + "</span>" +
+      '<span class="impb impb-' + im + '">' + esc(t().imp[im]) + "</span>" + newBadge(e.date) +
       '<h3><a class="ttl" href="#/updates/' + esc(e.id) + '">' + (r ? '<span class="flag">' + r.flag + "</span> " : "") + esc(L(e.title)) + "</a></h3>" +
       "<p>" + esc(L(e.summary)) + "</p>" +
       (e.impact ? '<p class="why"><b>' + esc(t().why) + ":</b> " + esc(L(e.impact)) + "</p>" : "") +
@@ -233,6 +245,31 @@
   }
 
   /* ---------- pages ---------- */
+  function isNew(d) { var n = -daysUntil(d); return n >= 0 && n <= 7; }
+  function newBadge(d) { return isNew(d) ? '<span class="newb">' + esc(t().kNew) + "</span>" : ""; }
+  // Key-point tiles: [{k, v, sub, href, tone}]
+  function kp(items) {
+    return '<section class="kp-wrap"><div class="kp-lbl">' + esc(t().kKey) + '</div><div class="kp kp-' + items.length + '">' + items.map(function (x) {
+      var inner = '<span class="kp-k">' + esc(x.k) + '</span><b class="kp-v">' + x.v + "</b>" + (x.sub ? '<span class="kp-s">' + x.sub + "</span>" : "");
+      return x.href ? '<a class="kp-t tone-' + (x.tone || "blue") + '" href="' + x.href + '">' + inner + "</a>" : '<div class="kp-t tone-' + (x.tone || "blue") + '">' + inner + "</div>";
+    }).join("") + "</div></section>";
+  }
+  function latestMajor() { return ENTRIES.filter(function (e) { return (e.importance || 1) === 3; })[0] || ENTRIES[0]; }
+  function topStory(e) {
+    if (!e) return "";
+    var r = e.reg && REG_BY_ID[e.reg], tt = t();
+    return '<a class="topstory" href="#/updates/' + esc(e.id) + '"><span class="ts-k">' + (isNew(e.date) ? '<span class="pulse"></span>' : "") + esc(tt.kTop) + " · " + fmt(e.date) + newBadge(e.date) + "</span>" +
+      '<span class="ts-t">' + (r ? r.flag + " " : "") + esc(L(e.title)) + "</span>" +
+      '<span class="ts-s">' + esc(L(e.impact || e.summary)) + '</span><span class="ts-r">' + esc(tt.kRead) + "</span></a>";
+  }
+  function shortPenalty(r) {
+    var cj = (window.CMP_JURIS || []).filter(function (j) { return j.regs.indexOf(r.id) >= 0; })[0];
+    var f = cj && window.CMP[cj.id] && window.CMP[cj.id].fine;
+    if (f) return L(f);
+    var p = L(r.penalties) || "—"; var cut = p.split(/(?<=[.;。])\s/)[0];
+    return cut.length > 90 ? cut.slice(0, 88) + "…" : cut;
+  }
+
   function ms(d) { return d ? toDate(d).getTime() : null; }
   function monthsBack(n) {
     var now = toDate(todayStr()), out = [];
@@ -279,7 +316,7 @@
       '<div class="stat"><b>' + ups.length + "</b><span>" + esc(tt.stUpcoming) + "</span></div>" +
       "</div></div></section>";
 
-    h += '<div class="wrap">';
+    h += '<div class="wrap"><section class="block" style="padding-bottom:0">' + topStory(latestMajor()) + "</section>";
     if (nx) {
       var nr = REG_BY_ID[nx.reg];
       h += '<section class="block"><div class="dl-wrap">' +
@@ -338,7 +375,14 @@
     var tt = t(), st = state.laws;
     if (params.region) { st.region = params.region; }
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.lawsTitle) + "</h1><p>" + esc(tt.lawsSub) + "</p></div></section>" +
-      '<div class="wrap"><div class="filters">' + searchBox("q-laws", tt.search, st.q) +
+      '<div class="wrap">' + (function () {
+        var nx = upcomingDeadlines()[0], nr = nx && REG_BY_ID[nx.reg], le = ENTRIES[0], lr = le && le.reg && REG_BY_ID[le.reg];
+        return kp([
+          { k: tt.kInforce, v: REGS.filter(function (r) { return r.status === "inforce" || r.status === "phased"; }).length + '<small> / ' + REGS.length + "</small>", sub: esc(tt.status.inforce + " · " + tt.status.phased), href: "#/laws", tone: "green" },
+          nx ? { k: tt.kNextDl, v: esc(tt.kDays(daysUntil(nx.date))), sub: (nr ? nr.flag + " " : "") + esc(L(nx.label)), href: nr ? "#/law/" + nr.id : "#/timeline", tone: "amber" } : { k: tt.kNextDl, v: "—", sub: esc(tt.kNoNext), tone: "amber" },
+          le ? { k: tt.kLatest, v: fmt(le.date) + newBadge(le.date), sub: (lr ? lr.flag + " " : "") + esc(L(le.title)), href: "#/updates/" + le.id, tone: "blue" } : null
+        ].filter(Boolean));
+      })() + '<div class="filters">' + searchBox("q-laws", tt.search, st.q) +
       chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) +
       chipRow(tt.fStatus, "status", STATUS_ORDER, tt.status, st.status) +
       '</div><div id="laws-mix"></div><p class="count" id="laws-count"></p><div class="grid" id="laws-grid"></div></div>';
@@ -381,6 +425,16 @@
       '<div class="tags">' + pill(r.status) + '<span class="tag">' + esc(L(r.jurisdiction)) + '</span><span class="tag">' + esc(L(r.type)) + '</span><span class="tag">' + esc(tt.regions[r.region]) + "</span></div>" +
       "</div></section>";
 
+    var cj0 = (window.CMP_JURIS || []).filter(function (j) { return j.regs.indexOf(r.id) >= 0; })[0];
+    var nb = cj0 ? window.CMP_REQS.filter(function (q) { return cmpCell(cj0.id, q.id).lv >= 2; }).length : null;
+    var le0 = ENTRIES.filter(function (e) { return e.reg === r.id; })[0];
+    var hasNext = r.nextDate && daysUntil(r.nextDate.date) >= 0;
+    h += '<div class="wrap">' + kp([
+      { k: tt.kStatus, v: esc(tt.status[r.status]), sub: hasNext ? esc(tt.kDays(daysUntil(r.nextDate.date))) + " · " + esc(L(r.nextDate.label)) : esc(tt.kNoNext), tone: hasNext ? "amber" : "green" },
+      nb != null ? { k: tt.kBinding, v: nb + "<small> / 11</small>", sub: esc(tt.kBindingSub(nb)), href: "#/compare?a=" + cj0.id + "&b=" + (cj0.id === "eu" ? "kr" : "eu"), tone: "blue" } : null,
+      { k: tt.kPenalty, v: '<span class="kp-txt">' + esc(shortPenalty(r)) + "</span>", tone: "red" },
+      le0 ? { k: tt.kLatest, v: fmt(le0.date) + newBadge(le0.date), sub: esc(L(le0.title)), href: "#/updates/" + le0.id, tone: "teal" } : { k: tt.kLatest, v: "—", sub: esc(tt.kNoNews), tone: "teal" }
+    ].filter(Boolean)) + "</div>";
     h += '<div class="wrap"><div class="detail"><article class="article">';
     var n = 0;
     function sec(title, body) { n++; return '<section><h2><span class="num">' + String(n).padStart(2, "0") + "</span>" + esc(title) + "</h2>" + body + "</section>"; }
@@ -492,6 +546,15 @@
     var a = params.a || "eu", b = params.b || "kr";
     var TK = "https://ai-regulation-tracker.github.io/toolkit/#/trust/";
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.cTitle) + "</h1><p>" + esc(tt.cSub) + "</p></div></section><div class=\"wrap\">";
+    (function () {
+      var rs = R.map(function (q) { return { q: q, n: J.filter(function (j) { return cmpCell(j.id, q.id).lv >= 2; }).length }; }).sort(function (x, y) { return y.n - x.n; });
+      var js = J.map(function (j) { return { j: j, n: R.filter(function (q) { return cmpCell(j.id, q.id).lv >= 2; }).length }; }).sort(function (x, y) { return y.n - x.n; });
+      h += kp([
+        { k: tt.kMost, v: '<span class="kp-txt">' + esc(L(rs[0].q)) + "</span>", sub: esc(tt.kOf(rs[0].n, J.length)), tone: "blue" },
+        { k: tt.kRare, v: '<span class="kp-txt">' + esc(L(rs[rs.length - 1].q)) + "</span>", sub: esc(tt.kOf(rs[rs.length - 1].n, J.length)), tone: "red" },
+        { k: tt.kWidest, v: js[0].j.flag + " " + esc(L(js[0].j)), sub: esc(tt.kReqs(js[0].n)), href: "#/law/" + js[0].j.regs[0], tone: "teal" }
+      ]);
+    })();
     h += '<section class="block"><div class="cmp-figs"><div class="card fig"><h2>' + esc(tt.cFig1) + "</h2><p class=\"muted\">" + esc(tt.cFig1Sub) + "</p>" + cmpAgreeChart(false) + "</div>" +
       '<div class="card fig"><h2>' + esc(tt.cFig2) + "</h2><p class=\"muted\">" + esc(tt.cFig2Sub) + "</p>" + cmpCoverChart() + "</div></div></section>";
     // matrix
@@ -554,7 +617,11 @@
   function pageTimeline() {
     var tt = t(), st = state.tl;
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.tlTitle) + "</h1><p>" + esc(tt.tlSub) + "</p></div></section>" +
-      '<div class="wrap"><div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div>' +
+      '<div class="wrap">' + (function () {
+        var soon = upcomingDeadlines().filter(function (d) { return daysUntil(d.date) <= 90; }).slice(0, 3);
+        if (!soon.length) return kp([{ k: tt.kSoon, v: "—", sub: esc(tt.kNone90), tone: "amber" }]);
+        return kp(soon.map(function (d) { var r = REG_BY_ID[d.reg]; return { k: tt.kSoon + " · " + fmt(d.date), v: esc(tt.kDays(daysUntil(d.date))), sub: (r ? r.flag + " " : "") + esc(L(d.label)), href: r ? "#/law/" + r.id : "#/timeline", tone: daysUntil(d.date) <= 30 ? "red" : "amber" }; }));
+      })() + '<div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div>' +
       '<section class="block"><div class="card fig"><h2>' + esc(tt.vGantt) + '</h2><p class="muted">' + esc(tt.vGanttSub) + '</p><div id="tl-gantt"></div></div></section><div id="tl-body"></div></div>';
     return { html: h, after: function () {
       function draw() {
@@ -623,7 +690,17 @@
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.updTitle) + "</h1><p>" + esc(tt.updSub) + "</p>" +
       '<div class="news-meta"><span>' + esc(tt.nLast) + ": <b>" + fmt(last) + '</b></span><a class="rss" href="feed-' + lang + '.xml" target="_blank" rel="noopener">' +
       '<svg viewBox="0 0 24 24" width="14" height="14"><circle cx="5" cy="19" r="2" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>' + esc(tt.rss) + "</a></div></div></section>" +
-      '<div class="wrap"><section class="block"><div class="news-vis">' + newsVis() + "</div></section>" +
+      '<div class="wrap">' + (function () {
+        var c30 = ENTRIES.filter(function (e) { var n = -daysUntil(e.date); return n >= 0 && n <= 30; });
+        var maj = c30.filter(function (e) { return (e.importance || 1) === 3; }).length;
+        var byR = {}; c30.forEach(function (e) { var r = e.reg && REG_BY_ID[e.reg]; var rg = e.region || (r && r.region); byR[rg] = (byR[rg] || 0) + 1; });
+        var top = Object.keys(byR).sort(function (a, b) { return byR[b] - byR[a]; })[0];
+        return '<section class="block" style="padding-bottom:0">' + topStory(latestMajor()) + "</section>" + kp([
+          { k: tt.k30, v: String(c30.length), sub: esc(tt.k30Sub(maj)), tone: "blue" },
+          { k: tt.kActive, v: top ? esc(tt.regions[top]) : "—", sub: top ? esc(tt.kActiveSub) + " · " + byR[top] + " " + esc(tt.vItems) : "", tone: "teal" },
+          { k: tt.nLast, v: fmt(last), sub: esc(tt.updSub.split(".")[0]), tone: "amber" }
+        ]);
+      })() + '<section class="block"><div class="news-vis">' + newsVis() + "</div></section>" +
       '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.nRecent) + "</h2><p>" + esc(tt.nRecentSub) + '</p></div></div><div class="feed">' +
       recent.map(function (e) { return updCard(e, true); }).join("") + "</div></section>" +
       '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.nAll) + '</h2></div></div><div class="filters">' + searchBox("q-upd", tt.searchUpd, st.q) +
@@ -720,6 +797,7 @@
     if (!m || (name !== "laws" && name !== "updates")) document.title = tt.brand + " · AI Regulation Tracker";
 
     document.querySelectorAll("#nav-links a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-route") === name); });
+    var nn = document.querySelector('#nav-links a[data-route="updates"]'); if (nn) nn.classList.toggle("has-new", !!(ENTRIES[0] && isNew(ENTRIES[0].date)));
     if (typeof out === "string") { app.innerHTML = '<div class="fade">' + out + "</div>"; }
     else { app.innerHTML = '<div class="fade">' + out.html + "</div>"; out.after(); }
     if (!keepScroll) window.scrollTo(0, 0);
