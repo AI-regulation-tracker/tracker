@@ -6,7 +6,31 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇬🇧 영국 산업부 장관, 독립 AI법 제정 요구 거부</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
+      <guid isPermaLink="false">uk-2026-12-nolaw</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>영국 AI 규제 접근법</category>
+      <description><![CDATA[<p>조너선 레이놀즈 장관은 BBC 인터뷰에서 새 AI법을 만들면 해외에서 개발되는 프런티어 모델을 쓰지 못하게 될 수 있다며 역효과를 우려했습니다. 의회 위원회의 입법 권고가 나온 지 3주 만입니다.</p><p>출처: <a href="https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai">The Guardian</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇰🇷 과기정통부, AI기본법 과태료 계도기간 연장 검토</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-12-grace-review</link>
+      <guid isPermaLink="false">kr-2026-12-grace-review</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (AI기본법)</category>
+      <description><![CDATA[<p>내년 초 끝나는 계도기간을 늘릴지 논의 중이지만 연장 여부와 기간은 정해지지 않았습니다. 12월 중하순 공청회에서 제도 개선안을 공개할 예정입니다.</p><p>출처: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018">디지털투데이</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU AI법 '누디파이' 앱 금지 적용 시작</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-nudify</link>
+      <guid isPermaLink="false">eu-2026-12-nudify</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>EU 인공지능법 (AI Act)</category>
+      <description><![CDATA[<p>동의 없는 성적 딥페이크나 아동 성착취물을 만드는 AI는 EU에서 출시·사용할 수 없으며, 위반 시 최대 3,500만 유로 또는 전 세계 매출 7%의 과징금이 부과될 수 있습니다. 지침 초안 의견은 2027년 1월 8일까지 받습니다.</p><p>출처: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a></p>]]></description>
+    </item>
     <item>
       <title>🇬🇧 영국 의회 위원회, 'AI 안전·보안법' 제정 권고</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-11-committee</link>
