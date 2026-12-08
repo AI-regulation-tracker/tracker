@@ -24,6 +24,7 @@ window.TRACKER_ENTRIES = [
     id: "kr-2026-11-revise", date: "2026-11-16", reg: "kr-ai-basic-act", region: "asia", category: "guidance", importance: 3,
     title: { ko: "과기정통부, AI기본법 하위 법령 정비 예고", en: "MSIT to revise AI Basic Act subordinate rules" },
     summary: { ko: "제도개선 연구반에서 모은 현장 의견을 반영해, 기업 혁신을 막지 않으면서 기본권을 보호하도록 세부 규정을 손보겠다고 밝혔습니다.", en: "Drawing on its review group's findings, the ministry said it will rework detailed rules so they protect rights without blocking business innovation." },
+    impact: { ko: "시행령·가이드라인의 세부 기준이 바뀔 수 있으므로, 고영향 AI 판단과 사업자 의무 준비는 개정안이 나올 때까지 확정하지 말고 진행 상황을 지켜봐야 합니다.", en: "Detailed rules and guidelines may change, so companies should keep their high-impact AI assessments and compliance plans provisional until the revised texts are out." },
     source: { name: "ZDNet Korea", url: "https://zdnet.co.kr/view?no=20261116144303" }
   },
   {
@@ -36,12 +37,14 @@ window.TRACKER_ENTRIES = [
     id: "eu-2026-08-art50", date: "2026-08-02", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 3,
     title: { ko: "EU AI법 투명성 의무(제50조)와 집행 권한 본격 가동", en: "EU AI Act transparency duties (Art. 50) and enforcement powers kick in" },
     summary: { ko: "챗봇 고지, 딥페이크 표시 의무가 적용되고 범용 AI 모델에 대한 집행 권한이 가동됐습니다. 고위험 AI 의무는 옴니버스로 연기되었습니다.", en: "Chatbot disclosure and deepfake labelling now apply, and enforcement powers over general-purpose AI models are live. High-risk duties were postponed by the Omnibus." },
+    impact: { ko: "EU에서 챗봇을 운영하거나 생성형 콘텐츠를 배포하는 기업은 지금부터 고지·표시 의무를 지켜야 하며, 범용 AI 모델 제공자는 실제 집행을 받을 수 있습니다.", en: "Anyone running a chatbot or publishing AI-generated content in the EU must now meet the disclosure and labelling duties, and general-purpose AI model providers face real enforcement." },
     source: { name: "법률신문 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" }
   },
   {
     id: "eu-2026-07-omnibus", date: "2026-07-27", reg: "eu-ai-act", region: "europe", category: "law", importance: 3,
     title: { ko: "EU 'AI 디지털 옴니버스' 발효: 고위험 의무 2027~2028년으로 연기", en: "EU Digital Omnibus on AI in force: high-risk duties pushed to 2027–2028" },
     summary: { ko: "단독형 고위험 AI는 2027년 12월 2일, 제품 내장형은 2028년 8월 2일부터 적용됩니다. 성적 딥페이크 금지도 추가되었습니다.", en: "Stand-alone high-risk AI rules now apply from 2 December 2027 and product-embedded ones from 2 August 2028. A ban on sexual deepfakes was also added." },
+    impact: { ko: "고위험 AI 의무 준비 기간이 1~2년 늘어났지만 의무 내용 자체는 그대로이므로, 준비를 멈추기보다 일정을 다시 잡는 계기로 보는 것이 맞습니다.", en: "High-risk compliance gets one to two more years, but the duties themselves are unchanged — a reason to re-plan, not to stop preparing." },
     source: { name: "Orrick", url: "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes" }
   },
   {
@@ -72,6 +75,7 @@ window.TRACKER_ENTRIES = [
     id: "us-co-2026-05-replace", date: "2026-05-14", reg: "us-co-admt", region: "americas", category: "law", importance: 3,
     title: { ko: "콜로라도, 시행 직전 AI법 폐지하고 축소된 ADMT법으로 대체", en: "Colorado repeals its AI Act weeks before launch, replaces it with narrower ADMT law" },
     summary: { ko: "영향평가와 차별 방지 주의의무가 사라지고, 중대한 결정에 쓰이는 자동화 의사결정 기술만 규율합니다. 2027년 1월 시행.", en: "Impact assessments and the anti-discrimination duty of care are gone; only automated decision tools used in consequential decisions are covered. Effective January 2027." },
+    impact: { ko: "미국에서 가장 포괄적이던 주(州) AI 법이 크게 축소되어, 콜로라도 대응 부담이 줄고 다른 주들이 따를 모델도 바뀌었습니다.", en: "The most comprehensive US state AI law has been sharply narrowed, cutting the compliance load in Colorado and changing the template other states may follow." },
     source: { name: "DLA Piper", url: "https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation" }
   },
   {
@@ -102,12 +106,14 @@ window.TRACKER_ENTRIES = [
     id: "kr-2026-01-grace", date: "2026-01-22", reg: "kr-ai-basic-act", region: "asia", category: "enforcement", importance: 3,
     title: { ko: "과기정통부, 과태료 부과 최소 1년 유예", en: "MSIT delays administrative fines for at least one year" },
     summary: { ko: "시행과 함께 최소 1년간 과태료 부과와 사실조사를 유예하고, 그 기간 동안 안내·지원 중심으로 운영합니다. 과태료 상한은 3천만 원입니다.", en: "Fines and fact-finding are suspended for at least a year after the law takes effect, with the government focusing on guidance and support. The maximum fine is KRW 30 million." },
+    impact: { ko: "계도기간에는 과태료가 부과되지 않지만 의무 자체는 이미 시행 중이므로, 이 기간을 준비 기간으로 써야 합니다.", en: "No fines during the grace period, but the duties are already in force — use the time to get compliant." },
     source: { name: "Korea.net", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" }
   },
   {
     id: "kr-2026-01-effective", date: "2026-01-22", reg: "kr-ai-basic-act", region: "asia", category: "law", importance: 3,
     title: { ko: "AI기본법 및 시행령 시행", en: "Korea AI Basic Act and Enforcement Decree take effect" },
     summary: { ko: "산업 진흥과 신뢰·안전·투명성 의무를 함께 담은 국가 AI 법체계가 시행되었고, 사업자 의무에 관한 가이드라인 5종도 공개되었습니다.", en: "Korea's national AI framework, combining industry promotion with trust, safety and transparency duties, is now in force, along with five guidelines on operator obligations." },
+    impact: { ko: "한국에서 AI를 개발하거나 제공하는 사업자는 고영향 AI 판단, 생성형 AI 표시, 투명성 의무 등을 지켜야 하며, 일정 규모 이상의 해외 사업자는 국내 대리인을 지정해야 합니다.", en: "Companies developing or providing AI in Korea now have duties on high-impact AI assessment, generative-AI labelling and transparency, and larger foreign companies must appoint a local representative." },
     source: { name: "U.S. Trade.gov", url: "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act" }
   },
   {
@@ -120,12 +126,14 @@ window.TRACKER_ENTRIES = [
     id: "us-2026-01-statelaws", date: "2026-01-01", reg: "us-ca-sb53", region: "americas", category: "law", importance: 3,
     title: { ko: "캘리포니아 SB 53·텍사스 TRAIGA 동시 시행", en: "California SB 53 and Texas TRAIGA take effect" },
     summary: { ko: "프런티어 AI 투명성(캘리포니아)과 유해 목적 AI 금지(텍사스)가 같은 날 시행되며 미국 주 단위 AI 규제가 본격화했습니다.", en: "Frontier-AI transparency in California and bans on harmful-purpose AI in Texas started on the same day, marking the arrival of state-level AI rules in the US." },
+    impact: { ko: "연방 차원의 AI 법이 없는 상태에서 주별 규칙이 먼저 적용되기 시작해, 미국에서 서비스하는 기업은 주마다 다른 의무를 따로 확인해야 합니다.", en: "With no federal AI law, state rules now apply first, so companies operating in the US have to track obligations state by state." },
     source: { name: "Texas Attorney General", url: "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights" }
   },
   {
     id: "us-2025-12-eo", date: "2025-12-11", reg: "us-eo-14365", region: "americas", category: "policy", importance: 3,
     title: { ko: "트럼프, 주 AI법 견제 행정명령 14365호 서명", en: "Trump signs EO 14365 targeting state AI laws" },
     summary: { ko: "법무부 AI 소송 태스크포스를 만들고, 상충하는 주법을 가진 주의 일부 연방 보조금을 제한할 수 있도록 했습니다.", en: "Creates a DOJ AI Litigation Task Force and allows some federal funding to be withheld from states with conflicting AI laws." },
+    impact: { ko: "연방 정부가 주(州) AI 법에 대해 소송과 예산 압박에 나설 수 있게 되어, 주별 AI 법이 계속 유지될지 불확실성이 커졌습니다.", en: "The federal government can now challenge state AI laws in court and through funding, adding uncertainty about whether those laws will survive." },
     source: { name: "GovInfo", url: "https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm" }
   },
   {

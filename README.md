@@ -14,3 +14,8 @@ Bilingual (Korean/English) static site tracking AI laws worldwide. Live at https
 - `data/entries.js` — news updates (`TRACKER_ENTRIES`) and upcoming deadlines (`TRACKER_META.deadlines`)
 
 Dates accept `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Push to `main` and the site updates in about a minute.
+
+## News page and RSS
+- `#/updates` (also `#/news`) shows the last two weeks first, then all news grouped by month, with region / type / "Major only" filters. Each item has its own link: `#/updates/<id>`.
+- Optional field on an entry: `impact: { ko, en }` — one sentence on why it matters, shown as "Why it matters".
+- After editing `data/entries.js`, rebuild the RSS feeds: `node scripts/build-feed.js` (writes `feed-en.xml` and `feed-ko.xml`).
