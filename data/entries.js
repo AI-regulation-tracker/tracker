@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-07",
+  lastUpdated: "2026-12-08",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -25,12 +25,27 @@ window.TRACKER_ENTRIES = [
     id: "kr-2026-12-grace-review", date: "2026-12-03", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
     title: { ko: "과기정통부, AI기본법 과태료 계도기간 연장 검토", en: "MSIT weighs extending the AI Basic Act fine grace period" },
     summary: { ko: "내년 초 끝나는 계도기간을 늘릴지 논의 중이지만 연장 여부와 기간은 정해지지 않았습니다. 12월 중하순 공청회에서 제도 개선안을 공개할 예정입니다.", en: "The ministry is discussing whether to extend the grace period that ends early next year, with no decision yet on whether or how long. Proposed revisions are due at a public hearing in mid-to-late December." },
+    impact: { ko: "계도기간 연장 여부에 따라 과태료 부과 시점이 달라지므로, 12월 공청회 결과를 확인한 뒤 대응 일정을 조정해야 합니다.", en: "When fines can start depends on this decision, so companies should check the outcome of the December hearing before fixing their compliance timeline." },
     source: { name: "디지털투데이", url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018" }
+  },
+  {
+    id: "eu-2026-12-marking", date: "2026-12-02", reg: "eu-ai-act", region: "europe", category: "law", importance: 3,
+    title: { ko: "EU AI법, 기존 생성형 AI의 기계판독 표시 유예 종료", en: "EU AI Act: marking grace period ends for existing generative AI" },
+    summary: { ko: "2026년 8월 2일 이전에 EU 시장에 나온 생성형 AI 시스템도 이제 출력물에 AI 생성임을 기계가 읽을 수 있는 방식으로 표시해야 합니다(제50조 제2항).", en: "Generative AI systems placed on the EU market before 2 August 2026 must now mark their output as AI-generated in a machine-readable way (Article 50(2))." },
+    impact: { ko: "이미 서비스 중인 챗봇·이미지 생성기 등 대부분의 생성형 AI가 대상이므로, 워터마크나 메타데이터 표시가 적용됐는지 지금 확인해야 합니다.", en: "This covers most generative AI already in service, such as chatbots and image generators, so providers should confirm watermarking or metadata marking is in place now." },
+    source: { name: "VinciWorks", url: "https://vinciworks.com/?p=41550" }
+  },
+  {
+    id: "eu-2026-12-dsa-rfi", date: "2026-12-02", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 2,
+    title: { ko: "EU, 앱 마켓·검색엔진에 '누디파이' 앱 관련 정보 요청", en: "EU asks app stores and search engines about nudification apps" },
+    summary: { ko: "AI법 금지 적용 첫날 집행위원회는 디지털서비스법(DSA)에 따라 구글 플레이, 애플 앱스토어, 구글 검색, 메타에 누디파이 앱의 유통 현황과 미성년자 보호 조치를 묻는 정보 요청을 보냈습니다.", en: "On the day the AI Act ban took effect, the Commission used the Digital Services Act to ask Google Play, Apple's App Store, Google Search and Meta how nudification apps reach users and what they do to keep minors away from them." },
+    source: { name: "Euronews", url: "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect" }
   },
   {
     id: "eu-2026-12-nudify", date: "2026-12-02", reg: "eu-ai-act", region: "europe", category: "law", importance: 3,
     title: { ko: "EU AI법 '누디파이' 앱 금지 적용 시작", en: "EU AI Act ban on 'nudification' apps starts to apply" },
     summary: { ko: "동의 없는 성적 딥페이크나 아동 성착취물을 만드는 AI는 EU에서 출시·사용할 수 없으며, 위반 시 최대 3,500만 유로 또는 전 세계 매출 7%의 과징금이 부과될 수 있습니다. 지침 초안 의견은 2027년 1월 8일까지 받습니다.", en: "AI that creates non-consensual intimate deepfakes or child sexual abuse material can no longer be sold or used in the EU, with fines of up to €35 million or 7% of global turnover. Comments on draft guidelines are open until 8 January 2027." },
+    impact: { ko: "개발사뿐 아니라 이런 앱을 운영하거나 사용하는 사람도 금지 대상이므로, 이미지·영상 생성 서비스는 성적 딥페이크 생성을 막는 안전장치를 점검해야 합니다.", en: "The ban reaches those who run or use these apps, not just developers, so image and video generation services should check their safeguards against sexual deepfakes." },
     source: { name: "European Commission", url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" }
   },
   {

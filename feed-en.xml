@@ -6,7 +6,7 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>🇬🇧 UK Business Secretary rejects calls for a standalone AI law</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
@@ -21,7 +21,23 @@
       <guid isPermaLink="false">kr-2026-12-grace-review</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
-      <description><![CDATA[<p>The ministry is discussing whether to extend the grace period that ends early next year, with no decision yet on whether or how long. Proposed revisions are due at a public hearing in mid-to-late December.</p><p>Source: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018">디지털투데이</a></p>]]></description>
+      <description><![CDATA[<p>The ministry is discussing whether to extend the grace period that ends early next year, with no decision yet on whether or how long. Proposed revisions are due at a public hearing in mid-to-late December.</p><p><b>Why it matters:</b> When fines can start depends on this decision, so companies should check the outcome of the December hearing before fixing their compliance timeline.</p><p>Source: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018">디지털투데이</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU AI Act: marking grace period ends for existing generative AI</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-marking</link>
+      <guid isPermaLink="false">eu-2026-12-marking</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>Generative AI systems placed on the EU market before 2 August 2026 must now mark their output as AI-generated in a machine-readable way (Article 50(2)).</p><p><b>Why it matters:</b> This covers most generative AI already in service, such as chatbots and image generators, so providers should confirm watermarking or metadata marking is in place now.</p><p>Source: <a href="https://vinciworks.com/?p=41550">VinciWorks</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU asks app stores and search engines about nudification apps</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-dsa-rfi</link>
+      <guid isPermaLink="false">eu-2026-12-dsa-rfi</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>On the day the AI Act ban took effect, the Commission used the Digital Services Act to ask Google Play, Apple's App Store, Google Search and Meta how nudification apps reach users and what they do to keep minors away from them.</p><p>Source: <a href="https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect">Euronews</a></p>]]></description>
     </item>
     <item>
       <title>🇪🇺 EU AI Act ban on 'nudification' apps starts to apply</title>
@@ -29,7 +45,7 @@
       <guid isPermaLink="false">eu-2026-12-nudify</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category>EU Artificial Intelligence Act</category>
-      <description><![CDATA[<p>AI that creates non-consensual intimate deepfakes or child sexual abuse material can no longer be sold or used in the EU, with fines of up to €35 million or 7% of global turnover. Comments on draft guidelines are open until 8 January 2027.</p><p>Source: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a></p>]]></description>
+      <description><![CDATA[<p>AI that creates non-consensual intimate deepfakes or child sexual abuse material can no longer be sold or used in the EU, with fines of up to €35 million or 7% of global turnover. Comments on draft guidelines are open until 8 January 2027.</p><p><b>Why it matters:</b> The ban reaches those who run or use these apps, not just developers, so image and video generation services should check their safeguards against sexual deepfakes.</p><p>Source: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a></p>]]></description>
     </item>
     <item>
       <title>🇬🇧 UK parliamentary committee calls for an AI Safety and Security Bill</title>

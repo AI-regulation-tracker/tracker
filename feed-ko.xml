@@ -6,7 +6,7 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>🇬🇧 영국 산업부 장관, 독립 AI법 제정 요구 거부</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
@@ -21,7 +21,23 @@
       <guid isPermaLink="false">kr-2026-12-grace-review</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (AI기본법)</category>
-      <description><![CDATA[<p>내년 초 끝나는 계도기간을 늘릴지 논의 중이지만 연장 여부와 기간은 정해지지 않았습니다. 12월 중하순 공청회에서 제도 개선안을 공개할 예정입니다.</p><p>출처: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018">디지털투데이</a></p>]]></description>
+      <description><![CDATA[<p>내년 초 끝나는 계도기간을 늘릴지 논의 중이지만 연장 여부와 기간은 정해지지 않았습니다. 12월 중하순 공청회에서 제도 개선안을 공개할 예정입니다.</p><p><b>왜 중요한가:</b> 계도기간 연장 여부에 따라 과태료 부과 시점이 달라지므로, 12월 공청회 결과를 확인한 뒤 대응 일정을 조정해야 합니다.</p><p>출처: <a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018">디지털투데이</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU AI법, 기존 생성형 AI의 기계판독 표시 유예 종료</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-marking</link>
+      <guid isPermaLink="false">eu-2026-12-marking</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>EU 인공지능법 (AI Act)</category>
+      <description><![CDATA[<p>2026년 8월 2일 이전에 EU 시장에 나온 생성형 AI 시스템도 이제 출력물에 AI 생성임을 기계가 읽을 수 있는 방식으로 표시해야 합니다(제50조 제2항).</p><p><b>왜 중요한가:</b> 이미 서비스 중인 챗봇·이미지 생성기 등 대부분의 생성형 AI가 대상이므로, 워터마크나 메타데이터 표시가 적용됐는지 지금 확인해야 합니다.</p><p>출처: <a href="https://vinciworks.com/?p=41550">VinciWorks</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU, 앱 마켓·검색엔진에 '누디파이' 앱 관련 정보 요청</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-dsa-rfi</link>
+      <guid isPermaLink="false">eu-2026-12-dsa-rfi</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>EU 인공지능법 (AI Act)</category>
+      <description><![CDATA[<p>AI법 금지 적용 첫날 집행위원회는 디지털서비스법(DSA)에 따라 구글 플레이, 애플 앱스토어, 구글 검색, 메타에 누디파이 앱의 유통 현황과 미성년자 보호 조치를 묻는 정보 요청을 보냈습니다.</p><p>출처: <a href="https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect">Euronews</a></p>]]></description>
     </item>
     <item>
       <title>🇪🇺 EU AI법 '누디파이' 앱 금지 적용 시작</title>
@@ -29,7 +45,7 @@
       <guid isPermaLink="false">eu-2026-12-nudify</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category>EU 인공지능법 (AI Act)</category>
-      <description><![CDATA[<p>동의 없는 성적 딥페이크나 아동 성착취물을 만드는 AI는 EU에서 출시·사용할 수 없으며, 위반 시 최대 3,500만 유로 또는 전 세계 매출 7%의 과징금이 부과될 수 있습니다. 지침 초안 의견은 2027년 1월 8일까지 받습니다.</p><p>출처: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a></p>]]></description>
+      <description><![CDATA[<p>동의 없는 성적 딥페이크나 아동 성착취물을 만드는 AI는 EU에서 출시·사용할 수 없으며, 위반 시 최대 3,500만 유로 또는 전 세계 매출 7%의 과징금이 부과될 수 있습니다. 지침 초안 의견은 2027년 1월 8일까지 받습니다.</p><p><b>왜 중요한가:</b> 개발사뿐 아니라 이런 앱을 운영하거나 사용하는 사람도 금지 대상이므로, 이미지·영상 생성 서비스는 성적 딥페이크 생성을 막는 안전장치를 점검해야 합니다.</p><p>출처: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission</a></p>]]></description>
     </item>
     <item>
       <title>🇬🇧 영국 의회 위원회, 'AI 안전·보안법' 제정 권고</title>
