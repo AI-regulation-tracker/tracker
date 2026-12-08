@@ -24,7 +24,17 @@
   var T = {
     ko: {
       brand: "AI 규제 트래커",
-      navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스",
+      navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교",
+      cTitle: "나라별 신뢰할 수 있는 AI 요건 비교", cSub: "12개 법·제도가 위험관리, 투명성, 사람의 감독 같은 신뢰성 요건을 어떻게 다루는지 조항 단위로 비교합니다.",
+      cLv: { 3: "법적 의무", 2: "의무 (적용 범위 좁음)", 1: "원칙·권고·노력 의무", 0: "규정 없음", "-1": "확인 중" },
+      cFig1: "어디서 공통되고 어디서 갈리나", cFig1Sub: "요건별로 법적 의무로 정한 곳의 수 (12곳 중)",
+      cFig2: "나라별 규제 범위", cFig2Sub: "11개 요건 중 몇 개를 의무로 정했는지",
+      cMatrix: "요건 × 나라 매트릭스", cMatrixSub: "칸을 누르면 조항과 내용이 나옵니다. 요건 이름을 누르면 AI 생애주기 툴킷의 관련 도구로 이동합니다.",
+      cVs: "두 곳 나란히 비교", cVsSub: "공통점과 차이를 한눈에 봅니다.",
+      cBoth: "둘 다 의무", cOnly: function (x) { return x + "만 의무"; }, cNeither: "둘 다 의무 아님",
+      cFine: "최대 제재", cReq: "요건", cPick: "칸을 눌러 세부 내용을 보세요.", cLaw: "규제 상세 →", cTools: "관련 도구 →",
+      cBinding: function (n, all) { return n + " / " + all + "곳 의무"; }, cHomeTitle: "나라별로 무엇이 같고 다른가", cHomeSub: "신뢰성 요건 11개를 12개 법·제도에서 비교했습니다.", cHomeCta: "비교 매트릭스 보기 →",
+      cNote: "법 조문과 공식 자료를 바탕으로 정리했으며 법률 자문이 아닙니다. 하위 법령·가이드라인에 따라 달라질 수 있습니다.",
       eyebrow: "세계 AI 규제 현황", heroA: "전 세계 AI 규제를", heroB: "한눈에, 두 언어로",
       lead: "EU, 한국, 일본, 중국, 미국 각 주 등 주요 AI 법과 정책의 의무, 시행 일정, 제재를 한국어와 영어로 정리합니다.",
       ctaLaws: "규제 목록 보기", ctaTimeline: "타임라인 보기",
@@ -60,7 +70,17 @@
     },
     en: {
       brand: "AI Regulation Tracker",
-      navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News",
+      navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare",
+      cTitle: "Trustworthy AI requirements, country by country", cSub: "How 12 laws and frameworks handle risk management, transparency, human oversight and other trust requirements — compared article by article.",
+      cLv: { 3: "Binding", 2: "Binding, narrow scope", 1: "Principle / guidance / effort duty", 0: "Not addressed", "-1": "Not verified yet" },
+      cFig1: "Where they agree — and where they don't", cFig1Sub: "How many of the 12 make each requirement binding",
+      cFig2: "How much each one requires", cFig2Sub: "Binding requirements out of 11",
+      cMatrix: "Requirement × jurisdiction matrix", cMatrixSub: "Click a cell for the article and details. Click a requirement to see related tools in the AI Lifecycle Toolkit.",
+      cVs: "Compare two side by side", cVsSub: "See what they share and where they differ.",
+      cBoth: "Both require", cOnly: function (x) { return "Only " + x; }, cNeither: "Neither requires",
+      cFine: "Maximum penalty", cReq: "Requirement", cPick: "Click a cell to see the details.", cLaw: "Law details →", cTools: "Related tools →",
+      cBinding: function (n, all) { return n + " of " + all + " binding"; }, cHomeTitle: "What's common, what's different", cHomeSub: "11 trust requirements compared across 12 laws and frameworks.", cHomeCta: "Open the comparison →",
+      cNote: "Based on legal texts and official sources; not legal advice. Implementing rules and guidance may change the picture.",
       eyebrow: "Global AI rules", heroA: "Every major AI law,", heroB: "one clear view",
       lead: "Obligations, deadlines and penalties for the AI laws and policies that matter — the EU, Korea, Japan, China, US states and more — in English and Korean.",
       ctaLaws: "Browse laws", ctaTimeline: "See timeline",
@@ -262,6 +282,9 @@
     });
     h += "</div>" + leg + "</div></div></section>";
 
+    if (window.CMP) {
+      h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0 0 6px"><div><h2 style="font-size:20px">' + esc(tt.cHomeTitle) + "</h2><p>" + esc(tt.cHomeSub) + '</p></div><a href="#/compare">' + esc(tt.cHomeCta) + "</a></div>" + cmpAgreeChart(true) + "</div></section>";
+    }
     h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.featured) + "</h2><p>" + esc(tt.featuredSub) + '</p></div><a href="#/laws">' + esc(tt.seeAll) + '</a></div><div class="grid">';
     ["eu-ai-act", "kr-ai-basic-act", "jp-ai-promotion-act", "cn-ai-labeling", "us-ca-sb53", "vn-ai-law"].forEach(function (id) {
       if (REG_BY_ID[id]) h += lawCard(REG_BY_ID[id]);
@@ -371,6 +394,110 @@
       "</dl><div style='height:14px'></div></aside>";
     h += "</div></div>";
     return h;
+  }
+
+  var CMP_COLOR = { 3: "#1D4ED8", 2: "#60A5FA", 1: "#CBD5E1", 0: "transparent", "-1": "transparent" };
+  function cmpCell(j, q) { return (window.CMP[j] || {})[q] || { lv: -1, n: { ko: "확인 중", en: "Not verified yet" } }; }
+  function cmpRef(c) { return c.ref ? (typeof c.ref === "string" ? c.ref : L(c.ref)) : ""; }
+  function cmpSym(lv) { return lv === 3 ? "●" : lv === 2 ? "◐" : lv === 1 ? "○" : lv === 0 ? "–" : "?"; }
+  function cmpLegend() {
+    var tt = t();
+    return '<div class="cmp-legend">' + [3, 2, 1, 0, -1].map(function (lv) { return '<span><i class="lv lv' + lv + '">' + cmpSym(lv) + "</i>" + esc(tt.cLv[lv]) + "</span>"; }).join("") + "</div>";
+  }
+  function cmpAgreeChart(compact) {
+    var tt = t(), J = window.CMP_JURIS, R = window.CMP_REQS.slice();
+    var rows = R.map(function (q) {
+      var c = { 3: 0, 2: 0, 1: 0 };
+      J.forEach(function (j) { var lv = cmpCell(j.id, q.id).lv; if (c[lv] !== undefined) c[lv]++; });
+      return { q: q, c: c, bind: c[3] + c[2] };
+    }).sort(function (a, b) { return b.bind - a.bind || b.c[1] - a.c[1]; });
+    var h = '<div class="hbar' + (compact ? " compact" : "") + '">';
+    rows.forEach(function (r) {
+      var lab = L(r.q);
+      h += '<div class="hb-row"><span class="hb-lab">' + esc(lab) + '</span><span class="hb-track">' +
+        [3, 2, 1].map(function (lv) { return r.c[lv] ? '<span class="hb-seg lv' + lv + '" style="width:' + (r.c[lv] / J.length * 100) + '%" title="' + esc(tt.cLv[lv]) + ": " + r.c[lv] + '"></span>' : ""; }).join("") +
+        '</span><span class="hb-n">' + esc(tt.cBinding(r.bind, J.length)) + "</span></div>";
+    });
+    return h + "</div>" + cmpLegend();
+  }
+  function cmpCoverChart() {
+    var tt = t(), J = window.CMP_JURIS, R = window.CMP_REQS;
+    var rows = J.map(function (j) {
+      var c = { 3: 0, 2: 0, 1: 0 };
+      R.forEach(function (q) { var lv = cmpCell(j.id, q.id).lv; if (c[lv] !== undefined) c[lv]++; });
+      return { j: j, c: c, bind: c[3] + c[2] };
+    }).sort(function (a, b) { return b.bind - a.bind || b.c[3] - a.c[3] || b.c[1] - a.c[1]; });
+    var h = '<div class="hbar">';
+    rows.forEach(function (r) {
+      h += '<div class="hb-row"><span class="hb-lab">' + r.j.flag + " " + esc(L(r.j)) + '</span><span class="hb-track">' +
+        [3, 2, 1].map(function (lv) { return r.c[lv] ? '<span class="hb-seg lv' + lv + '" style="width:' + (r.c[lv] / R.length * 100) + '%" title="' + esc(tt.cLv[lv]) + ": " + r.c[lv] + '"></span>' : ""; }).join("") +
+        '</span><span class="hb-n">' + r.bind + " / " + R.length + "</span></div>";
+    });
+    return h + "</div>";
+  }
+  function pageCompare(params) {
+    var tt = t(), J = window.CMP_JURIS, R = window.CMP_REQS;
+    if (!J) return '<div class="wrap"><p class="empty">—</p></div>';
+    var a = params.a || "eu", b = params.b || "kr";
+    var TK = "https://ai-regulation-tracker.github.io/toolkit/#/trust/";
+    var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.cTitle) + "</h1><p>" + esc(tt.cSub) + "</p></div></section><div class=\"wrap\">";
+    h += '<section class="block"><div class="cmp-figs"><div class="card fig"><h2>' + esc(tt.cFig1) + "</h2><p class=\"muted\">" + esc(tt.cFig1Sub) + "</p>" + cmpAgreeChart(false) + "</div>" +
+      '<div class="card fig"><h2>' + esc(tt.cFig2) + "</h2><p class=\"muted\">" + esc(tt.cFig2Sub) + "</p>" + cmpCoverChart() + "</div></div></section>";
+    // matrix
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.cMatrix) + "</h2><p>" + esc(tt.cMatrixSub) + "</p></div></div>" + cmpLegend() +
+      '<div class="cmp-scroll"><table class="cmp"><thead><tr><th class="rq">' + esc(tt.cReq) + "</th>" +
+      J.map(function (j) { return '<th><a href="#/law/' + j.regs[0] + '"><span class="fl">' + j.flag + "</span>" + esc(L(j)) + "</a></th>"; }).join("") + "</tr></thead><tbody>";
+    R.forEach(function (q) {
+      h += '<tr><th class="rq"><a href="' + TK + q.trust + '" target="_blank" rel="noopener">' + esc(L(q)) + "</a></th>";
+      J.forEach(function (j) {
+        var c = cmpCell(j.id, q.id);
+        h += '<td><button type="button" class="cc lv' + c.lv + '" data-j="' + j.id + '" data-q="' + q.id + '" title="' + esc(L(j) + " · " + L(q) + (c.ref ? " · " + cmpRef(c) : "")) + '">' + cmpSym(c.lv) + "</button></td>";
+      });
+      h += "</tr>";
+    });
+    h += '<tr class="fine-row"><th class="rq">' + esc(tt.cFine) + "</th>" + J.map(function (j) { var f = (window.CMP[j.id] || {}).fine; return "<td>" + (f ? esc(L(f)) : "—") + "</td>"; }).join("") + "</tr>";
+    h += '</tbody></table></div><div class="card cmp-detail" id="cmp-detail"><p class="muted">' + esc(tt.cPick) + "</p></div></section>";
+    // vs
+    var opts = function (sel) { return J.map(function (j) { return '<option value="' + j.id + '"' + (j.id === sel ? " selected" : "") + ">" + j.flag + " " + esc(L(j)) + "</option>"; }).join(""); };
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.cVs) + "</h2><p>" + esc(tt.cVsSub) + '</p></div></div>' +
+      '<div class="vs-pick"><select id="vs-a">' + opts(a) + '</select><span>vs</span><select id="vs-b">' + opts(b) + '</select></div><div id="vs-out"></div></section>';
+    h += '<p class="muted small cmp-note">' + esc(tt.cNote) + "</p></div>";
+    return { html: h, after: function () {
+      function detail(jid, qid) {
+        var j = J.filter(function (x) { return x.id === jid; })[0], q = R.filter(function (x) { return x.id === qid; })[0], c = cmpCell(jid, qid);
+        $("cmp-detail").innerHTML = '<div class="cd-head"><span class="lv lv' + c.lv + '">' + cmpSym(c.lv) + "</span><b>" + j.flag + " " + esc(L(j)) + " · " + esc(L(q)) + "</b>" +
+          '<span class="cd-lv">' + esc(tt.cLv[c.lv]) + "</span></div>" + (c.ref ? '<div class="cd-ref">' + esc(cmpRef(c)) + "</div>" : "") + "<p>" + esc(L(c.n)) + "</p>" +
+          '<p class="cd-links"><a href="#/law/' + j.regs[0] + '">' + esc(tt.cLaw) + '</a><a href="' + TK + q.trust + '" target="_blank" rel="noopener">' + esc(tt.cTools) + "</a></p>";
+        document.querySelectorAll(".cc.sel").forEach(function (x) { x.classList.remove("sel"); });
+        var btn = document.querySelector('.cc[data-j="' + jid + '"][data-q="' + qid + '"]'); if (btn) btn.classList.add("sel");
+      }
+      document.querySelector("table.cmp").addEventListener("click", function (ev) {
+        var bt = ev.target.closest(".cc"); if (!bt) return; detail(bt.getAttribute("data-j"), bt.getAttribute("data-q"));
+      });
+      function vs() {
+        var A = $("vs-a").value, B = $("vs-b").value;
+        var ja = J.filter(function (x) { return x.id === A; })[0], jb = J.filter(function (x) { return x.id === B; })[0];
+        var groups = { both: [], a: [], b: [], none: [] };
+        R.forEach(function (q) {
+          var ca = cmpCell(A, q.id).lv >= 2, cb = cmpCell(B, q.id).lv >= 2;
+          groups[ca && cb ? "both" : ca ? "a" : cb ? "b" : "none"].push(q);
+        });
+        var chip = function (k, label, cls) { return '<div class="vs-sum ' + cls + '"><b>' + groups[k].length + "</b><span>" + esc(label) + "</span><small>" + groups[k].map(function (q) { return esc(L(q)); }).join(" · ") + "</small></div>"; };
+        var out = '<div class="vs-sums">' + chip("both", tt.cBoth, "both") + chip("a", tt.cOnly(L(ja)), "onlya") + chip("b", tt.cOnly(L(jb)), "onlyb") + chip("none", tt.cNeither, "none") + "</div>";
+        out += '<div class="vs-table">' + '<div class="vs-row vs-h"><span>' + esc(tt.cReq) + "</span><span>" + ja.flag + " " + esc(L(ja)) + "</span><span>" + jb.flag + " " + esc(L(jb)) + "</span></div>";
+        R.forEach(function (q) {
+          var ca = cmpCell(A, q.id), cb = cmpCell(B, q.id);
+          var tag = ca.lv >= 2 && cb.lv >= 2 ? "both" : ca.lv >= 2 ? "onlya" : cb.lv >= 2 ? "onlyb" : "none";
+          var cell = function (c) { return '<span class="vs-c"><i class="lv lv' + c.lv + '">' + cmpSym(c.lv) + "</i><span>" + (c.ref ? "<b>" + esc(cmpRef(c)) + "</b> " : "") + esc(L(c.n)) + "</span></span>"; };
+          out += '<div class="vs-row ' + tag + '"><span class="vs-q">' + esc(L(q)) + "</span>" + cell(ca) + cell(cb) + "</div>";
+        });
+        var fa = (window.CMP[A] || {}).fine, fb = (window.CMP[B] || {}).fine;
+        out += '<div class="vs-row"><span class="vs-q">' + esc(tt.cFine) + '</span><span class="vs-c"><span>' + (fa ? esc(L(fa)) : "—") + '</span></span><span class="vs-c"><span>' + (fb ? esc(L(fb)) : "—") + "</span></span></div></div>";
+        $("vs-out").innerHTML = out;
+        try { history.replaceState(null, "", "#/compare?a=" + A + "&b=" + B); } catch (e) {}
+      }
+      $("vs-a").addEventListener("change", vs); $("vs-b").addEventListener("change", vs); vs();
+    } };
   }
 
   function pageTimeline() {
@@ -509,6 +636,7 @@
     if (route.path === "/laws") { out = pageLaws(route.params); name = "laws"; }
     else if ((m = route.path.match(/^\/law\/(.+)$/))) { out = pageLaw(m[1]); name = "laws"; var rr = REG_BY_ID[m[1]]; document.title = (rr ? L(rr.name) + " · " : "") + tt.brand; }
     else if (route.path === "/timeline") { out = pageTimeline(); name = "timeline"; }
+    else if (route.path === "/compare") { out = pageCompare(route.params || {}); name = "compare"; }
     else if (route.path === "/updates" || route.path === "/news") { out = pageUpdates(); name = "updates"; }
     else if ((m = route.path.match(/^\/(?:updates|news)\/(.+)$/))) { out = pageNewsItem(decodeURIComponent(m[1])); name = "updates"; var ne = ENTRIES.filter(function (x) { return x.id === m[1]; })[0]; if (ne) document.title = L(ne.title) + " · " + t().brand; }
     else { out = pageHome(); }

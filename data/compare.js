@@ -1,0 +1,203 @@
+/* Trustworthy-AI requirement matrix: jurisdictions × requirements.
+   lv: 3 = binding, broad · 2 = binding but narrow scope · 1 = principle / soft law / effort duty · 0 = not addressed · -1 = not verified yet
+   ref: article or section (only when verified); n: short note {ko,en}.
+   Keep in sync with data/regulations.js. Last reviewed 2026-12-09. */
+window.CMP_JURIS = [
+  { id: "eu", regs: ["eu-ai-act"], flag: "🇪🇺", ko: "EU", en: "EU" },
+  { id: "kr", regs: ["kr-ai-basic-act"], flag: "🇰🇷", ko: "한국", en: "Korea" },
+  { id: "cn", regs: ["cn-genai-measures", "cn-ai-labeling"], flag: "🇨🇳", ko: "중국", en: "China" },
+  { id: "jp", regs: ["jp-ai-promotion-act"], flag: "🇯🇵", ko: "일본", en: "Japan" },
+  { id: "tw", regs: ["tw-ai-basic-act"], flag: "🇹🇼", ko: "대만", en: "Taiwan" },
+  { id: "vn", regs: ["vn-ai-law"], flag: "🇻🇳", ko: "베트남", en: "Vietnam" },
+  { id: "in", regs: ["in-it-rules-sgi"], flag: "🇮🇳", ko: "인도", en: "India" },
+  { id: "ca", regs: ["us-ca-sb53"], flag: "🇺🇸", ko: "캘리포니아", en: "California" },
+  { id: "ny", regs: ["us-ny-raise"], flag: "🇺🇸", ko: "뉴욕", en: "New York" },
+  { id: "tx", regs: ["us-tx-traiga"], flag: "🇺🇸", ko: "텍사스", en: "Texas" },
+  { id: "co", regs: ["us-co-admt"], flag: "🇺🇸", ko: "콜로라도", en: "Colorado" },
+  { id: "uk", regs: ["uk-approach"], flag: "🇬🇧", ko: "영국", en: "UK" }
+];
+
+window.CMP_REQS = [
+  { id: "risk", trust: "risk", ko: "위험관리", en: "Risk management" },
+  { id: "impact", trust: "impact", ko: "영향평가", en: "Impact assessment" },
+  { id: "disclose", trust: "transparency", ko: "AI 사용 고지", en: "Tell users it's AI" },
+  { id: "label", trust: "transparency", ko: "생성물 표시·딥페이크", en: "Label AI content & deepfakes" },
+  { id: "data", trust: "bias", ko: "데이터 거버넌스·차별 방지", en: "Data governance & non-discrimination" },
+  { id: "oversight", trust: "oversight", ko: "사람의 감독", en: "Human oversight" },
+  { id: "safety", trust: "safety", ko: "안전성·견고성·보안", en: "Safety, robustness & security" },
+  { id: "incident", trust: "safety", ko: "사고 보고", en: "Incident reporting" },
+  { id: "docs", trust: "transparency", ko: "문서화·등록·신고", en: "Documentation, registration & filing" },
+  { id: "banned", trust: "impact", ko: "금지 행위", en: "Prohibited practices" },
+  { id: "rep", trust: "oversight", ko: "국내 대리인", en: "Local representative" }
+];
+
+window.CMP = {
+  eu: {
+    risk: { lv: 3, ref: "Art. 9 · 55", n: { ko: "고위험 AI 위험관리체계, 시스템적 위험 범용 AI 모델의 위험 평가·완화", en: "Risk-management system for high-risk AI; risk assessment and mitigation for systemic-risk GPAI models" } },
+    impact: { lv: 2, ref: "Art. 27", n: { ko: "공공기관 등 일부 배포자의 기본권 영향평가(FRIA)", en: "Fundamental rights impact assessment for public bodies and certain deployers" } },
+    disclose: { lv: 3, ref: "Art. 50(1)", n: { ko: "AI와 상호작용한다는 사실 고지", en: "People must be told they are interacting with AI" } },
+    label: { lv: 3, ref: "Art. 50(2)·(4)", n: { ko: "생성물 기계판독 표시, 딥페이크 공개", en: "Machine-readable marking of output; deepfakes must be disclosed" } },
+    data: { lv: 3, ref: "Art. 10", n: { ko: "학습·검증·시험 데이터의 품질과 편향 점검", en: "Quality and bias checks for training, validation and test data" } },
+    oversight: { lv: 3, ref: "Art. 14", n: { ko: "고위험 AI에 사람의 효과적 감독 설계", en: "High-risk AI must be designed for effective human oversight" } },
+    safety: { lv: 3, ref: "Art. 15 · 55", n: { ko: "정확도·견고성·사이버보안, 시스템적 위험 모델의 평가·보안", en: "Accuracy, robustness and cybersecurity; evaluation and security for systemic-risk models" } },
+    incident: { lv: 3, ref: "Art. 73 · 55", n: { ko: "고위험 AI 중대 사고 보고, 시스템적 위험 모델 사고 보고", en: "Serious-incident reporting for high-risk AI and systemic-risk models" } },
+    docs: { lv: 3, ref: "Art. 11 · 12 · 49 · 53", n: { ko: "기술문서, 로그 기록, EU 데이터베이스 등록, 범용 AI 문서화", en: "Technical documentation, logging, EU database registration, GPAI documentation" } },
+    banned: { lv: 3, ref: "Art. 5", n: { ko: "사회적 점수, 잠재의식 조작, 직장·학교 감정 인식, 누디파이 앱 등 금지", en: "Bans social scoring, subliminal manipulation, emotion recognition at work or school, nudification apps and more" } },
+    rep: { lv: 3, ref: "Art. 22 · 54", n: { ko: "EU 밖 제공자는 EU 내 대리인 지정", en: "Providers outside the EU must appoint an EU representative" } },
+    fine: { ko: "최대 3,500만 유로 또는 전 세계 매출 7%", en: "Up to €35m or 7% of global turnover" }
+  },
+  kr: {
+    risk: { lv: 3, ref: { ko: "제32조 · 제34조", en: "Art. 32 · Art. 34" }, n: { ko: "고영향 AI 위험관리방안, 대규모 AI의 수명주기 위험 식별·평가·완화", en: "Risk-management plan for high-impact AI; lifecycle risk identification and mitigation for large-compute AI" } },
+    impact: { lv: 1, ref: { ko: "제35조", en: "Art. 35" }, n: { ko: "기본권 영향평가는 노력 의무 (국가기관은 평가받은 제품을 우선 고려)", en: "Fundamental-rights impact assessment is an effort duty (public bodies favour assessed products)" } },
+    disclose: { lv: 3, ref: { ko: "제31조 제1항", en: "Art. 31(1)" }, n: { ko: "고영향·생성형 AI 기반 서비스임을 이용자에게 사전 고지", en: "Users must be told in advance that a service uses high-impact or generative AI" } },
+    label: { lv: 3, ref: { ko: "제31조 제2·3항", en: "Art. 31(2)·(3)" }, n: { ko: "생성물 표시, 실제와 구분하기 어려운 딥페이크는 명확히 고지", en: "Generated output must be labelled; realistic deepfakes must be clearly flagged" } },
+    data: { lv: 2, ref: { ko: "제34조", en: "Art. 34" }, n: { ko: "고영향 AI 설명방안에 학습용 데이터 개요 포함 (별도 데이터 거버넌스 조항 없음)", en: "Only a training-data overview in the explanation plan for high-impact AI; no separate data-governance article" } },
+    oversight: { lv: 3, ref: { ko: "제34조", en: "Art. 34" }, n: { ko: "고영향 AI에 대한 사람의 관리·감독", en: "Human management and supervision of high-impact AI" } },
+    safety: { lv: 2, ref: { ko: "제32조", en: "Art. 32" }, n: { ko: "학습 연산량 기준 이상 AI에만 적용", en: "Applies only to AI above the training-compute threshold" } },
+    incident: { lv: 1, ref: { ko: "제32조", en: "Art. 32" }, n: { ko: "안전사고 모니터링·대응 체계 (보고 기한 규정은 없음)", en: "Monitoring and response for safety incidents, but no reporting deadline" } },
+    docs: { lv: 3, ref: { ko: "제32조 · 제34조", en: "Art. 32 · Art. 34" }, n: { ko: "안전성 조치 결과 제출, 고영향 AI 조치 문서화", en: "Submit safety-measure results; document high-impact AI measures" } },
+    banned: { lv: 0, n: { ko: "금지 AI 목록 없음", en: "No list of banned AI practices" } },
+    rep: { lv: 3, ref: { ko: "제36조", en: "Art. 36" }, n: { ko: "매출·이용자 기준을 넘는 해외 사업자는 국내대리인 지정", en: "Foreign operators above revenue or user thresholds must appoint a domestic agent" } },
+    fine: { ko: "최대 3,000만 원 과태료 (계도기간 운영 중)", en: "Up to KRW 30m administrative fine (grace period in effect)" }
+  },
+  cn: {
+    risk: { lv: 2, ref: { ko: "생성형 AI 조치 제17조", en: "GenAI Measures Art. 17" }, n: { ko: "여론 형성 능력이 있는 서비스는 보안 평가", en: "Security assessment for services able to shape public opinion" } },
+    impact: { lv: 0, n: { ko: "별도 영향평가 의무 없음", en: "No separate impact-assessment duty" } },
+    disclose: { lv: 2, ref: { ko: "표시방법", en: "Labelling Measures" }, n: { ko: "콘텐츠나 인터페이스에 'AI 생성' 명시 표시", en: "Explicit 'AI-generated' labels in the content or interface" } },
+    label: { lv: 3, ref: { ko: "생성형 AI 조치 제12조 · 표시방법", en: "GenAI Measures Art. 12 · Labelling Measures" }, n: { ko: "명시적 표시와 메타데이터(암묵적 표시) 의무, 표시 제거·위조 금지", en: "Explicit labels plus metadata (implicit labels); removing or forging labels is banned" } },
+    data: { lv: 3, ref: { ko: "생성형 AI 조치 제4·7·8조", en: "GenAI Measures Art. 4, 7, 8" }, n: { ko: "적법한 학습 데이터, 품질·다양성 확보, 차별 방지, 라벨링 규칙", en: "Lawful, high-quality and diverse training data; anti-discrimination; data-labelling rules" } },
+    oversight: { lv: 0, n: { ko: "사람의 감독 조항 없음", en: "No human-oversight provision" } },
+    safety: { lv: 2, ref: { ko: "생성형 AI 조치 제14조", en: "GenAI Measures Art. 14" }, n: { ko: "불법 콘텐츠 발견 시 생성 중지·시정 (콘텐츠 안전 중심)", en: "Stop and fix illegal content when found (content safety focus)" } },
+    incident: { lv: 2, ref: { ko: "생성형 AI 조치 제14조", en: "GenAI Measures Art. 14" }, n: { ko: "불법 콘텐츠를 주관 부처에 보고", en: "Report illegal content to the authorities" } },
+    docs: { lv: 3, ref: { ko: "생성형 AI 조치 제17조", en: "GenAI Measures Art. 17" }, n: { ko: "알고리즘 신고(備案)와 보안 평가", en: "Algorithm filing and security assessment" } },
+    banned: { lv: 2, ref: { ko: "생성형 AI 조치 제4조", en: "GenAI Measures Art. 4" }, n: { ko: "사회주의 핵심가치 위반 등 금지 콘텐츠 생성 금지", en: "Bans generating prohibited content, such as content against core socialist values" } },
+    rep: { lv: 0, n: { ko: "대리인 조항 없음", en: "No representative provision" } },
+    fine: { ko: "사이버보안·데이터·개인정보 관련 기존 법률에 따름", en: "Under existing cybersecurity, data and personal-information laws" }
+  },
+  jp: {
+    risk: { lv: 1, n: { ko: "정부 가이드라인, 사업자 협력 노력 의무", en: "Government guidelines; businesses have an effort duty to cooperate" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 0, n: { ko: "법률상 의무 없음", en: "No statutory duty" } },
+    label: { lv: 0, n: { ko: "법률상 의무 없음", en: "No statutory duty" } },
+    data: { lv: 0, n: { ko: "법률상 의무 없음", en: "No statutory duty" } },
+    oversight: { lv: 0, n: { ko: "법률상 의무 없음", en: "No statutory duty" } },
+    safety: { lv: 1, n: { ko: "적정성 확보를 위한 정부 지침", en: "Government guidance on appropriate AI development and use" } },
+    incident: { lv: 1, n: { ko: "정부가 유해 사례를 조사하고 사업자명을 공표할 수 있음", en: "Government may investigate harmful use and publicly name businesses" } },
+    docs: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    banned: { lv: 0, n: { ko: "금지 규정 없음", en: "No bans" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "과징금 없음 (사업자명 공표 가능)", en: "No fines (businesses can be publicly named)" }
+  },
+  tw: {
+    risk: { lv: 1, ref: { ko: "제16조", en: "Art. 16" }, n: { ko: "디지털발전부 위험 분류 체계(2026.7), 분야별 규제는 추후", en: "MODA risk-classification framework (July 2026); sector rules to follow" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 1, ref: { ko: "제4조", en: "Art. 4" }, n: { ko: "투명성·설명가능성 원칙", en: "Transparency and explainability principle" } },
+    label: { lv: 1, ref: { ko: "제5조", en: "Art. 5" }, n: { ko: "고위험 AI 응용에 표시·경고 (고위험 정의는 위임)", en: "Labels and warnings for high-risk AI applications (high-risk defined later)" } },
+    data: { lv: 1, ref: { ko: "제4조", en: "Art. 4" }, n: { ko: "프라이버시·데이터 거버넌스, 공정성 원칙", en: "Privacy, data-governance and fairness principles" } },
+    oversight: { lv: 1, ref: { ko: "제4조", en: "Art. 4" }, n: { ko: "인간 자율성 원칙", en: "Human-autonomy principle" } },
+    safety: { lv: 1, ref: { ko: "제4조", en: "Art. 4" }, n: { ko: "사이버보안·안전 원칙", en: "Cybersecurity and safety principle" } },
+    incident: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    docs: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    banned: { lv: 0, n: { ko: "금지 규정 없음", en: "No bans" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "과징금 없음 (기본법)", en: "No fines (framework act)" }
+  },
+  vn: {
+    risk: { lv: 3, ref: "Art. 9–10", n: { ko: "3단계 위험 분류와 신고, 고위험 AI의 지속적 위험관리", en: "Three-tier risk classification and notification; ongoing risk management for high-risk AI" } },
+    impact: { lv: -1, n: { ko: "확인 중", en: "Not verified yet" } },
+    disclose: { lv: 3, n: { ko: "AI와 상호작용한다는 사실을 이용자에게 명확히 고지", en: "Users must be clearly told they are dealing with AI" } },
+    label: { lv: 3, n: { ko: "AI 생성·편집 콘텐츠 공개 시 표시", en: "AI-generated or edited content must be labelled when published" } },
+    data: { lv: 3, n: { ko: "고위험 AI의 데이터 거버넌스 통제", en: "Data-governance controls for high-risk AI" } },
+    oversight: { lv: 3, n: { ko: "고위험 AI의 사람 감독", en: "Human oversight of high-risk AI" } },
+    safety: { lv: -1, n: { ko: "확인 중", en: "Not verified yet" } },
+    incident: { lv: 3, n: { ko: "고위험 AI 사고 대응 의무", en: "Incident-response duties for high-risk AI" } },
+    docs: { lv: 3, n: { ko: "국가 AI 데이터베이스 등록, 기술문서", en: "National AI database registration; technical documentation" } },
+    banned: { lv: -1, n: { ko: "확인 중", en: "Not verified yet" } },
+    rep: { lv: 3, n: { ko: "적합성 평가 대상 고위험 AI의 해외 제공자는 현지 법인 또는 대리인", en: "Foreign providers of high-risk AI needing conformity assessment need a local entity or representative" } },
+    fine: { ko: "확인 중", en: "Not verified yet" }
+  },
+  in: {
+    risk: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 0, n: { ko: "대화형 AI 고지 의무는 없음", en: "No chatbot-disclosure duty" } },
+    label: { lv: 3, n: { ko: "합성 정보(SGI)에 눈에 띄는 표시와 메타데이터", en: "Prominent labels and embedded metadata on synthetic content" } },
+    data: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    oversight: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    safety: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    incident: { lv: 0, n: { ko: "의무 없음 (불법 콘텐츠 삭제 기한은 별도)", en: "No duty (separate takedown deadlines for unlawful content)" } },
+    docs: { lv: 2, n: { ko: "대형 플랫폼은 이용자 신고를 받고 기술적으로 확인", en: "Large platforms must collect user declarations and verify them technically" } },
+    banned: { lv: 0, n: { ko: "AI 금지 행위 목록 없음", en: "No list of banned AI practices" } },
+    rep: { lv: 0, n: { ko: "이 규칙에는 없음", en: "Not in these rules" } },
+    fine: { ko: "플랫폼 면책(safe harbour) 상실 위험", en: "Platforms risk losing safe-harbour protection" }
+  },
+  ca: {
+    risk: { lv: 2, ref: "§22757.12", n: { ko: "대형 프런티어 개발사의 재앙적 위험 관리 프레임워크 공개", en: "Large frontier developers publish a framework for managing catastrophic risk" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    label: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    data: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    oversight: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    safety: { lv: 2, ref: "§22757.12", n: { ko: "프런티어 모델의 안전 기준과 평가 방식 공개", en: "Frontier-model safety standards and assessments must be published" } },
+    incident: { lv: 2, ref: "§22757.13", n: { ko: "중대 안전사고 15일 이내 보고 (임박한 위험은 24시간)", en: "Critical safety incidents reported within 15 days (24 hours if imminent danger)" } },
+    docs: { lv: 2, ref: "§22757.12", n: { ko: "새 모델 배포 시 투명성 보고서", en: "Transparency report when deploying a new model" } },
+    banned: { lv: 0, n: { ko: "금지 행위 목록 없음", en: "No list of banned practices" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "위반당 최대 100만 달러", en: "Up to $1m per violation" }
+  },
+  ny: {
+    risk: { lv: 2, n: { ko: "대형 개발사의 프런티어 AI 프레임워크 공개", en: "Large developers publish a frontier AI framework" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    label: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    data: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    oversight: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    safety: { lv: 2, n: { ko: "프런티어 모델 안전 프레임워크", en: "Frontier-model safety framework" } },
+    incident: { lv: 2, n: { ko: "중대 위해 사고 보고", en: "Report incidents of critical harm" } },
+    docs: { lv: 2, n: { ko: "배포 시 투명성 보고서, 규제기관 신고", en: "Transparency report at deployment; filing with the regulator" } },
+    banned: { lv: 0, n: { ko: "금지 행위 목록 없음", en: "No list of banned practices" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "확인 중", en: "Not verified yet" }
+  },
+  tx: {
+    risk: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    impact: { lv: 0, n: { ko: "의무 없음", en: "No duty" } },
+    disclose: { lv: 2, ref: "§552.051", n: { ko: "정부기관과 의료 서비스 제공자만 AI 사용 고지", en: "Only government agencies and healthcare providers must disclose AI use" } },
+    label: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    data: { lv: 0, n: { ko: "별도 의무 없음 (차별 목적 AI는 금지 행위에 포함)", en: "No separate duty (AI intended to discriminate is under bans)" } },
+    oversight: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    safety: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    incident: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    docs: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    banned: { lv: 3, ref: "§§552.052–.056", n: { ko: "자해·폭력 유도, 헌법상 권리 침해, 불법 차별, 아동 성착취물·불법 딥페이크 목적 AI 금지", en: "Bans AI built to incite self-harm or violence, infringe constitutional rights, discriminate unlawfully, or produce CSAM or unlawful deepfakes" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "주 법무장관의 민사 제재", en: "Civil penalties enforced by the Attorney General" }
+  },
+  co: {
+    risk: { lv: 0, n: { ko: "기존 위험관리 프로그램 의무는 삭제", en: "The former risk-management programme duty was removed" } },
+    impact: { lv: 0, n: { ko: "기존 영향평가 의무는 삭제", en: "The former impact-assessment duty was removed" } },
+    disclose: { lv: 2, n: { ko: "자동화 의사결정 기술(ADMT) 사용 시 고지", en: "Notice when automated decision-making technology is used" } },
+    label: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    data: { lv: 1, n: { ko: "기존 주 차별금지법이 ADMT에 적용 (별도 주의의무는 삭제)", en: "Existing state anti-discrimination law applies to ADMT (separate duty of care removed)" } },
+    oversight: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    safety: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    incident: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    docs: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    banned: { lv: 0, n: { ko: "금지 행위 목록 없음", en: "No list of banned practices" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "주 소비자보호법 집행", en: "Enforced under state consumer-protection law" }
+  },
+  uk: {
+    risk: { lv: 1, n: { ko: "규제기관 지침(5대 원칙: 안전성 등)", en: "Regulator guidance on five principles, including safety" } },
+    impact: { lv: 0, n: { ko: "AI 전용 의무 없음", en: "No AI-specific duty" } },
+    disclose: { lv: 1, n: { ko: "투명성 원칙", en: "Transparency principle" } },
+    label: { lv: 0, n: { ko: "AI 전용 의무 없음", en: "No AI-specific duty" } },
+    data: { lv: 1, n: { ko: "공정성 원칙 (데이터 보호법은 별도 적용)", en: "Fairness principle (data-protection law applies separately)" } },
+    oversight: { lv: 1, n: { ko: "책임성·이의제기 원칙", en: "Accountability and contestability principles" } },
+    safety: { lv: 1, n: { ko: "AI 보안연구소의 자발적 프런티어 모델 시험", en: "Voluntary frontier-model testing by the AI Security Institute" } },
+    incident: { lv: 0, n: { ko: "AI 전용 의무 없음", en: "No AI-specific duty" } },
+    docs: { lv: 0, n: { ko: "AI 전용 의무 없음", en: "No AI-specific duty" } },
+    banned: { lv: 0, n: { ko: "AI 전용 금지 없음", en: "No AI-specific bans" } },
+    rep: { lv: 0, n: { ko: "없음", en: "None" } },
+    fine: { ko: "AI 전용 과징금 없음", en: "No AI-specific fines" }
+  }
+};
