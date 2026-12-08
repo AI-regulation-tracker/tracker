@@ -25,6 +25,11 @@
     ko: {
       brand: "AI 규제 트래커",
       navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교",
+      vGrowth: "AI 법은 얼마나 빨리 늘고 있나", vGrowthSub: "이 사이트가 추적하는 규제의 연도별 누적 수", vPassed: "제정·공포", vLive: "시행",
+      vMix: "지금 보고 있는 목록", vByStatus: "상태별", vByRegion: "지역별", vLaws: "개",
+      vProfile: "신뢰성 요건 프로필", vProfileCta: "다른 나라와 비교 →", vNews: "월별 뉴스", vNewsNone: "아직 관련 뉴스가 없습니다.",
+      vGantt: "모든 규제의 일정 한눈에", vGanttSub: "막대를 누르면 규제 상세로 이동합니다. 날짜가 정해지지 않은 규제는 제외했습니다.", vWait: "제정 후 시행 전", vLiveBar: "시행 중", vNext: "다음 주요 일정",
+      vActivity: "월별 뉴스 추이", vActivitySub: "최근 12개월, 지역별", vByCat: "유형별", vByImp: "중요도별", vItems: "건",
       cTitle: "나라별 신뢰할 수 있는 AI 요건 비교", cSub: "12개 법·제도가 위험관리, 투명성, 사람의 감독 같은 신뢰성 요건을 어떻게 다루는지 조항 단위로 비교합니다.",
       cLv: { 3: "법적 의무", 2: "의무 (적용 범위 좁음)", 1: "원칙·권고·노력 의무", 0: "규정 없음", "-1": "확인 중" },
       cFig1: "어디서 공통되고 어디서 갈리나", cFig1Sub: "요건별로 법적 의무로 정한 곳의 수 (12곳 중)",
@@ -71,6 +76,11 @@
     en: {
       brand: "AI Regulation Tracker",
       navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare",
+      vGrowth: "How fast AI laws are arriving", vGrowthSub: "Cumulative number of tracked regulations, by year", vPassed: "Passed", vLive: "In force",
+      vMix: "What's in this list", vByStatus: "By status", vByRegion: "By region", vLaws: "laws",
+      vProfile: "Trust requirements profile", vProfileCta: "Compare with another jurisdiction →", vNews: "News by month", vNewsNone: "No related news yet.",
+      vGantt: "Every law's timeline at a glance", vGanttSub: "Click a bar to open the law. Regulations without fixed dates are left out.", vWait: "Passed, not yet in force", vLiveBar: "In force", vNext: "Next key date",
+      vActivity: "News activity by month", vActivitySub: "Last 12 months, by region", vByCat: "By type", vByImp: "By importance", vItems: "items",
       cTitle: "Trustworthy AI requirements, country by country", cSub: "How 12 laws and frameworks handle risk management, transparency, human oversight and other trust requirements — compared article by article.",
       cLv: { 3: "Binding", 2: "Binding, narrow scope", 1: "Principle / guidance / effort duty", 0: "Not addressed", "-1": "Not verified yet" },
       cFig1: "Where they agree — and where they don't", cFig1Sub: "How many of the 12 make each requirement binding",
@@ -223,6 +233,32 @@
   }
 
   /* ---------- pages ---------- */
+  function ms(d) { return d ? toDate(d).getTime() : null; }
+  function monthsBack(n) {
+    var now = toDate(todayStr()), out = [];
+    for (var k = n - 1; k >= 0; k--) { var d = new Date(now.getFullYear(), now.getMonth() - k, 1); out.push(d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0")); }
+    return out;
+  }
+  function monLabel(m) { var d = toDate(m + "-01"); return lang === "ko" ? (d.getMonth() + 1) + "월" : d.toLocaleDateString("en-GB", { month: "short" }); }
+  function growthChart() {
+    var tt = t(), y0 = 2023, y1 = Math.max(new Date().getFullYear() + 1, 2027), xs = [], passed = [], live = [];
+    for (var y = y0; y <= y1; y++) {
+      xs.push(String(y));
+      var end = Date.UTC(y, 11, 31, 23, 59);
+      passed.push(REGS.filter(function (r) { return r.enacted && ms(r.enacted) <= end; }).length);
+      live.push(REGS.filter(function (r) { return r.inForce && ms(r.inForce) <= end; }).length);
+    }
+    var ti = new Date().getFullYear() - y0;
+    return CH.lines(xs, [{ name: tt.vPassed, color: "#2563EB", ys: passed }, { name: tt.vLive, color: "#0D9488", ys: live }], { todayIndex: ti >= 0 && ti < xs.length ? ti : null, todayLabel: tt.today });
+  }
+  function lawsMix(list) {
+    var tt = t();
+    var st = STATUS_ORDER.map(function (k) { return { v: list.filter(function (r) { return r.status === k; }).length, color: STATUS_COLOR[k], label: tt.status[k] }; });
+    var rg = REGION_ORDER.map(function (k) { return { v: list.filter(function (r) { return r.region === k; }).length, color: REGION_COLOR[k], label: tt.regions[k], href: "#/laws?region=" + k }; });
+    return '<div class="card vis-mix"><div><h3>' + esc(tt.vByStatus) + "</h3>" + CH.donut(st, { n: list.length, label: tt.vLaws }) + "</div>" +
+      "<div><h3>" + esc(tt.vByRegion) + "</h3>" + CH.hbars(rg) + "</div></div>";
+  }
+
   function pageHome() {
     var tt = t();
     var jurs = {};
@@ -272,6 +308,7 @@
     });
     h += "</div></section>";
 
+    h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0 0 8px"><div><h2 style="font-size:20px">' + esc(tt.vGrowth) + "</h2><p>" + esc(tt.vGrowthSub) + "</p></div></div>" + growthChart() + "</div></section>";
     h += '<section class="block"><div class="card" style="padding:22px 24px"><div class="sec-head" style="margin:0"><div><h2 style="font-size:20px">' + esc(tt.byStatus) + "</h2><p>" + esc(tt.byStatusSub) + '</p></div></div><div class="statusbar">';
     var leg = '<div class="legend">';
     STATUS_ORDER.forEach(function (s) {
@@ -304,7 +341,7 @@
       '<div class="wrap"><div class="filters">' + searchBox("q-laws", tt.search, st.q) +
       chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) +
       chipRow(tt.fStatus, "status", STATUS_ORDER, tt.status, st.status) +
-      '</div><p class="count" id="laws-count"></p><div class="grid" id="laws-grid"></div></div>';
+      '</div><div id="laws-mix"></div><p class="count" id="laws-count"></p><div class="grid" id="laws-grid"></div></div>';
     return { html: h, after: function () {
       var q = $("q-laws");
       function draw() {
@@ -318,6 +355,7 @@
           return hay.indexOf(s) !== -1;
         });
         $("laws-count").textContent = tt.nLaws(list.length);
+        $("laws-mix").innerHTML = list.length ? lawsMix(list) : "";
         $("laws-grid").innerHTML = list.length ? list.map(lawCard).join("") : '<p class="empty">' + esc(tt.empty) + "</p>";
         document.querySelectorAll(".chips").forEach(function (row) {
           var key = row.getAttribute("data-key");
@@ -353,6 +391,13 @@
     h += sec(tt.obligations, '<ol class="oblig">' + ob.map(function (o, i) {
       return '<li><b style="background:' + color + '">' + (i + 1) + "</b><span>" + esc(o) + "</span></li>";
     }).join("") + "</ol>");
+    var cj = (window.CMP_JURIS || []).filter(function (j) { return j.regs.indexOf(r.id) >= 0; })[0];
+    if (cj) {
+      h += sec(tt.vProfile, '<div class="prof">' + window.CMP_REQS.map(function (q) {
+        var c = cmpCell(cj.id, q.id);
+        return '<div class="prof-row"><i class="lv lv' + c.lv + '">' + cmpSym(c.lv) + '</i><span class="prof-q">' + esc(L(q)) + '</span><span class="prof-n">' + (c.ref ? "<b>" + esc(cmpRef(c)) + "</b> " : "") + esc(L(c.n)) + "</span></div>";
+      }).join("") + "</div>" + cmpLegend() + '<p><a class="more" href="#/compare?a=' + cj.id + "&b=" + (cj.id === "eu" ? "kr" : "eu") + '">' + esc(tt.vProfileCta) + "</a></p>");
+    }
     h += sec(tt.penalties, '<div class="callout warn"><p>' + esc(L(r.penalties)) + "</p></div>");
 
     var tl = (r.timeline || []).slice().sort(function (a, b) { return sortKey(a.date).localeCompare(sortKey(b.date)); });
@@ -363,7 +408,8 @@
       tlh += '<li class="' + (fut ? "future" : "past") + '"><div class="when">' + fmt(ev.date) + (fut && ev.date.length === 10 ? " · " + esc(tt.dLeft(daysUntil(ev.date))) : "") + '</div><div class="what">' + esc(ev[lang] || ev.en) + "</div></li>";
     });
     if (!todayPlaced) tlh += '<li class="today"><div class="when">' + fmt(todayStr()) + '</div><div class="what">' + esc(tt.today) + "</div></li>";
-    h += sec(tt.timeline, tlh + "</ol>");
+    var trk = CH.track(tl.map(function (ev) { return { t: ms(ev.date), label: fmt(ev.date), sub: "", future: isFuture(ev.date) }; }), ms(todayStr()), tt.today);
+    h += sec(tt.timeline, trk + tlh + "</ol>");
 
     if (r.latest) h += sec(tt.latestStatus, '<div class="callout" style="border-left-color:' + color + '"><p>' + esc(L(r.latest)) + "</p></div>");
 
@@ -391,7 +437,12 @@
       (r.enacted ? "<dt>" + esc(tt.enacted) + "</dt><dd>" + fmt(r.enacted) + "</dd>" : "") +
       (r.inForce ? "<dt>" + esc(tt.inForce) + "</dt><dd>" + fmt(r.inForce) + "</dd>" : "") +
       "<dt>" + esc(tt.fStatus) + "</dt><dd>" + pill(r.status) + "</dd>" +
-      "</dl><div style='height:14px'></div></aside>";
+      "</dl>";
+    var mons = monthsBack(12), relAll = ENTRIES.filter(function (e) { return e.reg === r.id; });
+    h += '<div class="side-vis"><h4>' + esc(tt.vNews) + "</h4>" + (relAll.length ? CH.columns(mons.map(function (m) {
+      var n = relAll.filter(function (e) { return e.date.slice(0, 7) === m; }).length;
+      return { label: monLabel(m), parts: [{ v: n, color: color, k: tt.vItems }] };
+    }), { h: 70 }) : '<p class="muted small">' + esc(tt.vNewsNone) + "</p>") + "</div><div style='height:14px'></div></aside>";
     h += "</div></div>";
     return h;
   }
@@ -503,7 +554,8 @@
   function pageTimeline() {
     var tt = t(), st = state.tl;
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.tlTitle) + "</h1><p>" + esc(tt.tlSub) + "</p></div></section>" +
-      '<div class="wrap"><div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div><div id="tl-body"></div></div>';
+      '<div class="wrap"><div class="filters">' + chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) + '</div>' +
+      '<section class="block"><div class="card fig"><h2>' + esc(tt.vGantt) + '</h2><p class="muted">' + esc(tt.vGanttSub) + '</p><div id="tl-gantt"></div></div></section><div id="tl-body"></div></div>';
     return { html: h, after: function () {
       function draw() {
         var evs = [];
@@ -531,11 +583,35 @@
         });
         if (open) out += "</ul>";
         $("tl-body").innerHTML = out || '<p class="empty">' + esc(tt.empty) + "</p>";
+        var now = ms(todayStr());
+        var gr = REGS.filter(function (r) { return (st.region === "all" || r.region === st.region) && (r.enacted || r.inForce); }).map(function (r) {
+          var nx = r.nextDate && ms(r.nextDate.date) >= now ? ms(r.nextDate.date) : null;
+          return { label: L(r.name).replace(/\s*\(.*\)$/, ""), flag: r.flag, href: "#/law/" + r.id, a: ms(r.enacted || r.inForce), b: r.inForce && r.status !== "pending" ? ms(r.inForce) : null, n: nx, nLabel: r.nextDate ? L(r.nextDate.label) : "", color: REGION_COLOR[r.region] };
+        }).sort(function (x, y) { return (x.b || x.a) - (y.b || y.a); });
+        var mins = gr.map(function (g) { return g.a; }), maxs = gr.map(function (g) { return g.n || g.b || g.a; });
+        $("tl-gantt").innerHTML = gr.length ? CH.gantt(gr, Date.UTC(new Date(Math.min.apply(null, mins)).getFullYear(), 0, 1), Math.max(Date.UTC(new Date(Math.max.apply(null, maxs.concat([now]))).getFullYear() + 1, 0, 1), now), now, { wait: tt.vWait, live: tt.vLiveBar, next: tt.vNext, today: tt.today }) : "";
         document.querySelectorAll(".chips .chip").forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-v") === st.region); });
       }
       bindChips(document, st, draw);
       draw();
     } };
+  }
+
+  function newsVis() {
+    var tt = t(), mons = monthsBack(12);
+    var cols = mons.map(function (m) {
+      return { label: monLabel(m), parts: REGION_ORDER.map(function (rg) {
+        return { k: tt.regions[rg], color: REGION_COLOR[rg], v: ENTRIES.filter(function (e) { var r = e.reg && REG_BY_ID[e.reg]; return e.date.slice(0, 7) === m && (e.region || (r && r.region)) === rg; }).length };
+      }) };
+    });
+    var CATC = { law: "#2563EB", guidance: "#0D9488", enforcement: "#DC2626", policy: "#F59E0B" };
+    var cat = ["law", "guidance", "enforcement", "policy"].map(function (k) { return { v: ENTRIES.filter(function (e) { return e.category === k; }).length, color: CATC[k], label: tt.cat[k] }; });
+    var IMPC = { 3: "#DC2626", 2: "#F59E0B", 1: "#94A3B8" };
+    var imp = [3, 2, 1].map(function (k) { return { v: ENTRIES.filter(function (e) { return (e.importance || 1) === k; }).length, color: IMPC[k], label: tt.imp[k] }; });
+    return '<div class="card fig nv-main"><h2>' + esc(tt.vActivity) + '</h2><p class="muted">' + esc(tt.vActivitySub) + "</p>" + CH.columns(cols, { h: 150 }) +
+      '<ul class="ch-leg row">' + REGION_ORDER.map(function (rg) { return '<li><i style="background:' + REGION_COLOR[rg] + '"></i>' + esc(tt.regions[rg]) + "</li>"; }).join("") + "</ul></div>" +
+      '<div class="card fig"><h2>' + esc(tt.vByCat) + "</h2>" + CH.donut(cat, { n: ENTRIES.length, label: tt.vItems }) + "</div>" +
+      '<div class="card fig"><h2>' + esc(tt.vByImp) + "</h2>" + CH.donut(imp, { n: ENTRIES.length, label: tt.vItems }) + "</div>";
   }
 
   function pageUpdates() {
@@ -547,7 +623,8 @@
     var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.updTitle) + "</h1><p>" + esc(tt.updSub) + "</p>" +
       '<div class="news-meta"><span>' + esc(tt.nLast) + ": <b>" + fmt(last) + '</b></span><a class="rss" href="feed-' + lang + '.xml" target="_blank" rel="noopener">' +
       '<svg viewBox="0 0 24 24" width="14" height="14"><circle cx="5" cy="19" r="2" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>' + esc(tt.rss) + "</a></div></div></section>" +
-      '<div class="wrap"><section class="block"><div class="sec-head"><div><h2>' + esc(tt.nRecent) + "</h2><p>" + esc(tt.nRecentSub) + '</p></div></div><div class="feed">' +
+      '<div class="wrap"><section class="block"><div class="news-vis">' + newsVis() + "</div></section>" +
+      '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.nRecent) + "</h2><p>" + esc(tt.nRecentSub) + '</p></div></div><div class="feed">' +
       recent.map(function (e) { return updCard(e, true); }).join("") + "</div></section>" +
       '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.nAll) + '</h2></div></div><div class="filters">' + searchBox("q-upd", tt.searchUpd, st.q) +
       chipRow(tt.fRegion, "region", REGION_ORDER, tt.regions, st.region) +
