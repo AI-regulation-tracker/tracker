@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-08",
+  lastUpdated: "2026-12-11",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -15,6 +15,18 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "au-2026-12-adm", date: "2026-12-10", region: "asia", category: "law", importance: 2,
+    title: { ko: "호주, 개인정보처리방침에 자동화 의사결정 공개 의무 시행", en: "Australia: privacy policies must now disclose automated decision-making" },
+    summary: { ko: "12월 10일부터 개인정보보호법(Privacy Act) 적용 대상 기관은 개인에게 중대한 영향을 줄 수 있는 결정을 컴퓨터 프로그램이 내리거나 실질적으로 뒷받침할 경우, 사용하는 개인정보의 종류와 해당 결정의 유형을 개인정보처리방침에 밝혀야 합니다(APP 1.7–1.9). 개인정보보호청(OAIC)은 9월에 안내 자료를 냈습니다.", en: "From 10 December, organisations covered by the Privacy Act must state in their privacy policy the kinds of personal information used and the kinds of decisions made, or substantially supported, by computer programs where those decisions could significantly affect individuals (APP 1.7–1.9). The OAIC published guidance in September." },
+    source: { name: "OAIC", url: "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making" }
+  },
+  {
+    id: "eu-2026-12-pld", date: "2026-12-09", region: "europe", category: "law", importance: 2,
+    title: { ko: "EU 개정 제조물책임지침 적용 시작, AI·소프트웨어도 대상", en: "EU's revised Product Liability Directive kicks in, covering AI and software" },
+    summary: { ko: "회원국의 국내법 전환 기한이 12월 9일로 끝나, 12월 9일부터 시장에 나오는 제품에는 새 지침이 적용됩니다. 소프트웨어와 AI 시스템도 제품에 포함되며, 출시 후 업데이트나 기계학습으로 드러난 결함에 대해서도 제조자가 책임질 수 있습니다.", en: "The deadline for Member States to transpose the directive passed on 9 December, so the new rules apply to products placed on the market after 8 December. Software and AI systems count as products, and manufacturers can be liable for defects that surface after release, including through updates or machine learning." },
+    source: { name: "European Commission", url: "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en" }
+  },
   {
     id: "uk-2026-12-nolaw", date: "2026-12-06", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
     title: { ko: "영국 산업부 장관, 독립 AI법 제정 요구 거부", en: "UK Business Secretary rejects calls for a standalone AI law" },

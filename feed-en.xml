@@ -6,7 +6,21 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Australia: privacy policies must now disclose automated decision-making</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/au-2026-12-adm</link>
+      <guid isPermaLink="false">au-2026-12-adm</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>From 10 December, organisations covered by the Privacy Act must state in their privacy policy the kinds of personal information used and the kinds of decisions made, or substantially supported, by computer programs where those decisions could significantly affect individuals (APP 1.7–1.9). The OAIC published guidance in September.</p><p>Source: <a href="https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making">OAIC</a></p>]]></description>
+    </item>
+    <item>
+      <title>EU's revised Product Liability Directive kicks in, covering AI and software</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-pld</link>
+      <guid isPermaLink="false">eu-2026-12-pld</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The deadline for Member States to transpose the directive passed on 9 December, so the new rules apply to products placed on the market after 8 December. Software and AI systems count as products, and manufacturers can be liable for defects that surface after release, including through updates or machine learning.</p><p>Source: <a href="https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en">European Commission</a></p>]]></description>
+    </item>
     <item>
       <title>🇬🇧 UK Business Secretary rejects calls for a standalone AI law</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
