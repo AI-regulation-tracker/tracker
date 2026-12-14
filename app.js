@@ -34,6 +34,10 @@
       pKDuties: "적용 가능 의무", pKDutiesSub: function (n) { return n + "개 관할 기준"; }, pKCommon: "모든 지역 공통", pKCommonSub: "한 번 준비해 여러 곳에 활용",
       pKSoon: "가장 가까운 시행일", pKNone: "선택한 지역에 예정된 시행일 없음",
       pMatrix: "의무 × 지역", pMatrixSub: "● 구속력 있는 의무  ◐ 범위가 좁은 의무  ○ 원칙·노력 의무  ? 확인 필요  · 이 프로필에는 해당 없음",
+      pKBind: "구속력 있는 의무", pKBindSub: function (a, n) { return n + "개 관할 중 " + a + "곳에서 발생"; }, pKTop: "가장 많은 곳에서 요구", pKTopSub: function (k, n) { return n + "곳 중 " + k + "곳에서 구속력 있음"; },
+      pPri: "무엇부터 준비할까", pPriSub: "각 의무를 몇 개 관할에서 요구하는지 보여 줍니다. 위에 있을수록 여러 시장에 한 번에 대응됩니다.",
+      pLoad: "관할별 부담", pLoadSub: "이 프로필에 해당하는 의무 수(구속력 정도별)", pLvB: "구속력", pLvN: "좁은 범위", pLvS: "원칙·노력", pLvU: "확인 필요",
+      pIn: function (k, n) { return n + "곳 중 " + k; }, pMdPri: "우선순위",
       pCommon: "공통", pBy: "지역별 상세", pFine: "제재", pNext: "다음 일정", pNotHit: function (n) { return "이 프로필에 해당하지 않는 항목 " + n + "개"; },
       pProvSide: "주로 개발·제공자의 의무입니다. 공급자에게 근거 자료를 요청하세요.", pUnver: "아직 확인되지 않은 항목", pNoDuty: "이 프로필에 해당하는 의무가 없습니다.",
       pCopy: "요약 복사", pCopied: "복사했습니다", pShare: "링크 복사", pPrint: "인쇄", pReset: "초기화",
@@ -108,6 +112,10 @@
       pKDuties: "Duties that may apply", pKDutiesSub: function (n) { return "across " + n + (n === 1 ? " jurisdiction" : " jurisdictions"); }, pKCommon: "Needed everywhere you picked", pKCommonSub: "Prepare once, reuse in every market",
       pKSoon: "Nearest start date", pKNone: "No upcoming start dates for your picks",
       pMatrix: "Duties × jurisdictions", pMatrixSub: "● binding  ◐ binding, narrow scope  ○ principle or effort duty  ? not verified  · not triggered by your profile",
+      pKBind: "Binding duties", pKBindSub: function (a, n) { return "in " + a + " of " + n + " jurisdictions"; }, pKTop: "Most widely required", pKTopSub: function (k, n) { return "binding in " + k + " of " + n; },
+      pPri: "What to prepare first", pPriSub: "How many of your markets require each duty. The higher it sits, the more markets one piece of work covers.",
+      pLoad: "Load by jurisdiction", pLoadSub: "Duties triggered by this profile, by strength", pLvB: "Binding", pLvN: "Narrow scope", pLvS: "Principle / effort", pLvU: "Not verified",
+      pIn: function (k, n) { return k + " of " + n; }, pMdPri: "Priorities",
       pCommon: "Common", pBy: "By jurisdiction", pFine: "Penalties", pNext: "Next date", pNotHit: function (n) { return n + (n === 1 ? " item doesn't" : " items don't") + " apply to this profile"; },
       pProvSide: "Mostly the developer's duty. Ask your supplier for evidence.", pUnver: "Not verified yet", pNoDuty: "No duties triggered by this profile.",
       pCopy: "Copy summary", pCopied: "Copied", pShare: "Copy link", pPrint: "Print", pReset: "Reset",
@@ -308,6 +316,21 @@
     });
     return out;
   }
+  var PF_COL = { b: "#2563EB", n: "#93C5FD", s: "#CBD5E1", u: "#F59E0B" };
+  function profStats(pf, res, js) {
+    return window.CMP_REQS.map(function (q) {
+      var o = { q: q, b: 0, n: 0, s: 0, u: 0, where: [] };
+      js.forEach(function (x) { var r = res[x.id].filter(function (y) { return y.q.id === q.id; })[0]; if (!r.hit) return; var lv = r.c.lv; o[lv === 3 ? "b" : lv === 2 ? "n" : lv === 1 ? "s" : "u"]++; o.where.push(x); });
+      o.bind = o.b + o.n; o.tot = o.where.length; return o;
+    }).filter(function (o) { return o.tot; }).sort(function (a, b) { return b.bind - a.bind || b.tot - a.tot; });
+  }
+  function pfBar(parts, max) {
+    return '<span class="pf-bar">' + parts.filter(function (p) { return p[0]; }).map(function (p) { return '<span style="width:' + (p[0] / max * 100) + "%;background:" + p[1] + '" title="' + esc(p[2] + ": " + p[0]) + '"></span>'; }).join("") + "</span>";
+  }
+  function pfLegend() {
+    var tt = t();
+    return '<div class="pf-leg">' + [["b", tt.pLvB], ["n", tt.pLvN], ["s", tt.pLvS], ["u", tt.pLvU]].map(function (x) { return '<span><i style="background:' + PF_COL[x[0]] + '"></i>' + esc(x[1]) + "</span>"; }).join("") + "</div>";
+  }
   function pageProfiler(params) {
     var tt = t(), pf = profParse(params || {}), J = window.CMP_JURIS, R = window.CMP_REQS;
     var chip = function (grp, val, on, label) { return '<button type="button" class="chip' + (on ? " on" : "") + '" data-g="' + grp + '" data-v="' + val + '">' + label + "</button>"; };
@@ -344,12 +367,32 @@
     var dates = [];
     js.forEach(function (x) { x.regs.forEach(function (id) { var r = REG_BY_ID[id]; if (r && r.nextDate && daysUntil(r.nextDate.date) >= 0) dates.push({ r: r, d: r.nextDate }); }); });
     dates.sort(function (a, b) { return a.d.date.localeCompare(b.d.date); });
+    var st = profStats(pf, res, js), nb = 0, jb = 0;
+    js.forEach(function (x) { var k = res[x.id].filter(function (r) { return r.hit && r.c.lv >= 2; }).length; nb += k; if (k) jb++; });
+    var top = st[0];
     var h = kp([
-      { k: tt.pKDuties, v: String(rows.length) + "<small> / " + R.length + "</small>", sub: esc(tt.pKDutiesSub(js.length)), tone: "blue" },
-      { k: tt.pKCommon, v: String(js.length > 1 ? common.length : rows.length), sub: esc(tt.pKCommonSub), tone: "green" },
-      dates[0] ? { k: tt.pKSoon + " · " + fmt(dates[0].d.date), v: esc(tt.kDays(daysUntil(dates[0].d.date))), sub: dates[0].r.flag + " " + esc(L(dates[0].d.label)), href: "#/law/" + dates[0].r.id, tone: "amber" }
+      { k: tt.pKBind, v: String(nb), sub: esc(tt.pKBindSub(jb, js.length)), tone: "blue" },
+      top && top.bind ? { k: tt.pKTop, v: '<span class="kp-txt">' + esc(L(top.q)) + "</span>", sub: esc(tt.pKTopSub(top.bind, js.length)) + (js.length > 1 && common.length ? " · " + esc(tt.pKCommon) + ": " + common.length : ""), tone: "green" }
+        : { k: tt.pKTop, v: "—", sub: esc(tt.pNoDuty), tone: "green" },
+      dates[0] ? { k: tt.pKSoon + " · " + fmt(dates[0].d.date), v: esc(tt.kDays(daysUntil(dates[0].d.date))), sub: dates[0].r.flag + " " + esc(L(dates[0].r.jurisdiction)) + " · " + esc(L(dates[0].d.label)) + (dates[1] && dates[1].d.date === dates[0].d.date ? " (+" + (dates.filter(function (d) { return d.d.date === dates[0].d.date; }).length - 1) + ")" : ""), href: "#/law/" + dates[0].r.id, tone: "amber" }
                : { k: tt.pKSoon, v: "—", sub: esc(tt.pKNone), tone: "amber" }
     ]);
+    if (st.length) {
+      h += '<section class="block pf-viz"><div class="card pf-pri"><h2>' + esc(tt.pPri) + '</h2><p class="muted">' + esc(tt.pPriSub) + "</p>" + pfLegend() + '<div class="pf-rows">' +
+        st.map(function (o) {
+          return '<div class="pf-r"><span class="pf-rl">' + esc(L(o.q)) + "</span>" + pfBar([[o.b, PF_COL.b, tt.pLvB], [o.n, PF_COL.n, tt.pLvN], [o.s, PF_COL.s, tt.pLvS], [o.u, PF_COL.u, tt.pLvU]], js.length) +
+            '<span class="pf-rn"><b>' + o.bind + "</b>/" + js.length + '</span><span class="pf-rf">' + o.where.map(function (x) { return '<span title="' + esc(L(x)) + '">' + x.flag + "</span>"; }).join("") + "</span></div>";
+        }).join("") + "</div></div>";
+      if (js.length > 1) {
+        var ld = js.map(function (x) { var c = { b: 0, n: 0, s: 0, u: 0 }; res[x.id].forEach(function (r) { if (!r.hit) return; var lv = r.c.lv; c[lv === 3 ? "b" : lv === 2 ? "n" : lv === 1 ? "s" : "u"]++; }); c.x = x; c.t = c.b + c.n + c.s + c.u; return c; })
+          .sort(function (a, b2) { return (b2.b + b2.n) - (a.b + a.n) || b2.t - a.t; });
+        var mx = Math.max.apply(null, ld.map(function (c) { return c.t; }).concat([1]));
+        h += '<div class="card pf-load"><h2>' + esc(tt.pLoad) + '</h2><p class="muted">' + esc(tt.pLoadSub) + '</p><div class="pf-rows">' + ld.map(function (c) {
+          return '<a class="pf-r" href="#pf-' + c.x.id + '"><span class="pf-rl">' + c.x.flag + " " + esc(L(c.x)) + "</span>" + pfBar([[c.b, PF_COL.b, tt.pLvB], [c.n, PF_COL.n, tt.pLvN], [c.s, PF_COL.s, tt.pLvS], [c.u, PF_COL.u, tt.pLvU]], mx) + '<span class="pf-rn"><b>' + (c.b + c.n) + "</b>" + (c.s + c.u ? "+" + (c.s + c.u) : "") + "</span></a>";
+        }).join("") + "</div></div>";
+      }
+      h += "</section>";
+    }
     // matrix
     h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pMatrix) + "</h2><p>" + esc(tt.pMatrixSub) + '</p></div><div class="pf-acts"><button type="button" class="chip" id="pf-copy">' + esc(tt.pCopy) + '</button><button type="button" class="chip" id="pf-share">' + esc(tt.pShare) + '</button><button type="button" class="chip" id="pf-print">' + esc(tt.pPrint) + "</button></div></div>";
     if (!rows.length) h += '<div class="card pf-card"><p class="empty">' + esc(tt.pNoDuty) + "</p></div>";
@@ -385,6 +428,10 @@
   }
   function profMarkdown(pf) {
     var tt = t(), res = profResult(pf), out = ["# " + tt.pTitle, ""];
+    var jsel = window.CMP_JURIS.filter(function (x) { return pf.j.indexOf(x.id) >= 0; });
+    out.push("## " + tt.pMdPri);
+    profStats(pf, res, jsel).forEach(function (o) { out.push("- " + L(o.q) + ": " + tt.pLvB + " " + tt.pIn(o.bind, jsel.length) + " (" + o.where.map(function (x) { return L(x); }).join(", ") + ")"); });
+    out.push("");
     window.CMP_JURIS.filter(function (x) { return pf.j.indexOf(x.id) >= 0; }).forEach(function (x) {
       out.push("## " + x.flag + " " + L(x));
       res[x.id].filter(function (r) { return r.hit; }).forEach(function (r) { var ref = cmpRef(r.c); out.push("- " + cmpSym(r.c.lv) + " " + L(r.q) + (ref ? " (" + ref + ")" : "") + ": " + (r.c.lv < 0 ? tt.pUnver : L(r.c.n))); });
@@ -401,7 +448,7 @@
     var c = $("pf-copy"); if (c) c.addEventListener("click", function () { cp(profMarkdown(pf), c); });
     var s2 = $("pf-share"); if (s2) s2.addEventListener("click", function () { cp(location.href.split("#")[0] + profHash(pf), s2); });
     var pr = $("pf-print"); if (pr) pr.addEventListener("click", function () { document.querySelectorAll(".pf-j details").forEach(function (d) { d.open = true; }); window.print(); });
-    document.querySelectorAll(".pf-mx a").forEach(function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); var el = document.getElementById(a.getAttribute("href").slice(1)); if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" }); el.classList.add("pf-flash"); setTimeout(function () { el.classList.remove("pf-flash"); }, 1200); } }); });
+    document.querySelectorAll(".pf-mx a, .pf-load a").forEach(function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); var el = document.getElementById(a.getAttribute("href").slice(1)); if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" }); el.classList.add("pf-flash"); setTimeout(function () { el.classList.remove("pf-flash"); }, 1200); } }); });
   }
 
   /* ---------- pages ---------- */
