@@ -47,6 +47,8 @@
       pLayers: "적용 층위", pLayersSub: "모든 시장에 공통으로 깔리는 기본 층 위에, 시장별로 추가 층이 쌓입니다.",
       pL1: "공통 기본 층", pL1s: "선택한 모든 관할에서 구속력 있음", pL2: "시장별 추가 층", pL2s: "해당 시장에서만 구속력 있음", pL3: "원칙·확인 필요", pL3s: "구속력은 없거나 아직 확인되지 않음", pLNone: "해당 없음",
       pWhy: "적용 이유", pNotReq: "AI법상 없음",
+      pOther: "AI 법 밖에서 함께 볼 법", pOtherSub: "개인정보·차별금지·금융·의료·사이버보안·플랫폼 법 등 활용 분야와 데이터에 따라 함께 적용되는 법입니다.", pOtherCov: "현재 EU와 한국만 정리되어 있습니다. 다른 관할은 순차 추가 예정입니다.",
+      pKOther: "함께 볼 다른 법", pKOtherSub: function (n) { return n + "개 조항이 이 프로필에 해당"; }, pAlso: "다른 법에서", pOtherLaw: "다른 법이 다룸", pFrom: "적용 시작", pSrc: "출처", pNoOther: "이 프로필에 해당하는 다른 법이 없습니다.",
       pCommon: "공통", pBy: "지역별 상세", pFine: "제재", pNext: "다음 일정", pNotHit: function (n) { return "이 프로필에 해당하지 않는 항목 " + n + "개"; },
       pProvSide: "주로 개발·제공자의 의무입니다. 공급자에게 근거 자료를 요청하세요.", pUnver: "아직 확인되지 않은 항목", pNoDuty: "이 프로필에 해당하는 의무가 없습니다.",
       pCopy: "요약 복사", pCopied: "복사했습니다", pShare: "링크 복사", pPrint: "인쇄", pReset: "초기화",
@@ -134,6 +136,8 @@
       pLayers: "Layers that apply", pLayersSub: "A shared base layer applies in every market; each market then adds its own layer on top.",
       pL1: "Shared base layer", pL1s: "Binding in every jurisdiction you picked", pL2: "Market add-on layers", pL2s: "Binding only in that market", pL3: "Principles / to verify", pL3s: "Not binding, or not verified yet", pLNone: "None",
       pWhy: "Why", pNotReq: "Not in AI law",
+      pOther: "Laws beyond the AI acts", pOtherSub: "Privacy, equality, finance, medical-device, cybersecurity and platform laws that also apply, depending on the use and the data.", pOtherCov: "So far this covers the EU and Korea. Other jurisdictions will follow.",
+      pKOther: "Other laws to check", pKOtherSub: function (n) { return n + " provisions match this profile"; }, pAlso: "From other laws", pOtherLaw: "Covered by another law", pFrom: "Applies from", pSrc: "Source", pNoOther: "No other laws match this profile.",
       pCommon: "Common", pBy: "By jurisdiction", pFine: "Penalties", pNext: "Next date", pNotHit: function (n) { return n + (n === 1 ? " item doesn't" : " items don't") + " apply to this profile"; },
       pProvSide: "Mostly the developer's duty. Ask your supplier for evidence.", pUnver: "Not verified yet", pNoDuty: "No duties triggered by this profile.",
       pCopy: "Copy summary", pCopied: "Copied", pShare: "Copy link", pPrint: "Print", pReset: "Reset",
@@ -308,10 +312,10 @@
   var US_J = { ca: 1, ny: 1, tx: 1, co: 1 };
   function profParse(p) {
     var sp = function (v) { return v ? String(v).split(",").filter(Boolean) : []; };
-    return { j: p.j ? sp(p.j) : ["eu", "kr"], home: p.home || "kr", use: p.use || "other", f: sp(p.f), role: p.role === "dep" ? "dep" : "prov", org: p.org === "gov" ? "gov" : "co" };
+    return { j: p.j ? sp(p.j) : ["eu", "kr"], home: p.home || "kr", use: p.use || "other", f: p.f == null ? ["pdata"] : sp(p.f), role: p.role === "dep" ? "dep" : "prov", org: p.org === "gov" ? "gov" : "co" };
   }
   function profHash(pf) {
-    return "#/profiler?j=" + pf.j.join(",") + "&home=" + pf.home + "&use=" + pf.use + (pf.f.length ? "&f=" + pf.f.join(",") : "") + "&role=" + pf.role + "&org=" + pf.org;
+    return "#/profiler?j=" + pf.j.join(",") + "&home=" + pf.home + "&use=" + pf.use + "&f=" + pf.f.join(",") + "&role=" + pf.role + "&org=" + pf.org;
   }
   function profFlags(pf, j) {
     var u = (window.PROF_USES || []).filter(function (x) { return x.id === pf.use; })[0] || {};
@@ -335,6 +339,11 @@
     return out;
   }
   var PF_CONDS = [["all", "cAll", "#64748B"], ["hi", "cHi", "#DC2626"], ["a:health", "cHealth", "#E11D48"], ["a:credit", "cCredit", "#E11D48"], ["gen", "cGen", "#7C3AED"], ["chat", "cChat", "#0891B2"], ["gpai", "cGpai", "#4F46E5"], ["frontier", "cFrontier", "#9333EA"], ["platform", "cPlatform", "#0D9488"], ["gov", "cGov", "#CA8A04"], ["foreign", "cForeign", "#EA580C"]];
+  function domLinks(pf, j) {
+    var set = profFlags(pf, j);
+    return (window.DOM_LAWS || []).filter(function (d) { return d.j === j && d.when.some(function (g) { return g.every(function (x) { return set[x]; }); }); });
+  }
+  function domFor(pf, j, q) { return domLinks(pf, j).filter(function (d) { return d.duties.indexOf(q) >= 0; }); }
   function profWhy(pf, j, q) {
     var sc = ((window.PROF_SCOPE || {})[j] || {})[q] || [], set = profFlags(pf, j);
     var g = sc.filter(function (g) { return g.every(function (x) { return set[x]; }); })[0];
@@ -400,6 +409,7 @@
       { k: tt.pKBind, v: String(nb), sub: esc(tt.pKBindSub(jb, js.length)), tone: "blue" },
       top && top.bind ? { k: tt.pKTop, v: '<span class="kp-txt">' + esc(L(top.q)) + "</span>", sub: esc(tt.pKTopSub(top.bind, js.length)) + (js.length > 1 && common.length ? " · " + esc(tt.pKCommon) + ": " + common.length : ""), tone: "green" }
         : { k: tt.pKTop, v: "—", sub: esc(tt.pNoDuty), tone: "green" },
+      (function () { var n = 0, kinds = {}; js.forEach(function (x) { domLinks(pf, x.id).forEach(function (d) { n++; kinds[d.kind] = 1; }); }); return { k: tt.pKOther, v: String(n), sub: esc(tt.pKOtherSub(n)) + (n ? " · " + Object.keys(kinds).map(function (k) { return esc(L(DOM_KINDS[k])); }).join(", ") : ""), href: "#pf-other", tone: "red" }; })(),
       dates[0] ? { k: tt.pKSoon + " · " + fmt(dates[0].d.date), v: esc(tt.kDays(daysUntil(dates[0].d.date))), sub: dates[0].r.flag + " " + esc(L(dates[0].r.jurisdiction)) + " · " + esc(L(dates[0].d.label)) + (dates[1] && dates[1].d.date === dates[0].d.date ? " (+" + (dates.filter(function (d) { return d.d.date === dates[0].d.date; }).length - 1) + ")" : ""), href: "#/law/" + dates[0].r.id, tone: "amber" }
                : { k: tt.pKSoon, v: "—", sub: esc(tt.pKNone), tone: "amber" }
     ]);
@@ -411,9 +421,9 @@
         '<div class="card pf-range"><div class="pf-rg-h"><span></span><div class="pf-rg-scale">' + LV.map(function (l) { return "<span>" + esc(l[1]) + "</span>"; }).join("") + "</div><span></span></div>";
       st.forEach(function (o) {
         var by = { 0: [], 1: [], 2: [], 3: [], u: [] };
-        js.forEach(function (x) { var r = cell(x.id, o.q.id), lv = r.hit ? r.c.lv : 0; (lv < 0 ? by.u : by[lv]).push({ x: x, r: r, lv: lv }); });
+        js.forEach(function (x) { var r = cell(x.id, o.q.id), lv = r.hit ? r.c.lv : 0; (lv < 0 ? by.u : by[lv]).push({ x: x, r: r, lv: lv, dom: domFor(pf, x.id, o.q.id) }); });
         var lvs = [0, 1, 2, 3].filter(function (k) { return by[k].length; }), lo = lvs[0], hi = lvs[lvs.length - 1];
-        var fl = function (arr) { return arr.map(function (e) { return '<span class="pf-f" title="' + esc(L(e.x)) + '">' + e.x.flag + "</span>"; }).join(""); };
+        var fl = function (arr) { return arr.map(function (e) { var o2 = e.lv === 0 && e.dom && e.dom.length; return '<span class="pf-f' + (o2 ? " pf-f-o" : "") + '" title="' + esc(L(e.x) + (o2 ? " · " + tt.pOtherLaw + ": " + e.dom.map(function (d) { return L(d.law) + " " + L(d.ref); }).join("; ") : "")) + '">' + e.x.flag + "</span>"; }).join(""); };
         h += '<details class="pf-rg"><summary><span class="pf-rg-l">' + esc(L(o.q)) + '</span><div class="pf-rg-strip">' +
           (lvs.length ? '<span class="pf-band" style="left:' + (lo * 25) + "%;width:" + ((hi - lo + 1) * 25) + '%"></span>' : "") +
           [0, 1, 2, 3].map(function (k) { return '<div class="pf-rg-c c' + k + '">' + fl(by[k]) + "</div>"; }).join("") + "</div>" +
@@ -421,11 +431,11 @@
           '<div class="pf-rg-d">' + [3, 2, 1].concat(["u", 0]).filter(function (k) { return by[k].length; }).map(function (k) {
             var tag = k === hi && k ? tt.pCeil : k === lo && lvs.length > 1 ? tt.pFloor : "";
             return '<div class="pf-rg-lv"><div class="pf-rg-k k' + k + '">' + esc(k === "u" ? tt.lvU : LV[k][1]) + (tag ? " · <b>" + esc(tag) + "</b>" : "") + "</div>" +
-              (k === 0 ? '<p class="muted">' + by[0].map(function (e) { return e.x.flag + " " + esc(L(e.x)); }).join(" · ") + "</p>" :
+              (k === 0 ? '<p class="muted">' + by[0].map(function (e) { return e.x.flag + " " + esc(L(e.x)); }).join(" · ") + "</p>" + by[0].filter(function (e) { return e.dom.length; }).map(function (e) { return e.dom.map(function (d) { return '<p class="pf-dom"><b>' + e.x.flag + " " + esc(tt.pOtherLaw) + ":</b> " + esc(L(d.law)) + ' <span class="pf-ref">' + esc(L(d.ref)) + "</span> " + esc(L(d.note)) + "</p>"; }).join(""); }).join("") :
               by[k].map(function (e) { var ref = cmpRef(e.r.c); return '<p><b>' + e.x.flag + " " + esc(L(e.x)) + "</b>" + (ref ? ' <span class="pf-ref">' + esc(ref) + "</span>" : "") + " " + esc(k === "u" ? tt.pUnver : L(e.r.c.n)) + "</p>"; }).join("")) + "</div>";
           }).join("") + "</div></details>";
       });
-      h += "</div></section>";
+      h += '<p class="pf-cov pf-rg-leg"><span class="pf-f pf-f-o">🏳</span> ' + esc(tt.pOtherLaw) + " · " + esc(tt.pOtherCov) + "</p></div></section>";
       // layers
       var L1 = js.length > 1 ? common : st.filter(function (o) { return o.bind; }).map(function (o) { return o.q; });
       var chipQ = function (q) { return '<span class="pf-q-chip">' + esc(L(q)) + "</span>"; };
@@ -445,6 +455,21 @@
       }
       h += "</section>";
     }
+    // other laws
+    (function () {
+      var any = 0, inner = js.map(function (x) {
+        if ((window.DOM_COVERED || []).indexOf(x.id) < 0) return "";
+        var ls = domLinks(pf, x.id); any += ls.length;
+        var byK = {}; ls.forEach(function (d) { (byK[d.kind] = byK[d.kind] || []).push(d); });
+        return '<div class="pf-oj"><div class="pf-oj-h"><span class="pf-fl">' + x.flag + "</span><b>" + esc(L(x)) + '</b><span class="pf-cnt">' + ls.length + "</span></div>" +
+          (ls.length ? Object.keys(DOM_KINDS).filter(function (k) { return byK[k]; }).map(function (k) {
+            return '<div class="pf-ok"><span class="pf-ok-t" style="--c:' + DOM_KINDS[k].color + '">' + esc(L(DOM_KINDS[k])) + "</span>" + byK[k].map(function (d) {
+              return '<div class="pf-ol"><div><b>' + esc(L(d.law)) + '</b> <span class="pf-ref">' + esc(L(d.ref)) + "</span>" + (d.from && daysUntil(d.from) > 0 ? ' <span class="pf-from">' + esc(tt.pFrom) + " " + fmt(d.from) + "</span>" : "") + "</div><p>" + esc(L(d.note)) + '</p><div class="pf-ol-f">' + d.duties.map(function (q) { var qq = window.CMP_REQS.filter(function (z) { return z.id === q; })[0]; return '<span class="pf-q-chip">' + esc(L(qq)) + "</span>"; }).join("") + '<a href="' + esc(d.source.url) + '" target="_blank" rel="noopener">' + esc(tt.pSrc) + ": " + esc(d.source.name) + " ↗</a></div></div>";
+            }).join("") + "</div>";
+          }).join("") : '<p class="muted">' + esc(tt.pNoOther) + "</p>") + "</div>";
+      }).join("");
+      h += '<section class="block" id="pf-other"><div class="sec-head"><div><h2>' + esc(tt.pOther) + "</h2><p>" + esc(tt.pOtherSub) + '</p></div></div><div class="card pf-other">' + (inner || '<p class="muted">' + esc(tt.pNoOther) + "</p>") + '<p class="pf-cov">' + esc(tt.pOtherCov) + "</p></div></section>";
+    })();
     // per jurisdiction
     h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pBy) + '</h2></div></div><div class="pf-js">';
     js.forEach(function (x) {
@@ -458,6 +483,7 @@
           return '<li class="pl' + (r.c.lv < 0 ? "u" : r.c.lv) + (prov ? " prov" : "") + '"><span class="pf-sym">' + cmpSym(r.c.lv) + "</span><div><b>" + esc(L(r.q)) + "</b>" + (ref ? ' <span class="pf-ref">' + esc(ref) + "</span>" : "") +
             "<p>" + esc(r.c.lv < 0 ? tt.pUnver : L(r.c.n)) + "</p>" + '<p class="pf-why"><em>' + esc(tt.pWhy) + "</em>" + profWhy(pf, x.id, r.q.id).map(function (c) { return '<span style="--c:' + condColor(c) + '">' + esc(condLabel(c)) + "</span>"; }).join("") + "</p>" + (prov ? '<p class="pf-note">' + esc(tt.pProvSide) + "</p>" : "") + "</div></li>";
         }).join("") + "</ul>" : '<p class="muted">' + esc(tt.pNoDuty) + "</p>") +
+        (function () { var ls = domLinks(pf, x.id); return ls.length ? '<div class="pf-also"><em>' + esc(tt.pAlso) + "</em>" + ls.map(function (d) { return '<span style="--c:' + DOM_KINDS[d.kind].color + '" title="' + esc(L(d.note)) + '">' + esc(L(d.law).split(" (")[0]) + " " + esc(L(d.ref)) + "</span>"; }).join("") + "</div>" : ""; })() +
         (miss.length ? '<details><summary>' + esc(tt.pNotHit(miss.length)) + "</summary><ul class=\"pf-miss\">" + miss.map(function (r) { return "<li>" + esc(L(r.q)) + " — <span>" + esc(L(r.c.n)) + "</span></li>"; }).join("") + "</ul></details>" : "") +
         "</article>";
     });
@@ -516,6 +542,7 @@
       out.push("## " + x.flag + " " + L(x));
       res[x.id].filter(function (r) { return r.hit; }).forEach(function (r) { var ref = cmpRef(r.c); out.push("- " + cmpSym(r.c.lv) + " " + L(r.q) + (ref ? " (" + ref + ")" : "") + ": " + (r.c.lv < 0 ? tt.pUnver : L(r.c.n))); });
       var f = window.CMP[x.id].fine; if (f) out.push("- " + tt.pFine + ": " + L(f));
+      domLinks(pf, x.id).forEach(function (d) { out.push("- " + tt.pAlso + ": " + L(d.law) + " " + L(d.ref) + " — " + L(d.note) + " (" + d.source.url + ")"); });
       out.push("");
     });
     out.push(tt.pDisc, location.href.split("#")[0] + profHash(pf));

@@ -14,6 +14,7 @@ window.PROF_USES = [
 ];
 
 window.PROF_FLAGS = [
+  { id: "pdata", ko: "개인정보를 처리한다", en: "Processes personal data" },
   { id: "gen", ko: "글·이미지·음성·영상을 생성한다", en: "Generates text, images, audio or video" },
   { id: "chat", ko: "사람과 직접 대화하거나 상호작용한다", en: "Talks or interacts directly with people" },
   { id: "gpai", ko: "범용 AI 모델을 다른 기업에 제공한다", en: "Offers a general-purpose model to other companies" },
