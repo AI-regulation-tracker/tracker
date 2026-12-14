@@ -38,6 +38,15 @@
       pPri: "무엇부터 준비할까", pPriSub: "각 의무를 몇 개 관할에서 요구하는지 보여 줍니다. 위에 있을수록 여러 시장에 한 번에 대응됩니다.",
       pLoad: "관할별 부담", pLoadSub: "이 프로필에 해당하는 의무 수(구속력 정도별)", pLvB: "구속력", pLvN: "좁은 범위", pLvS: "원칙·노력", pLvU: "확인 필요",
       pIn: function (k, n) { return n + "곳 중 " + k; }, pMdPri: "우선순위",
+      pFlow: "답변이 의무로 이어지는 방식", pFlowSub: "왼쪽은 선택한 답변, 가운데는 법이 보는 조건, 오른쪽은 그 조건으로 발생하는 의무입니다. 선이 굵을수록 더 많은 관할에서 적용됩니다.",
+      pFlowA: "내 답변", pFlowC: "법적 조건", pFlowD: "의무",
+      cAll: "모든 AI", cHi: "고위험·고영향 활용", cGen: "생성형 AI", cChat: "사람과 상호작용", cGpai: "범용 모델 제공", cFrontier: "프런티어 모델", cPlatform: "플랫폼", cGov: "공공기관", cForeign: "해외 사업자", cHealth: "의료 분야", cCredit: "대출·보험 분야",
+      aUse: "활용", aBase: "본사", aAny: "AI 시스템 운영",
+      pRange: "상한과 하한: 의무별 차이", pRangeSub: "같은 의무라도 나라마다 강도가 다릅니다. 띠의 오른쪽 끝이 가장 엄격한 수준(상한), 왼쪽 끝이 가장 느슨한 수준(하한)입니다. 줄을 누르면 나라별 내용을 비교합니다.",
+      lv0: "요구 없음", lv1: "원칙·노력", lv2: "좁은 범위", lv3: "구속력", lvU: "확인 필요", pCeil: "상한", pFloor: "하한", pGap: function (n) { return n ? n + "단계 차이" : "차이 없음"; },
+      pLayers: "적용 층위", pLayersSub: "모든 시장에 공통으로 깔리는 기본 층 위에, 시장별로 추가 층이 쌓입니다.",
+      pL1: "공통 기본 층", pL1s: "선택한 모든 관할에서 구속력 있음", pL2: "시장별 추가 층", pL2s: "해당 시장에서만 구속력 있음", pL3: "원칙·확인 필요", pL3s: "구속력은 없거나 아직 확인되지 않음", pLNone: "해당 없음",
+      pWhy: "적용 이유", pNotReq: "요구 없음",
       pCommon: "공통", pBy: "지역별 상세", pFine: "제재", pNext: "다음 일정", pNotHit: function (n) { return "이 프로필에 해당하지 않는 항목 " + n + "개"; },
       pProvSide: "주로 개발·제공자의 의무입니다. 공급자에게 근거 자료를 요청하세요.", pUnver: "아직 확인되지 않은 항목", pNoDuty: "이 프로필에 해당하는 의무가 없습니다.",
       pCopy: "요약 복사", pCopied: "복사했습니다", pShare: "링크 복사", pPrint: "인쇄", pReset: "초기화",
@@ -116,6 +125,15 @@
       pPri: "What to prepare first", pPriSub: "How many of your markets require each duty. The higher it sits, the more markets one piece of work covers.",
       pLoad: "Load by jurisdiction", pLoadSub: "Duties triggered by this profile, by strength", pLvB: "Binding", pLvN: "Narrow scope", pLvS: "Principle / effort", pLvU: "Not verified",
       pIn: function (k, n) { return k + " of " + n; }, pMdPri: "Priorities",
+      pFlow: "How your answers lead to duties", pFlowSub: "Left: your answers. Middle: the conditions laws look at. Right: the duties those conditions trigger. Thicker lines mean more jurisdictions.",
+      pFlowA: "Your answers", pFlowC: "Legal conditions", pFlowD: "Duties",
+      cAll: "Any AI", cHi: "High-risk / high-impact use", cGen: "Generative AI", cChat: "Interacts with people", cGpai: "General-purpose model", cFrontier: "Frontier model", cPlatform: "Platform", cGov: "Public body", cForeign: "Based abroad", cHealth: "Healthcare use", cCredit: "Credit & insurance use",
+      aUse: "Use", aBase: "Based in", aAny: "Runs an AI system",
+      pRange: "Upper and lower limits by duty", pRangeSub: "The same duty differs in strength across countries. The right end of each band is the strictest level (upper limit), the left end the weakest (lower limit). Click a row to compare what each country requires.",
+      lv0: "Not required", lv1: "Principle / effort", lv2: "Narrow scope", lv3: "Binding", lvU: "Not verified", pCeil: "Upper limit", pFloor: "Lower limit", pGap: function (n) { return n ? n + "-level gap" : "No gap"; },
+      pLayers: "Layers that apply", pLayersSub: "A shared base layer applies in every market; each market then adds its own layer on top.",
+      pL1: "Shared base layer", pL1s: "Binding in every jurisdiction you picked", pL2: "Market add-on layers", pL2s: "Binding only in that market", pL3: "Principles / to verify", pL3s: "Not binding, or not verified yet", pLNone: "None",
+      pWhy: "Why", pNotReq: "Not required",
       pCommon: "Common", pBy: "By jurisdiction", pFine: "Penalties", pNext: "Next date", pNotHit: function (n) { return n + (n === 1 ? " item doesn't" : " items don't") + " apply to this profile"; },
       pProvSide: "Mostly the developer's duty. Ask your supplier for evidence.", pUnver: "Not verified yet", pNoDuty: "No duties triggered by this profile.",
       pCopy: "Copy summary", pCopied: "Copied", pShare: "Copy link", pPrint: "Print", pReset: "Reset",
@@ -316,6 +334,14 @@
     });
     return out;
   }
+  var PF_CONDS = [["all", "cAll", "#64748B"], ["hi", "cHi", "#DC2626"], ["a:health", "cHealth", "#E11D48"], ["a:credit", "cCredit", "#E11D48"], ["gen", "cGen", "#7C3AED"], ["chat", "cChat", "#0891B2"], ["gpai", "cGpai", "#4F46E5"], ["frontier", "cFrontier", "#9333EA"], ["platform", "cPlatform", "#0D9488"], ["gov", "cGov", "#CA8A04"], ["foreign", "cForeign", "#EA580C"]];
+  function profWhy(pf, j, q) {
+    var sc = ((window.PROF_SCOPE || {})[j] || {})[q] || [], set = profFlags(pf, j);
+    var g = sc.filter(function (g) { return g.every(function (x) { return set[x]; }); })[0];
+    return g ? g.filter(function (x) { return x !== "prov"; }) : [];
+  }
+  function condLabel(c) { var d = PF_CONDS.filter(function (x) { return x[0] === c; })[0]; return d ? t()[d[1]] : c; }
+  function condColor(c) { var d = PF_CONDS.filter(function (x) { return x[0] === c; })[0]; return d ? d[2] : "#64748B"; }
   var PF_COL = { b: "#2563EB", n: "#93C5FD", s: "#CBD5E1", u: "#F59E0B" };
   function profStats(pf, res, js) {
     return window.CMP_REQS.map(function (q) {
@@ -378,35 +404,47 @@
                : { k: tt.pKSoon, v: "—", sub: esc(tt.pKNone), tone: "amber" }
     ]);
     if (st.length) {
-      h += '<section class="block pf-viz"><div class="card pf-pri"><h2>' + esc(tt.pPri) + '</h2><p class="muted">' + esc(tt.pPriSub) + "</p>" + pfLegend() + '<div class="pf-rows">' +
-        st.map(function (o) {
-          return '<div class="pf-r"><span class="pf-rl">' + esc(L(o.q)) + "</span>" + pfBar([[o.b, PF_COL.b, tt.pLvB], [o.n, PF_COL.n, tt.pLvN], [o.s, PF_COL.s, tt.pLvS], [o.u, PF_COL.u, tt.pLvU]], js.length) +
-            '<span class="pf-rn"><b>' + o.bind + "</b>/" + js.length + '</span><span class="pf-rf">' + o.where.map(function (x) { return '<span title="' + esc(L(x)) + '">' + x.flag + "</span>"; }).join("") + "</span></div>";
-        }).join("") + "</div></div>";
+      h += profFlow(pf, res, js);
+      // floor / ceiling strip
+      var LV = [[0, tt.lv0], [1, tt.lv1], [2, tt.lv2], [3, tt.lv3]];
+      h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pRange) + "</h2><p>" + esc(tt.pRangeSub) + '</p></div><div class="pf-acts"><button type="button" class="chip" id="pf-copy">' + esc(tt.pCopy) + '</button><button type="button" class="chip" id="pf-share">' + esc(tt.pShare) + '</button><button type="button" class="chip" id="pf-print">' + esc(tt.pPrint) + "</button></div></div>" +
+        '<div class="card pf-range"><div class="pf-rg-h"><span></span><div class="pf-rg-scale">' + LV.map(function (l) { return "<span>" + esc(l[1]) + "</span>"; }).join("") + "</div><span></span></div>";
+      st.forEach(function (o) {
+        var by = { 0: [], 1: [], 2: [], 3: [], u: [] };
+        js.forEach(function (x) { var r = cell(x.id, o.q.id), lv = r.hit ? r.c.lv : 0; (lv < 0 ? by.u : by[lv]).push({ x: x, r: r, lv: lv }); });
+        var lvs = [0, 1, 2, 3].filter(function (k) { return by[k].length; }), lo = lvs[0], hi = lvs[lvs.length - 1];
+        var fl = function (arr) { return arr.map(function (e) { return '<span class="pf-f" title="' + esc(L(e.x)) + '">' + e.x.flag + "</span>"; }).join(""); };
+        h += '<details class="pf-rg"><summary><span class="pf-rg-l">' + esc(L(o.q)) + '</span><div class="pf-rg-strip">' +
+          (lvs.length ? '<span class="pf-band" style="left:' + (lo * 25) + "%;width:" + ((hi - lo + 1) * 25) + '%"></span>' : "") +
+          [0, 1, 2, 3].map(function (k) { return '<div class="pf-rg-c c' + k + '">' + fl(by[k]) + "</div>"; }).join("") + "</div>" +
+          '<span class="pf-rg-g">' + (by.u.length ? '<span class="pf-u" title="' + esc(tt.lvU) + '">?' + fl(by.u) + "</span>" : "") + "<b>" + esc(tt.pGap(lvs.length ? hi - lo : 0)) + "</b></span></summary>" +
+          '<div class="pf-rg-d">' + [3, 2, 1].concat(["u", 0]).filter(function (k) { return by[k].length; }).map(function (k) {
+            var tag = k === hi && k ? tt.pCeil : k === lo && lvs.length > 1 ? tt.pFloor : "";
+            return '<div class="pf-rg-lv"><div class="pf-rg-k k' + k + '">' + esc(k === "u" ? tt.lvU : LV[k][1]) + (tag ? " · <b>" + esc(tag) + "</b>" : "") + "</div>" +
+              (k === 0 ? '<p class="muted">' + by[0].map(function (e) { return e.x.flag + " " + esc(L(e.x)); }).join(" · ") + "</p>" :
+              by[k].map(function (e) { var ref = cmpRef(e.r.c); return '<p><b>' + e.x.flag + " " + esc(L(e.x)) + "</b>" + (ref ? ' <span class="pf-ref">' + esc(ref) + "</span>" : "") + " " + esc(k === "u" ? tt.pUnver : L(e.r.c.n)) + "</p>"; }).join("")) + "</div>";
+          }).join("") + "</div></details>";
+      });
+      h += "</div></section>";
+      // layers
+      var L1 = js.length > 1 ? common : st.filter(function (o) { return o.bind; }).map(function (o) { return o.q; });
+      var chipQ = function (q) { return '<span class="pf-q-chip">' + esc(L(q)) + "</span>"; };
+      var addOns = js.map(function (x) { return { x: x, qs: res[x.id].filter(function (r) { return r.hit && r.c.lv >= 2 && L1.indexOf(r.q) < 0; }).map(function (r) { return r.q; }) }; }).filter(function (a) { return a.qs.length; });
+      var soft = st.filter(function (o) { return !o.bind; }).map(function (o) { return o.q; });
+      h += '<section class="block pf-viz"><div class="card pf-layers"><h2>' + esc(tt.pLayers) + '</h2><p class="muted">' + esc(tt.pLayersSub) + "</p>" +
+        '<div class="pf-ly l3"><div class="pf-ly-h"><b>' + esc(tt.pL3) + "</b><small>" + esc(tt.pL3s) + '</small></div><div class="pf-ly-b">' + (soft.length ? soft.map(chipQ).join("") : '<span class="muted">' + esc(tt.pLNone) + "</span>") + "</div></div>" +
+        '<div class="pf-ly l2"><div class="pf-ly-h"><b>' + esc(tt.pL2) + "</b><small>" + esc(tt.pL2s) + '</small></div><div class="pf-ly-b pf-ly-m">' + (addOns.length ? addOns.map(function (a) { return '<div><span class="pf-ly-f">' + a.x.flag + " " + esc(L(a.x)) + " <b>" + a.qs.length + '</b></span><span class="pf-ly-t">' + a.qs.map(function (q) { return esc(L(q)); }).join(" · ") + "</span></div>"; }).join("") : '<span class="muted">' + esc(tt.pLNone) + "</span>") + "</div></div>" +
+        '<div class="pf-ly l1"><div class="pf-ly-h"><b>' + esc(tt.pL1) + "</b><small>" + esc(tt.pL1s) + '</small></div><div class="pf-ly-b">' + (L1.length ? L1.map(chipQ).join("") : '<span class="muted">' + esc(tt.pLNone) + "</span>") + "</div></div></div>";
       if (js.length > 1) {
         var ld = js.map(function (x) { var c = { b: 0, n: 0, s: 0, u: 0 }; res[x.id].forEach(function (r) { if (!r.hit) return; var lv = r.c.lv; c[lv === 3 ? "b" : lv === 2 ? "n" : lv === 1 ? "s" : "u"]++; }); c.x = x; c.t = c.b + c.n + c.s + c.u; return c; })
           .sort(function (a, b2) { return (b2.b + b2.n) - (a.b + a.n) || b2.t - a.t; });
         var mx = Math.max.apply(null, ld.map(function (c) { return c.t; }).concat([1]));
-        h += '<div class="card pf-load"><h2>' + esc(tt.pLoad) + '</h2><p class="muted">' + esc(tt.pLoadSub) + '</p><div class="pf-rows">' + ld.map(function (c) {
+        h += '<div class="card pf-load"><h2>' + esc(tt.pLoad) + '</h2><p class="muted">' + esc(tt.pLoadSub) + "</p>" + pfLegend() + '<div class="pf-rows">' + ld.map(function (c) {
           return '<a class="pf-r" href="#pf-' + c.x.id + '"><span class="pf-rl">' + c.x.flag + " " + esc(L(c.x)) + "</span>" + pfBar([[c.b, PF_COL.b, tt.pLvB], [c.n, PF_COL.n, tt.pLvN], [c.s, PF_COL.s, tt.pLvS], [c.u, PF_COL.u, tt.pLvU]], mx) + '<span class="pf-rn"><b>' + (c.b + c.n) + "</b>" + (c.s + c.u ? "+" + (c.s + c.u) : "") + "</span></a>";
         }).join("") + "</div></div>";
       }
       h += "</section>";
     }
-    // matrix
-    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pMatrix) + "</h2><p>" + esc(tt.pMatrixSub) + '</p></div><div class="pf-acts"><button type="button" class="chip" id="pf-copy">' + esc(tt.pCopy) + '</button><button type="button" class="chip" id="pf-share">' + esc(tt.pShare) + '</button><button type="button" class="chip" id="pf-print">' + esc(tt.pPrint) + "</button></div></div>";
-    if (!rows.length) h += '<div class="card pf-card"><p class="empty">' + esc(tt.pNoDuty) + "</p></div>";
-    else {
-      h += '<div class="card pf-mx-wrap"><table class="pf-mx"><thead><tr><th></th>' + js.map(function (x) { return '<th><span class="pf-fl">' + x.flag + "</span>" + esc(L(x)) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-        rows.map(function (q) {
-          var isC = js.length > 1 && common.indexOf(q) >= 0;
-          return "<tr" + (isC ? ' class="pf-c"' : "") + "><th>" + esc(L(q)) + (isC ? ' <span class="pf-ctag">' + esc(tt.pCommon) + "</span>" : "") + "</th>" + js.map(function (x) {
-            var r = cell(x.id, q.id), lv = r.hit ? r.c.lv : null;
-            return '<td><a href="#pf-' + x.id + '" class="pf-s pl' + (lv == null ? "x" : lv < 0 ? "u" : lv) + '" title="' + esc(L(r.c.n) || "") + '">' + (lv == null ? "·" : cmpSym(lv)) + "</a></td>";
-          }).join("") + "</tr>";
-        }).join("") + "</tbody></table></div>";
-    }
-    h += "</section>";
     // per jurisdiction
     h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pBy) + '</h2></div></div><div class="pf-js">';
     js.forEach(function (x) {
@@ -418,13 +456,55 @@
         (hit.length ? "<ul>" + hit.map(function (r) {
           var prov = pf.role === "dep" && PROF_PROVIDER_SIDE.indexOf(r.q.id) >= 0, ref = cmpRef(r.c);
           return '<li class="pl' + (r.c.lv < 0 ? "u" : r.c.lv) + (prov ? " prov" : "") + '"><span class="pf-sym">' + cmpSym(r.c.lv) + "</span><div><b>" + esc(L(r.q)) + "</b>" + (ref ? ' <span class="pf-ref">' + esc(ref) + "</span>" : "") +
-            "<p>" + esc(r.c.lv < 0 ? tt.pUnver : L(r.c.n)) + "</p>" + (prov ? '<p class="pf-note">' + esc(tt.pProvSide) + "</p>" : "") + "</div></li>";
+            "<p>" + esc(r.c.lv < 0 ? tt.pUnver : L(r.c.n)) + "</p>" + '<p class="pf-why"><em>' + esc(tt.pWhy) + "</em>" + profWhy(pf, x.id, r.q.id).map(function (c) { return '<span style="--c:' + condColor(c) + '">' + esc(condLabel(c)) + "</span>"; }).join("") + "</p>" + (prov ? '<p class="pf-note">' + esc(tt.pProvSide) + "</p>" : "") + "</div></li>";
         }).join("") + "</ul>" : '<p class="muted">' + esc(tt.pNoDuty) + "</p>") +
         (miss.length ? '<details><summary>' + esc(tt.pNotHit(miss.length)) + "</summary><ul class=\"pf-miss\">" + miss.map(function (r) { return "<li>" + esc(L(r.q)) + " — <span>" + esc(L(r.c.n)) + "</span></li>"; }).join("") + "</ul></details>" : "") +
         "</article>";
     });
     h += '</div></section><p class="pf-disc">' + esc(tt.pDisc) + "</p>";
     return h;
+  }
+  function profFlow(pf, res, js) {
+    var tt = t();
+    // duties hit and conditions used
+    var dut = [], condW = {}, link2 = {};
+    window.CMP_REQS.forEach(function (q) {
+      js.forEach(function (x) {
+        var r = res[x.id].filter(function (y) { return y.q.id === q.id; })[0]; if (!r.hit) return;
+        if (dut.indexOf(q) < 0) dut.push(q);
+        profWhy(pf, x.id, q.id).forEach(function (c) { condW[c] = 1; var k = c + "|" + q.id; link2[k] = (link2[k] || 0) + 1; });
+      });
+    });
+    if (!dut.length) return "";
+    var conds = PF_CONDS.filter(function (c) { return condW[c[0]]; }).map(function (c) { return c[0]; });
+    var u = (window.PROF_USES || []).filter(function (x) { return x.id === pf.use; })[0];
+    var ans = [{ id: "any", label: tt.aAny, gives: ["all"] }];
+    if (u) ans.push({ id: "use", label: tt.aUse + ": " + L(u), gives: ["hi", "a:health", "a:credit"].filter(function (c) { return (c === "hi" && u.hi) || c === "a:" + u.id; }) });
+    PROF_FLAGS.forEach(function (f) { if (pf.f.indexOf(f.id) >= 0) ans.push({ id: f.id, label: L(f), gives: [f.id] }); });
+    if (pf.org === "gov") ans.push({ id: "gov", label: tt.pOrgG, gives: ["gov"] });
+    var hl = { kr: "🇰🇷", eu: "🇪🇺", us: "🇺🇸", cn: "🇨🇳", jp: "🇯🇵", uk: "🇬🇧", other: "🌐" }[pf.home] || "";
+    ans.push({ id: "home", label: tt.aBase + " " + hl, gives: ["foreign"] });
+    ans = ans.filter(function (a) { return a.gives.some(function (g) { return condW[g]; }); });
+    var W = 980, rowH = 34, n = Math.max(ans.length, conds.length, dut.length), H = n * rowH + 40;
+    var X = [0, 360, 700], BW = [250, 230, 280];
+    var y = function (i, len) { var off = (n - len) * rowH / 2; return 34 + off + i * rowH; };
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" class="pf-flow-svg" role="img" aria-label="' + esc(tt.pFlow) + '">';
+    [tt.pFlowA, tt.pFlowC, tt.pFlowD].forEach(function (lb, i) { svg += '<text x="' + X[i] + '" y="14" class="pf-fl-h">' + esc(lb) + "</text>"; });
+    ans.forEach(function (a, i) { a.gives.forEach(function (g) { var j = conds.indexOf(g); if (j < 0) return; var y1 = y(i, ans.length) + 12, y2 = y(j, conds.length) + 12;
+      svg += '<path d="M' + (X[0] + BW[0]) + " " + y1 + " C" + (X[0] + BW[0] + 60) + " " + y1 + " " + (X[1] - 60) + " " + y2 + " " + X[1] + " " + y2 + '" stroke="' + condColor(g) + '" stroke-width="3" fill="none" opacity=".55"/>'; }); });
+    Object.keys(link2).forEach(function (k) { var p = k.split("|"), i = conds.indexOf(p[0]), j = dut.map(function (q) { return q.id; }).indexOf(p[1]); var y1 = y(i, conds.length) + 12, y2 = y(j, dut.length) + 12;
+      svg += '<path d="M' + (X[1] + BW[1]) + " " + y1 + " C" + (X[1] + BW[1] + 60) + " " + y1 + " " + (X[2] - 60) + " " + y2 + " " + X[2] + " " + y2 + '" stroke="' + condColor(p[0]) + '" stroke-width="' + (1.5 + link2[k] * 1.6) + '" fill="none" opacity=".45"><title>' + esc(condLabel(p[0]) + " → " + L(dut[j]) + ": " + link2[k]) + "</title></path>"; });
+    var box = function (x, yy, w, label, col, cls) { return '<g class="' + cls + '"><rect x="' + x + '" y="' + yy + '" width="' + w + '" height="24" rx="7" fill="' + (col || "var(--card)") + '" ' + (col ? "" : 'stroke="var(--line)"') + '/><text x="' + (x + 10) + '" y="' + (yy + 16.5) + '">' + esc(label) + "</text></g>"; };
+    ans.forEach(function (a, i) { svg += box(X[0], y(i, ans.length), BW[0], a.label, null, "pf-n-a"); });
+    conds.forEach(function (c, i) { svg += box(X[1], y(i, conds.length), BW[1], condLabel(c), condColor(c), "pf-n-c"); });
+    dut.forEach(function (q, i) { var k = js.filter(function (x) { return res[x.id].filter(function (r) { return r.q.id === q.id && r.hit; }).length; }).length; svg += box(X[2], y(i, dut.length), BW[2], L(q) + "  ·  " + k, null, "pf-n-d"); });
+    svg += "</svg>";
+    var list = '<div class="pf-flow-l">' + conds.map(function (c) {
+      var from = ans.filter(function (a) { return a.gives.indexOf(c) >= 0; }).map(function (a) { return esc(a.label); }).join(", ");
+      var to = dut.filter(function (q) { return link2[c + "|" + q.id]; }).map(function (q) { return '<span class="pf-q-chip">' + esc(L(q)) + " · " + link2[c + "|" + q.id] + "</span>"; }).join("");
+      return '<div class="pf-fl-r"><div class="pf-fl-a">' + from + ' →</div><span class="pf-fl-c" style="background:' + condColor(c) + '">' + esc(condLabel(c)) + '</span><div class="pf-ly-b">' + to + "</div></div>";
+    }).join("") + "</div>";
+    return '<section class="block"><div class="card pf-flow"><h2>' + esc(tt.pFlow) + '</h2><p class="muted">' + esc(tt.pFlowSub) + '</p><div class="pf-flow-w">' + svg + "</div>" + list + "</div></section>";
   }
   function profMarkdown(pf) {
     var tt = t(), res = profResult(pf), out = ["# " + tt.pTitle, ""];
