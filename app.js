@@ -24,7 +24,20 @@
   var T = {
     ko: {
       brand: "AI 규제 트래커",
-      navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교",
+      navHome: "홈", navLaws: "규제 목록", navTimeline: "타임라인", navUpdates: "뉴스", navCompare: "비교", navProfiler: "내 의무",
+      pTitle: "내 AI에 적용되는 의무 찾기", pSub: "사업 지역, 활용 분야, AI 유형을 고르면 각 규제에서 적용될 가능성이 높은 의무를 바로 보여 줍니다.",
+      pQ1: "어디에서 서비스하나요?", pQ1s: "여러 곳을 고를 수 있습니다.", pQ2: "회사 본사는 어디인가요?", pQ2s: "국내 대리인 의무 판단에 씁니다.",
+      pQ3: "주로 어디에 쓰나요?", pQ3s: "채용·대출·의료 같은 분야는 대부분 고위험(고영향) AI로 분류됩니다.", pQ4: "어떤 AI인가요?", pQ4s: "해당하는 것을 모두 고르세요.",
+      pQ5: "역할과 조직", pRoleP: "개발·제공", pRoleD: "도입·이용", pOrgC: "기업", pOrgG: "공공기관",
+      homeOther: "그 밖의 지역", homeUS: "미국",
+      pPick: "서비스 지역을 하나 이상 고르세요.",
+      pKDuties: "적용 가능 의무", pKDutiesSub: function (n) { return n + "개 관할 기준"; }, pKCommon: "모든 지역 공통", pKCommonSub: "한 번 준비해 여러 곳에 활용",
+      pKSoon: "가장 가까운 시행일", pKNone: "선택한 지역에 예정된 시행일 없음",
+      pMatrix: "의무 × 지역", pMatrixSub: "● 구속력 있는 의무  ◐ 범위가 좁은 의무  ○ 원칙·노력 의무  ? 확인 필요  · 이 프로필에는 해당 없음",
+      pCommon: "공통", pBy: "지역별 상세", pFine: "제재", pNext: "다음 일정", pNotHit: function (n) { return "이 프로필에 해당하지 않는 항목 " + n + "개"; },
+      pProvSide: "주로 개발·제공자의 의무입니다. 공급자에게 근거 자료를 요청하세요.", pUnver: "아직 확인되지 않은 항목", pNoDuty: "이 프로필에 해당하는 의무가 없습니다.",
+      pCopy: "요약 복사", pCopied: "복사했습니다", pShare: "링크 복사", pPrint: "인쇄", pReset: "초기화",
+      pDisc: "참고용 안내입니다. 법률 자문이 아니며, 실제 적용 여부는 각 법령 원문과 전문가 검토로 확인해야 합니다.", pLaw: "법령 보기",
       dExplore: "둘러보기", dLawsT: "규제 목록", dLawsH: function (n, j) { return j + "개 관할, " + n + "개 법·정책"; }, dLawsS: "의무·제재·적용 범위를 한 장에",
       dTlT: "타임라인", dTlH: function (d) { return "다음 마감까지 " + d; }, dTlS: "지난 일정과 다가올 시행일",
       dCmpT: "나라별 비교", dCmpH: "누가 무엇을 요구하나", dCmpS: "신뢰성 요건 11개 × 12개 법·제도",
@@ -85,7 +98,20 @@
     },
     en: {
       brand: "AI Regulation Tracker",
-      navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare",
+      navHome: "Home", navLaws: "Laws", navTimeline: "Timeline", navUpdates: "News", navCompare: "Compare", navProfiler: "My duties",
+      pTitle: "Which duties apply to my AI?", pSub: "Pick where you operate, what the AI is used for and what kind of AI it is. You'll see the duties each law is likely to place on you.",
+      pQ1: "Where do you offer it?", pQ1s: "Pick one or more.", pQ2: "Where is your company based?", pQ2s: "Used for the local-representative duty.",
+      pQ3: "What is it mainly used for?", pQ3s: "Hiring, lending, health and similar uses are usually high-risk (high-impact) AI.", pQ4: "What kind of AI is it?", pQ4s: "Pick all that apply.",
+      pQ5: "Your role and organisation", pRoleP: "Developer / provider", pRoleD: "Deployer / user", pOrgC: "Company", pOrgG: "Public body",
+      homeOther: "Elsewhere", homeUS: "United States",
+      pPick: "Pick at least one place where you offer the AI.",
+      pKDuties: "Duties that may apply", pKDutiesSub: function (n) { return "across " + n + (n === 1 ? " jurisdiction" : " jurisdictions"); }, pKCommon: "Needed everywhere you picked", pKCommonSub: "Prepare once, reuse in every market",
+      pKSoon: "Nearest start date", pKNone: "No upcoming start dates for your picks",
+      pMatrix: "Duties × jurisdictions", pMatrixSub: "● binding  ◐ binding, narrow scope  ○ principle or effort duty  ? not verified  · not triggered by your profile",
+      pCommon: "Common", pBy: "By jurisdiction", pFine: "Penalties", pNext: "Next date", pNotHit: function (n) { return n + (n === 1 ? " item doesn't" : " items don't") + " apply to this profile"; },
+      pProvSide: "Mostly the developer's duty. Ask your supplier for evidence.", pUnver: "Not verified yet", pNoDuty: "No duties triggered by this profile.",
+      pCopy: "Copy summary", pCopied: "Copied", pShare: "Copy link", pPrint: "Print", pReset: "Reset",
+      pDisc: "For orientation only. This is not legal advice; check each law's text and get expert review before relying on it.", pLaw: "Open law",
       dExplore: "Explore", dLawsT: "Laws", dLawsH: function (n, j) { return n + " laws across " + j + " jurisdictions"; }, dLawsS: "Obligations, penalties and scope on one page each",
       dTlT: "Timeline", dTlH: function (d) { return "Next deadline in " + d; }, dTlS: "Past milestones and upcoming dates",
       dCmpT: "Compare", dCmpH: "Who requires what", dCmpS: "11 trust requirements × 12 laws",
@@ -250,6 +276,132 @@
         rerender();
       });
     });
+  }
+
+  /* ---------- profiler ---------- */
+  var US_J = { ca: 1, ny: 1, tx: 1, co: 1 };
+  function profParse(p) {
+    var sp = function (v) { return v ? String(v).split(",").filter(Boolean) : []; };
+    return { j: p.j ? sp(p.j) : ["eu", "kr"], home: p.home || "kr", use: p.use || "other", f: sp(p.f), role: p.role === "dep" ? "dep" : "prov", org: p.org === "gov" ? "gov" : "co" };
+  }
+  function profHash(pf) {
+    return "#/profiler?j=" + pf.j.join(",") + "&home=" + pf.home + "&use=" + pf.use + (pf.f.length ? "&f=" + pf.f.join(",") : "") + "&role=" + pf.role + "&org=" + pf.org;
+  }
+  function profFlags(pf, j) {
+    var u = (window.PROF_USES || []).filter(function (x) { return x.id === pf.use; })[0] || {};
+    var set = { all: 1 }; pf.f.forEach(function (x) { set[x] = 1; });
+    if (u.hi) set.hi = 1; set["a:" + pf.use] = 1;
+    if (pf.org === "gov") set.gov = 1;
+    if (pf.role === "prov") set.prov = 1;
+    var hj = US_J[j] ? "us" : j; if (pf.home !== hj) set.foreign = 1;
+    return set;
+  }
+  function profApplies(pf, j, q) {
+    var sc = ((window.PROF_SCOPE || {})[j] || {})[q]; if (!sc) return false;
+    var set = profFlags(pf, j);
+    return sc.some(function (g) { return g.every(function (x) { return set[x]; }); });
+  }
+  function profResult(pf) {
+    var R = window.CMP_REQS, out = {};
+    pf.j.forEach(function (j) {
+      out[j] = R.map(function (q) { var c = (window.CMP[j] || {})[q.id] || { lv: 0 }; return { q: q, c: c, hit: c.lv !== 0 && profApplies(pf, j, q.id) }; });
+    });
+    return out;
+  }
+  function pageProfiler(params) {
+    var tt = t(), pf = profParse(params || {}), J = window.CMP_JURIS, R = window.CMP_REQS;
+    var chip = function (grp, val, on, label) { return '<button type="button" class="chip' + (on ? " on" : "") + '" data-g="' + grp + '" data-v="' + val + '">' + label + "</button>"; };
+    var homes = [["kr", "🇰🇷 " + L({ ko: "한국", en: "Korea" })], ["eu", "🇪🇺 EU"], ["us", "🇺🇸 " + tt.homeUS], ["cn", "🇨🇳 " + L({ ko: "중국", en: "China" })], ["jp", "🇯🇵 " + L({ ko: "일본", en: "Japan" })], ["uk", "🇬🇧 " + L({ ko: "영국", en: "UK" })], ["other", "🌐 " + tt.homeOther]];
+    var h = '<section class="page-head"><div class="wrap"><h1>' + esc(tt.pTitle) + "</h1><p>" + esc(tt.pSub) + "</p></div></section><div class=\"wrap\">";
+    h += '<section class="block"><div class="card pf-form">' +
+      '<div class="pf-q"><div class="pf-h"><span class="pf-n">1</span><div><b>' + esc(tt.pQ1) + "</b><small>" + esc(tt.pQ1s) + '</small></div></div><div class="chips">' + J.map(function (x) { return chip("j", x.id, pf.j.indexOf(x.id) >= 0, x.flag + " " + esc(L(x))); }).join("") + "</div></div>" +
+      '<div class="pf-q"><div class="pf-h"><span class="pf-n">2</span><div><b>' + esc(tt.pQ3) + "</b><small>" + esc(tt.pQ3s) + '</small></div></div><div class="chips">' + PROF_USES.map(function (x) { return chip("use", x.id, pf.use === x.id, (x.hi ? '<i class="pf-hi"></i>' : "") + esc(L(x))); }).join("") + "</div></div>" +
+      '<div class="pf-q"><div class="pf-h"><span class="pf-n">3</span><div><b>' + esc(tt.pQ4) + "</b><small>" + esc(tt.pQ4s) + '</small></div></div><div class="chips">' + PROF_FLAGS.map(function (x) { return chip("f", x.id, pf.f.indexOf(x.id) >= 0, esc(L(x))); }).join("") + "</div></div>" +
+      '<div class="pf-q pf-row"><div><div class="pf-h"><span class="pf-n">4</span><div><b>' + esc(tt.pQ5) + '</b></div></div><div class="chips">' + chip("role", "prov", pf.role === "prov", esc(tt.pRoleP)) + chip("role", "dep", pf.role === "dep", esc(tt.pRoleD)) + '<span class="pf-sep"></span>' + chip("org", "co", pf.org === "co", esc(tt.pOrgC)) + chip("org", "gov", pf.org === "gov", esc(tt.pOrgG)) + "</div></div>" +
+      '<div><div class="pf-h"><span class="pf-n">5</span><div><b>' + esc(tt.pQ2) + "</b><small>" + esc(tt.pQ2s) + '</small></div></div><div class="chips">' + homes.map(function (x) { return chip("home", x[0], pf.home === x[0], esc(x[1])); }).join("") + "</div></div></div>" +
+      "</div></section>";
+    h += '<div id="pf-out">' + profOut(pf) + "</div></div>";
+    return { html: h, after: function () {
+      document.querySelectorAll(".pf-form .chip").forEach(function (b) {
+        b.addEventListener("click", function () {
+          var g = b.getAttribute("data-g"), v = b.getAttribute("data-v");
+          if (g === "j" || g === "f") { var a = pf[g], k = a.indexOf(v); if (k >= 0) a.splice(k, 1); else a.push(v); b.classList.toggle("on"); }
+          else { pf[g] = v; document.querySelectorAll('.pf-form .chip[data-g="' + g + '"]').forEach(function (x) { x.classList.toggle("on", x === b); }); }
+          try { history.replaceState(null, "", profHash(pf)); } catch (e) {}
+          $("pf-out").innerHTML = profOut(pf); bindProfOut(pf);
+        });
+      });
+      bindProfOut(pf);
+    } };
+  }
+  function profOut(pf) {
+    var tt = t(), J = window.CMP_JURIS, R = window.CMP_REQS;
+    if (!pf.j.length) return '<section class="block"><p class="empty">' + esc(tt.pPick) + "</p></section>";
+    var js = J.filter(function (x) { return pf.j.indexOf(x.id) >= 0; }), res = profResult(pf);
+    var rows = R.filter(function (q) { return js.some(function (x) { return res[x.id].filter(function (r) { return r.q.id === q.id; })[0].hit; }); });
+    var cell = function (j, q) { return res[j].filter(function (r) { return r.q.id === q; })[0]; };
+    var common = rows.filter(function (q) { return js.every(function (x) { var r = cell(x.id, q.id); return r.hit && r.c.lv >= 2; }); });
+    var dates = [];
+    js.forEach(function (x) { x.regs.forEach(function (id) { var r = REG_BY_ID[id]; if (r && r.nextDate && daysUntil(r.nextDate.date) >= 0) dates.push({ r: r, d: r.nextDate }); }); });
+    dates.sort(function (a, b) { return a.d.date.localeCompare(b.d.date); });
+    var h = kp([
+      { k: tt.pKDuties, v: String(rows.length) + "<small> / " + R.length + "</small>", sub: esc(tt.pKDutiesSub(js.length)), tone: "blue" },
+      { k: tt.pKCommon, v: String(js.length > 1 ? common.length : rows.length), sub: esc(tt.pKCommonSub), tone: "green" },
+      dates[0] ? { k: tt.pKSoon + " · " + fmt(dates[0].d.date), v: esc(tt.kDays(daysUntil(dates[0].d.date))), sub: dates[0].r.flag + " " + esc(L(dates[0].d.label)), href: "#/law/" + dates[0].r.id, tone: "amber" }
+               : { k: tt.pKSoon, v: "—", sub: esc(tt.pKNone), tone: "amber" }
+    ]);
+    // matrix
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pMatrix) + "</h2><p>" + esc(tt.pMatrixSub) + '</p></div><div class="pf-acts"><button type="button" class="chip" id="pf-copy">' + esc(tt.pCopy) + '</button><button type="button" class="chip" id="pf-share">' + esc(tt.pShare) + '</button><button type="button" class="chip" id="pf-print">' + esc(tt.pPrint) + "</button></div></div>";
+    if (!rows.length) h += '<div class="card pf-card"><p class="empty">' + esc(tt.pNoDuty) + "</p></div>";
+    else {
+      h += '<div class="card pf-mx-wrap"><table class="pf-mx"><thead><tr><th></th>' + js.map(function (x) { return '<th><span class="pf-fl">' + x.flag + "</span>" + esc(L(x)) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        rows.map(function (q) {
+          var isC = js.length > 1 && common.indexOf(q) >= 0;
+          return "<tr" + (isC ? ' class="pf-c"' : "") + "><th>" + esc(L(q)) + (isC ? ' <span class="pf-ctag">' + esc(tt.pCommon) + "</span>" : "") + "</th>" + js.map(function (x) {
+            var r = cell(x.id, q.id), lv = r.hit ? r.c.lv : null;
+            return '<td><a href="#pf-' + x.id + '" class="pf-s pl' + (lv == null ? "x" : lv < 0 ? "u" : lv) + '" title="' + esc(L(r.c.n) || "") + '">' + (lv == null ? "·" : cmpSym(lv)) + "</a></td>";
+          }).join("") + "</tr>";
+        }).join("") + "</tbody></table></div>";
+    }
+    h += "</section>";
+    // per jurisdiction
+    h += '<section class="block"><div class="sec-head"><div><h2>' + esc(tt.pBy) + '</h2></div></div><div class="pf-js">';
+    js.forEach(function (x) {
+      var list = res[x.id], hit = list.filter(function (r) { return r.hit; }), miss = list.filter(function (r) { return !r.hit && r.c.lv !== 0; });
+      var nx = x.regs.map(function (id) { return REG_BY_ID[id]; }).filter(function (r) { return r && r.nextDate && daysUntil(r.nextDate.date) >= 0; })[0];
+      var fine = window.CMP[x.id] && window.CMP[x.id].fine;
+      h += '<article class="card pf-j" id="pf-' + x.id + '"><header><span class="pf-fl">' + x.flag + "</span><div><b>" + esc(L(x)) + "</b><small>" + x.regs.map(function (id) { var r = REG_BY_ID[id]; return r ? '<a href="#/law/' + id + '">' + esc(L(r.name)) + "</a>" : ""; }).join(" · ") + '</small></div><span class="pf-cnt">' + hit.length + "</span></header>" +
+        '<div class="pf-meta">' + (fine ? "<span><em>" + esc(tt.pFine) + "</em>" + esc(L(fine)) + "</span>" : "") + (nx ? "<span><em>" + esc(tt.pNext) + "</em>" + fmt(nx.nextDate.date) + " · " + esc(L(nx.nextDate.label)) + "</span>" : "") + "</div>" +
+        (hit.length ? "<ul>" + hit.map(function (r) {
+          var prov = pf.role === "dep" && PROF_PROVIDER_SIDE.indexOf(r.q.id) >= 0, ref = cmpRef(r.c);
+          return '<li class="pl' + (r.c.lv < 0 ? "u" : r.c.lv) + (prov ? " prov" : "") + '"><span class="pf-sym">' + cmpSym(r.c.lv) + "</span><div><b>" + esc(L(r.q)) + "</b>" + (ref ? ' <span class="pf-ref">' + esc(ref) + "</span>" : "") +
+            "<p>" + esc(r.c.lv < 0 ? tt.pUnver : L(r.c.n)) + "</p>" + (prov ? '<p class="pf-note">' + esc(tt.pProvSide) + "</p>" : "") + "</div></li>";
+        }).join("") + "</ul>" : '<p class="muted">' + esc(tt.pNoDuty) + "</p>") +
+        (miss.length ? '<details><summary>' + esc(tt.pNotHit(miss.length)) + "</summary><ul class=\"pf-miss\">" + miss.map(function (r) { return "<li>" + esc(L(r.q)) + " — <span>" + esc(L(r.c.n)) + "</span></li>"; }).join("") + "</ul></details>" : "") +
+        "</article>";
+    });
+    h += '</div></section><p class="pf-disc">' + esc(tt.pDisc) + "</p>";
+    return h;
+  }
+  function profMarkdown(pf) {
+    var tt = t(), res = profResult(pf), out = ["# " + tt.pTitle, ""];
+    window.CMP_JURIS.filter(function (x) { return pf.j.indexOf(x.id) >= 0; }).forEach(function (x) {
+      out.push("## " + x.flag + " " + L(x));
+      res[x.id].filter(function (r) { return r.hit; }).forEach(function (r) { var ref = cmpRef(r.c); out.push("- " + cmpSym(r.c.lv) + " " + L(r.q) + (ref ? " (" + ref + ")" : "") + ": " + (r.c.lv < 0 ? tt.pUnver : L(r.c.n))); });
+      var f = window.CMP[x.id].fine; if (f) out.push("- " + tt.pFine + ": " + L(f));
+      out.push("");
+    });
+    out.push(tt.pDisc, location.href.split("#")[0] + profHash(pf));
+    return out.join("\n");
+  }
+  function bindProfOut(pf) {
+    var tt = t();
+    var flash = function (b, txt) { var o = b.textContent; b.textContent = txt; setTimeout(function () { b.textContent = o; }, 1400); };
+    var cp = function (txt, b) { try { navigator.clipboard.writeText(txt).then(function () { flash(b, tt.pCopied); }); } catch (e) {} };
+    var c = $("pf-copy"); if (c) c.addEventListener("click", function () { cp(profMarkdown(pf), c); });
+    var s2 = $("pf-share"); if (s2) s2.addEventListener("click", function () { cp(location.href.split("#")[0] + profHash(pf), s2); });
+    var pr = $("pf-print"); if (pr) pr.addEventListener("click", function () { document.querySelectorAll(".pf-j details").forEach(function (d) { d.open = true; }); window.print(); });
+    document.querySelectorAll(".pf-mx a").forEach(function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); var el = document.getElementById(a.getAttribute("href").slice(1)); if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" }); el.classList.add("pf-flash"); setTimeout(function () { el.classList.remove("pf-flash"); }, 1200); } }); });
   }
 
   /* ---------- pages ---------- */
@@ -742,6 +894,7 @@
     else if ((m = route.path.match(/^\/law\/(.+)$/))) { out = pageLaw(m[1]); name = "laws"; var rr = REG_BY_ID[m[1]]; document.title = (rr ? L(rr.name) + " · " : "") + tt.brand; }
     else if (route.path === "/timeline") { out = pageTimeline(); name = "timeline"; }
     else if (route.path === "/compare") { out = pageCompare(route.params || {}); name = "compare"; }
+    else if (route.path === "/profiler") { out = pageProfiler(route.params || {}); name = "profiler"; }
     else if (route.path === "/updates" || route.path === "/news") { out = pageUpdates(); name = "updates"; }
     else if ((m = route.path.match(/^\/(?:updates|news)\/(.+)$/))) { out = pageNewsItem(decodeURIComponent(m[1])); name = "updates"; var ne = ENTRIES.filter(function (x) { return x.id === m[1]; })[0]; if (ne) document.title = L(ne.title) + " · " + t().brand; }
     else { out = pageHome(); }
