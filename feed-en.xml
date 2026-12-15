@@ -6,7 +6,30 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>EU Commission proposes Quality Jobs Act barring dismissal by algorithm</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-qja</link>
+      <guid isPermaLink="false">eu-2026-12-qja</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The draft directive (COM(2026) 1190) would require a human to decide on dismissals and serious disciplinary measures, and let workers ask for an explanation and human review of significant algorithmic decisions. It is not law yet: Parliament and the Council still have to agree on it.</p><p>Source: <a href="https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf">European Commission</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 Brazil's AI bill reaches the Chamber's plenary agenda</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-agenda</link>
+      <guid isPermaLink="false">br-2026-12-agenda</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Brazil AI Bill (PL 2338/2023)</category>
+      <description><![CDATA[<p>The Chamber of Deputies put PL 2338/2023 on its 15 December plenary agenda, and the government named it a priority before the recess. Deputies must first approve an urgency request, and no vote result was confirmed at the time of writing.</p><p>Source: <a href="https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher">Câmara dos Deputados</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇬🇧 UK PM says people should be told when AI shapes public-service decisions</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-plan</link>
+      <guid isPermaLink="false">uk-2026-12-plan</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>UK approach to AI regulation</category>
+      <description><![CDATA[<p>Where AI plays a material part in an important public-service decision, people should know, get an explanation they can understand and be able to reach someone who can fix a mistake. This is policy for the Plan for Britain, due on 17 December; the announcement mentions no legislation.</p><p>Source: <a href="https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy">GOV.UK</a></p>]]></description>
+    </item>
     <item>
       <title>Australia: privacy policies must now disclose automated decision-making</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/au-2026-12-adm</link>

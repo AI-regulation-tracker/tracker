@@ -6,7 +6,30 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>EU 집행위, 알고리즘만으로 해고하지 못하게 하는 '양질의 일자리법' 제안</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-qja</link>
+      <guid isPermaLink="false">eu-2026-12-qja</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>해고나 중대한 징계는 사람이 결정하도록 하고, 노동자가 알고리즘의 중요한 결정에 대해 설명과 사람의 재검토를 요구할 수 있게 하는 지침안입니다(COM(2026) 1190). 아직 법이 아니며, 유럽의회와 이사회의 심의를 거쳐야 합니다.</p><p>출처: <a href="https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf">European Commission</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 브라질 AI 법안, 하원 본회의 안건에 올라</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-agenda</link>
+      <guid isPermaLink="false">br-2026-12-agenda</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>브라질 AI 법안 (PL 2338/2023)</category>
+      <description><![CDATA[<p>하원은 12월 15일 본회의 안건에 PL 2338/2023을 올렸고, 정부도 휴회 전 우선 처리 법안으로 꼽았습니다. 법안을 표결하려면 긴급 처리 요청부터 통과해야 하며, 이 글을 쓰는 시점에 표결 결과는 확인되지 않았습니다.</p><p>출처: <a href="https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher">Câmara dos Deputados</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇬🇧 영국 총리, 공공서비스 AI 결정에 고지·설명 원칙 예고</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-plan</link>
+      <guid isPermaLink="false">uk-2026-12-plan</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>영국 AI 규제 접근법</category>
+      <description><![CDATA[<p>AI가 중요한 공공서비스 결정에 실질적으로 쓰이면 당사자가 그 사실을 알고, 이해할 수 있는 설명을 듣고, 잘못을 바로잡아 줄 담당자와 연락할 수 있어야 한다고 밝혔습니다. 12월 17일 발표될 '영국을 위한 계획(Plan for Britain)'에 담길 정책 방향으로, 입법 계획은 언급되지 않았습니다.</p><p>출처: <a href="https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy">GOV.UK</a></p>]]></description>
+    </item>
     <item>
       <title>호주, 개인정보처리방침에 자동화 의사결정 공개 의무 시행</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/au-2026-12-adm</link>

@@ -158,13 +158,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-05", ko: "국왕연설: 독립 AI법 미포함", en: "King's Speech: no standalone AI Bill" },
       { date: "2026-10", ko: "사이버보안 법안에 AI 권한 조항 제안", en: "AI powers clause tabled in Cyber Security and Resilience Bill" },
       { date: "2026-11-18", ko: "의회 위원회, 'AI 안전·보안법' 제정 권고", en: "Parliamentary committee recommends an AI Safety and Security Bill" },
-      { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" }
+      { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" },
+      { date: "2026-12-15", ko: "총리, 공공서비스 AI 결정에 대한 고지·설명 원칙 예고 (입법 아님)", en: "Prime Minister announces notice and explanation principles for AI in public services (policy, not law)" }
     ],
     latest: {
-      ko: "의회 위원회가 프런티어 모델 규제 법안을 권고했지만, 정부는 2026년 12월 새 AI법이 프런티어 모델 접근을 막을 수 있다며 선을 그었습니다. 정부 법안은 여전히 없습니다.",
-      en: "A parliamentary committee recommended a frontier-AI bill, but in December 2026 the government pushed back, saying a new AI law could cost the UK access to frontier models. There is still no government bill."
+      ko: "의회 위원회가 프런티어 모델 규제 법안을 권고했지만, 정부는 2026년 12월 새 AI법이 프런티어 모델 접근을 막을 수 있다며 선을 그었습니다. 12월 15일 총리는 공공서비스의 중요한 결정에 AI가 쓰이면 알리고 설명해야 한다는 원칙을 예고했지만, 입법 계획은 언급하지 않았습니다.",
+      en: "A parliamentary committee recommended a frontier-AI bill, but in December 2026 the government pushed back, saying a new AI law could cost the UK access to frontier models. On 15 December the Prime Minister said people should be told, and given an explanation, when AI plays a material part in important public-service decisions, but mentioned no legislation."
     },
     sources: [
+      { name: "GOV.UK — Plan for Britain and AI (Dec 2026)", url: "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy" },
       { name: "Akin — UK committee report (Nov 2026)", url: "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed" },
       { name: "The Guardian — Reynolds rejects new AI law (Dec 2026)", url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai" },
       { name: "Lewis Silkin — UK lawmakers", url: "https://www.lewissilkin.com/insights/2026/09/14/ai-judgment-day-on-the-horizon-while-uk-lawmakers-play-catch-up" }
@@ -867,13 +869,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2024-12-10", ko: "상원 통과", en: "Passed by the Senate" },
       { date: "2025-04", ko: "하원 AI 특별위원회 구성", en: "Chamber of Deputies creates special AI committee" },
       { date: "2026-03", ko: "정부안 PL 6237/2025 병합", en: "Government bill PL 6237/2025 attached" },
-      { date: "2026-05-27", ko: "예정됐던 본회의 표결 무산", en: "Planned plenary vote does not happen" }
+      { date: "2026-05-27", ko: "예정됐던 본회의 표결 무산", en: "Planned plenary vote does not happen" },
+      { date: "2026-12-15", ko: "하원 본회의 안건에 포함 (표결 결과 미확인)", en: "Placed on the Chamber's plenary agenda (no vote result confirmed yet)" }
     ],
     latest: {
-      ko: "2026년 11월 기준 하원 특별위원회는 여전히 보고관 의견을 기다리고 있으며, 표결 일정은 정해지지 않았습니다.",
-      en: "As of November 2026 the Chamber committee is still waiting for the rapporteur's opinion, and no vote is scheduled."
+      ko: "하원이 2026년 12월 15일 본회의 안건에 법안을 올렸지만, 긴급 처리 요청이 먼저 통과해야 하고 표결 결과는 아직 확인되지 않았습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
+      en: "The Chamber put the bill on its plenary agenda for 15 December 2026, but an urgency request must pass first and no vote result has been confirmed. If deputies change the text, it goes back to the Senate."
     },
     sources: [
+      { name: "Câmara dos Deputados — plenary agenda (Dec 2026)", url: "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher" },
       { name: "TozziniFreire — without a legal framework (Aug 2026)", url: "https://tozzinifreire.com.br/en/artigos/sem-marco-legal-anpd-e-setores-avancam-na-regulacao-da-ia" },
       { name: "Chambers — Brazil AI 2026", url: "https://chambers.com/practice-guides/guides/artificial-intelligence-2026/brazil/trends-and-developments" }
     ]

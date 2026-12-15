@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-14",
+  lastUpdated: "2026-12-16",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -15,6 +15,24 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "eu-2026-12-qja", date: "2026-12-15", region: "europe", category: "policy", importance: 2,
+    title: { ko: "EU 집행위, 알고리즘만으로 해고하지 못하게 하는 '양질의 일자리법' 제안", en: "EU Commission proposes Quality Jobs Act barring dismissal by algorithm" },
+    summary: { ko: "해고나 중대한 징계는 사람이 결정하도록 하고, 노동자가 알고리즘의 중요한 결정에 대해 설명과 사람의 재검토를 요구할 수 있게 하는 지침안입니다(COM(2026) 1190). 아직 법이 아니며, 유럽의회와 이사회의 심의를 거쳐야 합니다.", en: "The draft directive (COM(2026) 1190) would require a human to decide on dismissals and serious disciplinary measures, and let workers ask for an explanation and human review of significant algorithmic decisions. It is not law yet: Parliament and the Council still have to agree on it." },
+    source: { name: "European Commission", url: "https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf" }
+  },
+  {
+    id: "br-2026-12-agenda", date: "2026-12-15", reg: "br-pl-2338", region: "americas", category: "law", importance: 2,
+    title: { ko: "브라질 AI 법안, 하원 본회의 안건에 올라", en: "Brazil's AI bill reaches the Chamber's plenary agenda" },
+    summary: { ko: "하원은 12월 15일 본회의 안건에 PL 2338/2023을 올렸고, 정부도 휴회 전 우선 처리 법안으로 꼽았습니다. 법안을 표결하려면 긴급 처리 요청부터 통과해야 하며, 이 글을 쓰는 시점에 표결 결과는 확인되지 않았습니다.", en: "The Chamber of Deputies put PL 2338/2023 on its 15 December plenary agenda, and the government named it a priority before the recess. Deputies must first approve an urgency request, and no vote result was confirmed at the time of writing." },
+    source: { name: "Câmara dos Deputados", url: "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher" }
+  },
+  {
+    id: "uk-2026-12-plan", date: "2026-12-15", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
+    title: { ko: "영국 총리, 공공서비스 AI 결정에 고지·설명 원칙 예고", en: "UK PM says people should be told when AI shapes public-service decisions" },
+    summary: { ko: "AI가 중요한 공공서비스 결정에 실질적으로 쓰이면 당사자가 그 사실을 알고, 이해할 수 있는 설명을 듣고, 잘못을 바로잡아 줄 담당자와 연락할 수 있어야 한다고 밝혔습니다. 12월 17일 발표될 '영국을 위한 계획(Plan for Britain)'에 담길 정책 방향으로, 입법 계획은 언급되지 않았습니다.", en: "Where AI plays a material part in an important public-service decision, people should know, get an explanation they can understand and be able to reach someone who can fix a mistake. This is policy for the Plan for Britain, due on 17 December; the announcement mentions no legislation." },
+    source: { name: "GOV.UK", url: "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy" }
+  },
   {
     id: "au-2026-12-adm", date: "2026-12-10", region: "asia", category: "law", importance: 2,
     title: { ko: "호주, 개인정보처리방침에 자동화 의사결정 공개 의무 시행", en: "Australia: privacy policies must now disclose automated decision-making" },
