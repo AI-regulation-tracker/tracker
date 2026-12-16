@@ -45,6 +45,22 @@
       <description><![CDATA[<p>The deadline for Member States to transpose the directive passed on 9 December, so the new rules apply to products placed on the market after 8 December. Software and AI systems count as products, and manufacturers can be liable for defects that surface after release, including through updates or machine learning.</p><p>Source: <a href="https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en">European Commission</a></p>]]></description>
     </item>
     <item>
+      <title>🇺🇸 Colorado files final rules on automated decisions and AI chatbots</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-12-rules</link>
+      <guid isPermaLink="false">us-co-2026-12-rules</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Colorado Automated Decision-Making Technology Act (SB 26-189)</category>
+      <description><![CDATA[<p>The rules adopted on 19 November were filed with the Secretary of State on 9 December after a formal Attorney General opinion. They spell out when a tool is presumed to have materially influenced a decision and how human review should work, and are expected to take effect on 14 January 2027.</p><p>Source: <a href="https://coag.gov/ai/">Colorado Attorney General</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇬🇧 UK consults on applying Online Safety Act illegal-content duties to AI chatbots</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-osa</link>
+      <guid isPermaLink="false">uk-2026-12-osa</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>UK approach to AI regulation</category>
+      <description><![CDATA[<p>The government proposes using section 216A of the Online Safety Act to bring relevant generative AI chatbots under its illegal-content duties. Responses are due by 26 January 2027.</p><p>Source: <a href="https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties">GOV.UK</a></p>]]></description>
+    </item>
+    <item>
       <title>🇬🇧 UK Business Secretary rejects calls for a standalone AI law</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
       <guid isPermaLink="false">uk-2026-12-nolaw</guid>
@@ -109,6 +125,21 @@
       <description><![CDATA[<p>Two years after Senate approval, the Chamber's special committee is still waiting for the rapporteur's opinion, with no vote scheduled.</p><p>Source: <a href="https://www.riotimesonline.com/brazil-ai-bill-news-copyright/">The Rio Times</a></p>]]></description>
     </item>
     <item>
+      <title>🇮🇹 Italy's decree on AI supervisors and fines takes effect</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/it-2026-10-decree179</link>
+      <guid isPermaLink="false">it-2026-10-decree179</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Italian AI Law (Law No. 132/2025)</category>
+      <description><![CDATA[<p>Legislative Decree 179/2026 sets out the powers of ACN and AgID and fines of up to €35 million or 7% of turnover for prohibited practices. Decree 160/2026, on police use of AI and civil and criminal liability, took effect earlier, on 30 September.</p><p>Source: <a href="https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026">Sistema Penale</a></p>]]></description>
+    </item>
+    <item>
+      <title>Korea promulgates PIPA amendment easing use of personal data for AI development</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-09-pipa-ai</link>
+      <guid isPermaLink="false">kr-2026-09-pipa-ai</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Lawfully collected personal data can be used to develop AI without pseudonymisation, but only with stronger safeguards, a public-interest or similar purpose, and approval by the privacy regulator (PIPC). It applies from 9 March 2027; comments on the draft decree close on 4 January 2027.</p><p>Source: <a href="https://www.bkl.co.kr/law/insight/newsletter/6749">법무법인 태평양</a></p>]]></description>
+    </item>
+    <item>
       <title>🇪🇺 EU AI Act transparency duties (Art. 50) and enforcement powers kick in</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-08-art50</link>
       <guid isPermaLink="false">eu-2026-08-art50</guid>
@@ -133,12 +164,28 @@
       <description><![CDATA[<p>Promotion provisions — public-sector AI adoption, support for AI-vulnerable groups, rules for AI research institutes — took effect with the revised decree.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
     </item>
     <item>
+      <title>🇨🇳 China's rules on human-like AI interaction services take effect</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-07-anthro</link>
+      <guid isPermaLink="false">cn-2026-07-anthro</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Interim Measures for Generative AI Services</category>
+      <description><![CDATA[<p>The interim measures, issued on 10 April by the CAC and four other agencies, require providers to manage safety, protect minors, older users and personal information, and carry out security assessments.</p><p>Source: <a href="https://www.news.cn/politics/20260410/bc2a2172b4d64a539cf253e75044b494/c.html">Xinhua</a></p>]]></description>
+    </item>
+    <item>
       <title>🇯🇵 Japan adopts its second AI Basic Plan</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-plan2</link>
       <guid isPermaLink="false">jp-2026-07-plan2</guid>
       <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
       <category>Japan AI Promotion Act</category>
       <description><![CDATA[<p>The plan centres on AI transformation and trustworthy AI as levers for national competitiveness.</p><p>Source: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇹🇼 Taiwan's digital ministry publishes its AI risk-classification framework</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/tw-2026-07-risk</link>
+      <guid isPermaLink="false">tw-2026-07-risk</guid>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Taiwan AI Basic Act</category>
+      <description><![CDATA[<p>Issued under Article 16 of the AI Basic Act, it sorts risks into three categories and 20 types and recommends four steps, from listing uses to responding to risks. Ministries are to draw on it when writing sector rules.</p><p>Source: <a href="https://www.ithome.com.tw/news/177184">iThome</a></p>]]></description>
     </item>
     <item>
       <title>🇨🇦 Canada launches 'AI for All' national AI strategy</title>

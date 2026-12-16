@@ -175,13 +175,13 @@ window.CMP = {
   co: {
     risk: { lv: 0, n: { ko: "기존 위험관리 프로그램 의무는 삭제", en: "The former risk-management programme duty was removed" } },
     impact: { lv: 0, n: { ko: "기존 영향평가 의무는 삭제", en: "The former impact-assessment duty was removed" } },
-    disclose: { lv: 2, n: { ko: "자동화 의사결정 기술(ADMT) 사용 시 고지", en: "Notice when automated decision-making technology is used" } },
+    disclose: { lv: 2, ref: "§6-1-1704", n: { ko: "자동화 의사결정 기술(ADMT) 사용 시 고지", en: "Notice when automated decision-making technology is used" } },
     label: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
     data: { lv: 1, n: { ko: "기존 주 차별금지법이 ADMT에 적용 (별도 주의의무는 삭제)", en: "Existing state anti-discrimination law applies to ADMT (separate duty of care removed)" } },
-    oversight: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    oversight: { lv: 2, ref: "§6-1-1705", n: { ko: "불리한 결정에 대해 사람의 재검토 기회 제공 (상업적으로 합리적인 범위)", en: "Chance for human review of adverse decisions, where commercially reasonable" } },
     safety: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
     incident: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
-    docs: { lv: 0, n: { ko: "이 법에는 없음", en: "Not in this law" } },
+    docs: { lv: 2, ref: "§§6-1-1702, 1703", n: { ko: "개발자의 기술 문서 제공, 개발자·배포자의 3년 기록 보관", en: "Developers supply technical documentation; both developers and deployers keep records for three years" } },
     banned: { lv: 0, n: { ko: "금지 행위 목록 없음", en: "No list of banned practices" } },
     rep: { lv: 0, n: { ko: "없음", en: "None" } },
     fine: { ko: "주 소비자보호법 집행", en: "Enforced under state consumer-protection law" }

@@ -106,6 +106,10 @@ window.DOM_LAWS = [
     duties: ["data"], when: [["pdata", "a:bio"]],
     note: { ko: "개인 식별용 생체인식정보는 민감정보로, 별도 동의나 법령 근거가 있어야 처리할 수 있습니다.", en: "Biometric data used to identify people is sensitive information and needs separate consent or a legal basis." },
     source: { name: "국가법령정보센터", url: "https://www.law.go.kr/법령/개인정보보호법" } },
+  { j: "kr", kind: "privacy", law: { ko: "개인정보 보호법 (AI 개발 특례)", en: "PIPA (AI development exception)" }, ref: { ko: "제28조의12~15", en: "Art. 28-12 to 28-15" },
+    duties: ["data"], when: [["pdata", "prov"]], from: "2027-03-09",
+    note: { ko: "가명·익명처리로는 AI 개발이 어려운 경우, 강화된 안전조치와 공익 등의 요건을 갖추고 개인정보위의 심의·의결을 거쳐 적법하게 수집한 개인정보를 AI 개발에 쓸 수 있습니다(2027.3.9 시행).", en: "Where pseudonymised or anonymised data is not enough, lawfully collected personal data may be used to develop AI with stronger safeguards, a public-interest or similar purpose, and PIPC approval (from 9 Mar 2027)." },
+    source: { name: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6749" } },
   /* ───────── Korea · domain ───────── */
   { j: "kr", kind: "equality", law: { ko: "남녀고용평등법 · 고용정책 기본법", en: "Equal Employment Opportunity Act · Framework Act on Employment Policy" }, ref: { ko: "제7조 · 제7조", en: "Art. 7 · Art. 7" },
     duties: ["data"], when: [["a:hire"]],

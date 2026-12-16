@@ -38,7 +38,7 @@ window.PROF_SCOPE = {
   ca: { risk: [["frontier"]], safety: [["frontier"]], incident: [["frontier"]], docs: [["frontier"]] },
   ny: { risk: [["frontier"]], safety: [["frontier"]], incident: [["frontier"]], docs: [["frontier"]] },
   tx: { disclose: [["gov"], ["a:health"]], banned: [["all"]] },
-  co: { disclose: [["hi"]], data: [["hi"]] },
+  co: { disclose: [["hi"]], data: [["hi"]], oversight: [["hi"]], docs: [["hi"]] },
   uk: { risk: [["all"]], disclose: [["all"]], data: [["all"]], oversight: [["all"]], safety: [["all"]] }
 };
 

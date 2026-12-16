@@ -45,6 +45,22 @@
       <description><![CDATA[<p>회원국의 국내법 전환 기한이 12월 9일로 끝나, 12월 9일부터 시장에 나오는 제품에는 새 지침이 적용됩니다. 소프트웨어와 AI 시스템도 제품에 포함되며, 출시 후 업데이트나 기계학습으로 드러난 결함에 대해서도 제조자가 책임질 수 있습니다.</p><p>출처: <a href="https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en">European Commission</a></p>]]></description>
     </item>
     <item>
+      <title>🇺🇸 콜로라도 법무부, 자동화 의사결정·챗봇 세부 규칙 최종본 제출</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-12-rules</link>
+      <guid isPermaLink="false">us-co-2026-12-rules</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>콜로라도 자동화 의사결정 기술법 (SB 26-189)</category>
+      <description><![CDATA[<p>11월 19일 채택한 규칙을 법무장관 의견을 받아 12월 9일 주 국무장관실에 제출했습니다. 결정에 '실질적 영향'을 준 것으로 보는 기준과 사람의 재검토 방식을 구체화했으며, 2027년 1월 14일 시행될 예정입니다.</p><p>출처: <a href="https://coag.gov/ai/">Colorado Attorney General</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇬🇧 영국, AI 챗봇에 온라인안전법 불법 콘텐츠 의무 적용 추진</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-osa</link>
+      <guid isPermaLink="false">uk-2026-12-osa</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>영국 AI 규제 접근법</category>
+      <description><![CDATA[<p>온라인안전법 제216A조 권한으로 관련 생성형 AI 챗봇을 불법 콘텐츠 의무 대상에 넣는 방안입니다. 의견은 2027년 1월 26일까지 받습니다.</p><p>출처: <a href="https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties">GOV.UK</a></p>]]></description>
+    </item>
+    <item>
       <title>🇬🇧 영국 산업부 장관, 독립 AI법 제정 요구 거부</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-nolaw</link>
       <guid isPermaLink="false">uk-2026-12-nolaw</guid>
@@ -109,6 +125,21 @@
       <description><![CDATA[<p>상원 통과 2년이 지났지만 하원 특별위원회는 보고관 의견을 기다리고 있으며, 표결 일정은 없습니다.</p><p>출처: <a href="https://www.riotimesonline.com/brazil-ai-bill-news-copyright/">The Rio Times</a></p>]]></description>
     </item>
     <item>
+      <title>🇮🇹 이탈리아, AI 감독기관 권한과 과징금 정한 시행 법령 시행</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/it-2026-10-decree179</link>
+      <guid isPermaLink="false">it-2026-10-decree179</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <category>이탈리아 AI법 (법률 제132/2025호)</category>
+      <description><![CDATA[<p>입법명령 제179/2026호는 ACN과 AgID의 감독 권한을 정하고, 금지 관행에 최대 3,500만 유로 또는 매출 7%의 과징금을 규정합니다. 경찰의 AI 이용과 민·형사 책임을 다룬 제160/2026호는 9월 30일 먼저 시행됐습니다.</p><p>출처: <a href="https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026">Sistema Penale</a></p>]]></description>
+    </item>
+    <item>
+      <title>AI 개발 특례 담은 개정 개인정보 보호법 공포, 2027년 3월 9일 시행</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-09-pipa-ai</link>
+      <guid isPermaLink="false">kr-2026-09-pipa-ai</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>적법하게 수집한 개인정보를 가명처리 없이 AI 개발에 쓸 수 있는 길을 열되, 강화된 안전조치와 공익 등의 요건을 갖추고 개인정보위의 심의·의결을 거치도록 했습니다. 시행령 개정안 의견은 2027년 1월 4일까지 받습니다.</p><p>출처: <a href="https://www.bkl.co.kr/law/insight/newsletter/6749">법무법인 태평양</a></p>]]></description>
+    </item>
+    <item>
       <title>🇪🇺 EU AI법 투명성 의무(제50조)와 집행 권한 본격 가동</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-08-art50</link>
       <guid isPermaLink="false">eu-2026-08-art50</guid>
@@ -133,12 +164,28 @@
       <description><![CDATA[<p>공공 분야 AI 도입 촉진, AI 취약계층 지원, AI연구소 설립 요건 등 진흥 조항이 시행령과 함께 시행되었습니다.</p><p>출처: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
     </item>
     <item>
+      <title>🇨🇳 중국, 사람처럼 대화하는 AI 서비스 관리 규정 시행</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-07-anthro</link>
+      <guid isPermaLink="false">cn-2026-07-anthro</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <category>생성형 AI 서비스 관리 잠정 방법</category>
+      <description><![CDATA[<p>국가인터넷정보판공실 등 5개 부처가 4월 10일 공포한 잠정 규정으로, 제공자에게 안전 관리와 미성년자·고령자·개인정보 보호, 안전 평가 등을 요구합니다.</p><p>출처: <a href="https://www.news.cn/politics/20260410/bc2a2172b4d64a539cf253e75044b494/c.html">Xinhua</a></p>]]></description>
+    </item>
+    <item>
       <title>🇯🇵 일본, 제2차 AI 기본계획 각의 결정</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-plan2</link>
       <guid isPermaLink="false">jp-2026-07-plan2</guid>
       <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
       <category>일본 AI 추진법 (AI 관련 기술 연구개발·활용 추진법)</category>
       <description><![CDATA[<p>'AI 전환(AX)'과 신뢰할 수 있는 AI로 국가 경쟁력을 높이겠다는 방향을 제시했습니다.</p><p>출처: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇹🇼 대만 디지털발전부, AI 위험 분류 체계 발표</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/tw-2026-07-risk</link>
+      <guid isPermaLink="false">tw-2026-07-risk</guid>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
+      <category>대만 인공지능 기본법</category>
+      <description><![CDATA[<p>AI 기본법 제16조에 따라 위험을 3개 범주 20개 항목으로 나누고, 활용 현황 파악부터 대응까지 4단계 절차를 권고합니다. 각 부처가 분야별 규칙을 만들 때 참고하는 기준입니다.</p><p>출처: <a href="https://www.ithome.com.tw/news/177184">iThome</a></p>]]></description>
     </item>
     <item>
       <title>🇨🇦 캐나다, 국가 AI 전략 'AI for All' 발표</title>
