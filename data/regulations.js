@@ -102,19 +102,22 @@ window.TRACKER_REGULATIONS = [
       ]
     },
     penalties: {
-      ko: "EU AI법상 제재 권한을 국내 기관이 행사하며, 불법 딥페이크 유포 등은 형사처벌 대상입니다.",
-      en: "National authorities exercise the EU AI Act's sanctioning powers; unlawful deepfake dissemination is a criminal offence."
+      ko: "입법명령 제179/2026호에 따라 금지 관행은 최대 3,500만 유로 또는 전 세계 매출 7%, 사업자 의무 위반은 1,500만 유로 또는 3%, 부정확한 정보 제공은 750만 유로 또는 1%의 과징금이 부과됩니다. 불법 딥페이크 유포 등은 형사처벌 대상입니다.",
+      en: "Under Legislative Decree 179/2026, fines reach €35 million or 7% of worldwide turnover for prohibited practices, €15 million or 3% for breaches of operator duties, and €7.5 million or 1% for inaccurate information. Unlawful deepfake dissemination is a criminal offence."
     },
     timeline: [
       { date: "2025-09-17", ko: "의회 최종 통과", en: "Final parliamentary approval" },
       { date: "2025-09-23", ko: "법률 제정", en: "Law adopted" },
-      { date: "2025-10-10", ko: "시행", en: "Enters into force" }
+      { date: "2025-10-10", ko: "시행", en: "Enters into force" },
+      { date: "2026-09-30", ko: "입법명령 제160/2026호 시행 (경찰의 AI 이용, 민·형사 책임)", en: "Legislative Decree 160/2026 in force (police use of AI, civil and criminal liability)" },
+      { date: "2026-10-23", ko: "입법명령 제179/2026호 시행 (감독기관 권한, 과징금, 교육)", en: "Legislative Decree 179/2026 in force (supervisors' powers, fines, training)" }
     ],
     latest: {
-      ko: "일부 조항은 즉시 적용 중이며, 세부 사항은 정부 시행령(입법위임)에 따라 구체화될 예정입니다.",
-      en: "Several provisions already apply; details depend on implementing decrees the government is empowered to adopt."
+      ko: "정부가 위임받은 두 건의 입법명령이 2026년 가을 시행되어, 감독기관 권한과 과징금, 경찰의 AI 이용, 민·형사 책임이 구체화됐습니다.",
+      en: "Two implementing decrees took effect in autumn 2026, settling supervisors' powers and fines, police use of AI, and civil and criminal liability."
     },
     sources: [
+      { name: "Sistema Penale — Decrees 160/2026 and 179/2026", url: "https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026" },
       { name: "OECD.AI — Italy AI Law 132/2025", url: "https://oecd.ai/en/dashboards/policy-initiatives/italy-ai-law-1322025" },
       { name: "Linklaters — Italy AI Law", url: "https://www.linklaters.com/en/insights/blogs/digilinks/2025/september/italy--a-pioneering-national-framework-to-complement-the-eu-ai-act" }
     ]
@@ -159,6 +162,7 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-10", ko: "사이버보안 법안에 AI 권한 조항 제안", en: "AI powers clause tabled in Cyber Security and Resilience Bill" },
       { date: "2026-11-18", ko: "의회 위원회, 'AI 안전·보안법' 제정 권고", en: "Parliamentary committee recommends an AI Safety and Security Bill" },
       { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" },
+      { date: "2026-12-08", ko: "AI 챗봇에 온라인안전법 불법 콘텐츠 의무를 적용하는 방안 의견 수렴 시작 (2027년 1월 26일까지)", en: "Consultation opens on applying Online Safety Act illegal-content duties to AI chatbots (until 26 January 2027)" },
       { date: "2026-12-15", ko: "총리, 공공서비스 AI 결정에 대한 고지·설명 원칙 예고 (입법 아님)", en: "Prime Minister announces notice and explanation principles for AI in public services (policy, not law)" }
     ],
     latest: {
@@ -220,12 +224,12 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-12-30", ko: "개정안 국회 통과 (진흥 조항 보강)", en: "Amendment passed (strengthened promotion provisions)" },
       { date: "2026-01-22", ko: "법·시행령 시행, 가이드라인 5종 공개", en: "Act and decree take effect; five guidelines published" },
       { date: "2026-07-21", ko: "개정법 시행: 공공조달 우대, AI 제품·서비스 확인제 신설", en: "Amended act applies: public-procurement preference and an AI product/service confirmation scheme" },
-      { date: "2026-12", ko: "제도개선 공청회 예정 (12월 중하순, 날짜 미정)", en: "Public hearing on revisions planned (mid-to-late December; date TBC)" },
+      { date: "2026-12-18", ko: "AI기본법 개정 공청회 예정 (서울 포스트타워)", en: "Public hearing on revising the act scheduled (Seoul)" },
       { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" }
     ],
     latest: {
-      ko: "과기정통부는 내년 초 끝나는 과태료 계도기간을 늘릴지 검토하고 있지만, 연장 여부와 기간은 아직 정하지 않았습니다. 12월 중하순 공청회에서 고영향 AI 판단 기준 등 제도 개선안을 내놓을 예정입니다.",
-      en: "MSIT is weighing whether to extend the fine grace period that ends early next year, but has not decided whether or for how long. It plans a public hearing in mid-to-late December on revisions, including how high-impact AI is defined."
+      ko: "과기정통부는 내년 초 끝나는 과태료 계도기간을 늘릴지 검토하고 있지만, 연장 여부와 기간은 아직 정하지 않았습니다. 12월 18일 공청회에서 고영향 AI 판단 기준 등 제도 개선안을 내놓을 예정입니다.",
+      en: "MSIT is weighing whether to extend the fine grace period that ends early next year, but has not decided whether or for how long. A public hearing is scheduled for 18 December on revisions, including how high-impact AI is defined."
     },
     sources: [
       { name: "Korea.net — grace period", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" },
@@ -334,7 +338,8 @@ window.TRACKER_REGULATIONS = [
     timeline: [
       { date: "2023-04-11", ko: "초안 공개", en: "Draft published" },
       { date: "2023-07-10", ko: "최종안 공포", en: "Final measures issued" },
-      { date: "2023-08-15", ko: "시행", en: "Take effect" }
+      { date: "2023-08-15", ko: "시행", en: "Take effect" },
+      { date: "2026-07-15", ko: "관련 규정: 사람처럼 대화하는 AI 서비스 잠정 규정 시행", en: "Related: interim measures on human-like AI interaction services take effect" }
     ],
     latest: {
       ko: "알고리즘 추천 규정(2022), 딥합성 규정(2023), AI 생성물 표시 규정(2025)과 함께 중국 AI 규제 체계의 축을 이룹니다.",
@@ -440,13 +445,15 @@ window.TRACKER_REGULATIONS = [
     timeline: [
       { date: "2025-08-28", ko: "행정원 초안 의결", en: "Draft approved by the Executive Yuan" },
       { date: "2025-12-23", ko: "입법원 3독 통과", en: "Passed third reading in the Legislative Yuan" },
-      { date: "2026-01-14", ko: "공포·시행", en: "Promulgated and in force" }
+      { date: "2026-01-14", ko: "공포·시행", en: "Promulgated and in force" },
+      { date: "2026-07-07", ko: "디지털발전부, AI 위험 분류 체계 발표", en: "MODA publishes the AI risk-classification framework" }
     ],
     latest: {
-      ko: "위험 분류 체계와 분야별 후속 규정이 마련되는 단계입니다.",
-      en: "The risk framework and sector follow-up rules are being prepared."
+      ko: "2026년 7월 디지털발전부가 위험 분류 체계를 발표했고, 각 부처가 이를 참고해 분야별 규칙을 마련하게 됩니다.",
+      en: "MODA published the risk-classification framework in July 2026; ministries are to draw on it when writing sector rules."
     },
     sources: [
+      { name: "iThome — 人工智慧風險分類框架 (Jul 2026)", url: "https://www.ithome.com.tw/news/177184" },
       { name: "Stanford FSI — Taiwan's AI Basic Act", url: "https://fsi.stanford.edu/publication/taiwans-ai-basic-act-can-be-model-asia" },
       { name: "Baker McKenzie — Taiwan AI Basic Act", url: "https://www.bakermckenzie.com/en/insight/publications/2026/01/taiwan-ai-basic-act" }
     ]
@@ -798,12 +805,16 @@ window.TRACKER_REGULATIONS = [
     },
     obligations: {
       ko: [
-        "ADMT 사용에 대한 고지와 투명성",
+        "ADMT 사용 사전 고지, 불리한 결정 후 30일 이내 설명 (§6-1-1704)",
+        "불리한 결정에 대한 사람의 재검토 기회 (상업적으로 합리적인 범위, §6-1-1705)",
+        "개발자의 기술 문서 제공과 개발자·배포자의 3년 기록 보관 (§§6-1-1702, 1703)",
         "기존 주 차별금지법을 ADMT에 그대로 적용 (별도의 주의의무는 삭제)",
         "구법의 위험관리 프로그램·영향평가 의무 삭제"
       ],
       en: [
-        "Notice and transparency when ADMT is used",
+        "Notice before ADMT is used, and an explanation within 30 days of an adverse decision (§6-1-1704)",
+        "A chance for meaningful human review of adverse decisions, where commercially reasonable (§6-1-1705)",
+        "Developers must supply technical documentation; developers and deployers keep records for three years (§§6-1-1702, 1703)",
         "Existing state anti-discrimination law applies to ADMT (the separate duty of care is gone)",
         "The old risk-management programme and impact-assessment duties are removed"
       ]
@@ -817,13 +828,18 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-08", ko: "특별회기: 시행일을 2026년 6월 30일로 연기", en: "Special session delays effective date to 30 June 2026" },
       { date: "2026-04-27", ko: "연방 판사, 구법 집행 정지", en: "Federal magistrate judge stays enforcement of the old law" },
       { date: "2026-05-14", ko: "SB 26-189 서명, 구법 폐지·대체", en: "SB 26-189 signed, repealing and replacing the old law" },
-      { date: "2027-01-01", ko: "새 법 시행", en: "New law takes effect" }
+      { date: "2026-12-09", ko: "법무부, 세부 규칙 최종본 제출", en: "Department of Law files final implementing rules" },
+      { date: "2027-01-01", ko: "새 법 시행", en: "New law takes effect" },
+      { date: "2027-01-14", ko: "세부 규칙 시행 (예상)", en: "Implementing rules take effect (expected)" }
     ],
     latest: {
-      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다.",
-      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight."
+      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했습니다.",
+      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026."
     },
     sources: [
+      { name: "Colorado Attorney General — rulemaking", url: "https://coag.gov/ai/" },
+      { name: "Colorado General Assembly — SB 26-189", url: "https://leg.colorado.gov/bills/SB26-189" },
+      { name: "Covington — Colorado ADMT rules (Dec 2026)", url: "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/" },
       { name: "DLA Piper — Colorado pulls back", url: "https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation" },
       { name: "Morrison Foerster — Colorado hits reset", url: "https://www.mofo.com/resources/insights/260515-colorado-hits-reset-ai-regulation" },
       { name: "Lowenstein — effective 1 Jan 2027", url: "https://www.lowenstein.com/news-insights/publications/client-alerts/colorados-ai-landscape-how-b2c-companies-should-navigate-uncertainty-as-enforcement-civil-suits-and-federal-action-converge-data-privacy" }

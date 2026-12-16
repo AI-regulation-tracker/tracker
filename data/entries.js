@@ -5,10 +5,14 @@
 window.TRACKER_META = {
   lastUpdated: "2026-12-16",
   deadlines: [
+    { date: "2026-12-18", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 개정 공청회 (서울 포스트타워)", en: "Public hearing on revising Korea's AI Basic Act (Seoul)" } },
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
     { date: "2027-01-08", reg: "eu-ai-act", label: { ko: "EU AI법 신규 금지 조항 지침 초안 의견 마감", en: "Comments close on EU draft guidelines for the new AI Act bans" } },
+    { date: "2027-01-14", reg: "us-co-admt", label: { ko: "콜로라도 ADMT·챗봇 세부 규칙 시행 (예상)", en: "Colorado ADMT and chatbot rules take effect (expected)" } },
     { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Korea AI Basic Act fine grace period expected to end (extension under review; TBC)" } },
+    { date: "2027-01-26", reg: "uk-approach", label: { ko: "영국 AI 챗봇 온라인안전법 적용안 의견 마감", en: "UK consultation on AI chatbots and the Online Safety Act closes" } },
+    { date: "2027-03-09", label: { ko: "한국 개인정보 보호법 AI 개발 특례 시행", en: "Korea's PIPA exception for AI development takes effect" } },
     { date: "2027-09-01", reg: "vn-ai-law", label: { ko: "베트남 기존 의료·교육·금융 AI 유예 종료 (예상)", en: "Vietnam grace for legacy healthcare, education and finance AI ends (expected)" } },
     { date: "2027-12-02", reg: "eu-ai-act", label: { ko: "EU AI법 부속서 III 고위험 의무 적용", en: "EU AI Act Annex III high-risk obligations apply" } },
     { date: "2028-08-02", reg: "eu-ai-act", label: { ko: "EU AI법 제품 내장형 고위험 의무 적용", en: "EU AI Act high-risk rules for AI in regulated products apply" } }
@@ -44,6 +48,18 @@ window.TRACKER_ENTRIES = [
     title: { ko: "EU 개정 제조물책임지침 적용 시작, AI·소프트웨어도 대상", en: "EU's revised Product Liability Directive kicks in, covering AI and software" },
     summary: { ko: "회원국의 국내법 전환 기한이 12월 9일로 끝나, 12월 9일부터 시장에 나오는 제품에는 새 지침이 적용됩니다. 소프트웨어와 AI 시스템도 제품에 포함되며, 출시 후 업데이트나 기계학습으로 드러난 결함에 대해서도 제조자가 책임질 수 있습니다.", en: "The deadline for Member States to transpose the directive passed on 9 December, so the new rules apply to products placed on the market after 8 December. Software and AI systems count as products, and manufacturers can be liable for defects that surface after release, including through updates or machine learning." },
     source: { name: "European Commission", url: "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en" }
+  },
+  {
+    id: "us-co-2026-12-rules", date: "2026-12-09", reg: "us-co-admt", region: "americas", category: "law", importance: 2,
+    title: { ko: "콜로라도 법무부, 자동화 의사결정·챗봇 세부 규칙 최종본 제출", en: "Colorado files final rules on automated decisions and AI chatbots" },
+    summary: { ko: "11월 19일 채택한 규칙을 법무장관 의견을 받아 12월 9일 주 국무장관실에 제출했습니다. 결정에 '실질적 영향'을 준 것으로 보는 기준과 사람의 재검토 방식을 구체화했으며, 2027년 1월 14일 시행될 예정입니다.", en: "The rules adopted on 19 November were filed with the Secretary of State on 9 December after a formal Attorney General opinion. They spell out when a tool is presumed to have materially influenced a decision and how human review should work, and are expected to take effect on 14 January 2027." },
+    source: { name: "Colorado Attorney General", url: "https://coag.gov/ai/" }
+  },
+  {
+    id: "uk-2026-12-osa", date: "2026-12-08", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
+    title: { ko: "영국, AI 챗봇에 온라인안전법 불법 콘텐츠 의무 적용 추진", en: "UK consults on applying Online Safety Act illegal-content duties to AI chatbots" },
+    summary: { ko: "온라인안전법 제216A조 권한으로 관련 생성형 AI 챗봇을 불법 콘텐츠 의무 대상에 넣는 방안입니다. 의견은 2027년 1월 26일까지 받습니다.", en: "The government proposes using section 216A of the Online Safety Act to bring relevant generative AI chatbots under its illegal-content duties. Responses are due by 26 January 2027." },
+    source: { name: "GOV.UK", url: "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties" }
   },
   {
     id: "uk-2026-12-nolaw", date: "2026-12-06", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
@@ -98,6 +114,18 @@ window.TRACKER_ENTRIES = [
     source: { name: "The Rio Times", url: "https://www.riotimesonline.com/brazil-ai-bill-news-copyright/" }
   },
   {
+    id: "it-2026-10-decree179", date: "2026-10-23", reg: "italy-ai-law", region: "europe", category: "law", importance: 2,
+    title: { ko: "이탈리아, AI 감독기관 권한과 과징금 정한 시행 법령 시행", en: "Italy's decree on AI supervisors and fines takes effect" },
+    summary: { ko: "입법명령 제179/2026호는 ACN과 AgID의 감독 권한을 정하고, 금지 관행에 최대 3,500만 유로 또는 매출 7%의 과징금을 규정합니다. 경찰의 AI 이용과 민·형사 책임을 다룬 제160/2026호는 9월 30일 먼저 시행됐습니다.", en: "Legislative Decree 179/2026 sets out the powers of ACN and AgID and fines of up to €35 million or 7% of turnover for prohibited practices. Decree 160/2026, on police use of AI and civil and criminal liability, took effect earlier, on 30 September." },
+    source: { name: "Sistema Penale", url: "https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026" }
+  },
+  {
+    id: "kr-2026-09-pipa-ai", date: "2026-09-08", region: "asia", category: "law", importance: 2,
+    title: { ko: "AI 개발 특례 담은 개정 개인정보 보호법 공포, 2027년 3월 9일 시행", en: "Korea promulgates PIPA amendment easing use of personal data for AI development" },
+    summary: { ko: "적법하게 수집한 개인정보를 가명처리 없이 AI 개발에 쓸 수 있는 길을 열되, 강화된 안전조치와 공익 등의 요건을 갖추고 개인정보위의 심의·의결을 거치도록 했습니다. 시행령 개정안 의견은 2027년 1월 4일까지 받습니다.", en: "Lawfully collected personal data can be used to develop AI without pseudonymisation, but only with stronger safeguards, a public-interest or similar purpose, and approval by the privacy regulator (PIPC). It applies from 9 March 2027; comments on the draft decree close on 4 January 2027." },
+    source: { name: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6749" }
+  },
+  {
     id: "eu-2026-08-art50", date: "2026-08-02", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 3,
     title: { ko: "EU AI법 투명성 의무(제50조)와 집행 권한 본격 가동", en: "EU AI Act transparency duties (Art. 50) and enforcement powers kick in" },
     summary: { ko: "챗봇 고지, 딥페이크 표시 의무가 적용되고 범용 AI 모델에 대한 집행 권한이 가동됐습니다. 고위험 AI 의무는 옴니버스로 연기되었습니다.", en: "Chatbot disclosure and deepfake labelling now apply, and enforcement powers over general-purpose AI models are live. High-risk duties were postponed by the Omnibus." },
@@ -118,10 +146,22 @@ window.TRACKER_ENTRIES = [
     source: { name: "법률신문 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" }
   },
   {
+    id: "cn-2026-07-anthro", date: "2026-07-15", reg: "cn-genai-measures", region: "asia", category: "law", importance: 2,
+    title: { ko: "중국, 사람처럼 대화하는 AI 서비스 관리 규정 시행", en: "China's rules on human-like AI interaction services take effect" },
+    summary: { ko: "국가인터넷정보판공실 등 5개 부처가 4월 10일 공포한 잠정 규정으로, 제공자에게 안전 관리와 미성년자·고령자·개인정보 보호, 안전 평가 등을 요구합니다.", en: "The interim measures, issued on 10 April by the CAC and four other agencies, require providers to manage safety, protect minors, older users and personal information, and carry out security assessments." },
+    source: { name: "Xinhua", url: "https://www.news.cn/politics/20260410/bc2a2172b4d64a539cf253e75044b494/c.html" }
+  },
+  {
     id: "jp-2026-07-plan2", date: "2026-07-14", reg: "jp-ai-promotion-act", region: "asia", category: "policy", importance: 2,
     title: { ko: "일본, 제2차 AI 기본계획 각의 결정", en: "Japan adopts its second AI Basic Plan" },
     summary: { ko: "'AI 전환(AX)'과 신뢰할 수 있는 AI로 국가 경쟁력을 높이겠다는 방향을 제시했습니다.", en: "The plan centres on AI transformation and trustworthy AI as levers for national competitiveness." },
     source: { name: "Cabinet Office (Japan)", url: "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf" }
+  },
+  {
+    id: "tw-2026-07-risk", date: "2026-07-07", reg: "tw-ai-basic-act", region: "asia", category: "guidance", importance: 2,
+    title: { ko: "대만 디지털발전부, AI 위험 분류 체계 발표", en: "Taiwan's digital ministry publishes its AI risk-classification framework" },
+    summary: { ko: "AI 기본법 제16조에 따라 위험을 3개 범주 20개 항목으로 나누고, 활용 현황 파악부터 대응까지 4단계 절차를 권고합니다. 각 부처가 분야별 규칙을 만들 때 참고하는 기준입니다.", en: "Issued under Article 16 of the AI Basic Act, it sorts risks into three categories and 20 types and recommends four steps, from listing uses to responding to risks. Ministries are to draw on it when writing sector rules." },
+    source: { name: "iThome", url: "https://www.ithome.com.tw/news/177184" }
   },
   {
     id: "ca-2026-06-strategy", date: "2026-06-04", reg: "ca-ai-strategy", region: "americas", category: "policy", importance: 2,
