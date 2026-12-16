@@ -8,13 +8,23 @@ window.TRACKER_META = {
     { date: "2026-12-18", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 개정 공청회 (서울 포스트타워)", en: "Public hearing on revising Korea's AI Basic Act (Seoul)" } },
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
+    { date: "2027-01-01", reg: "us-il-sb315", label: { ko: "일리노이 AI 안전조치법 시행", en: "Illinois AI Safety Measures Act takes effect" } },
+    { date: "2027-01-01", label: { ko: "뉴욕 미성년자 AI 챗봇 보호법 시행", en: "New York law on AI chatbots and minors takes effect" } },
+    { date: "2027-01-01", reg: "us-ct-sb5", label: { ko: "코네티컷 AI 동반자 챗봇 의무 적용", en: "Connecticut AI companion rules apply" } },
+    { date: "2027-01-01", label: { ko: "캘리포니아 CCPA 자동화 의사결정 규칙 준수 시작", en: "California CCPA rules on automated decisions apply" } },
     { date: "2027-01-08", reg: "eu-ai-act", label: { ko: "EU AI법 신규 금지 조항 지침 초안 의견 마감", en: "Comments close on EU draft guidelines for the new AI Act bans" } },
     { date: "2027-01-14", reg: "us-co-admt", label: { ko: "콜로라도 ADMT·챗봇 세부 규칙 시행 (예상)", en: "Colorado ADMT and chatbot rules take effect (expected)" } },
+    { date: "2027-01-15", reg: "eu-ai-act", label: { ko: "EU 기본권 영향평가 양식 초안 의견 마감", en: "Comments close on EU draft fundamental rights impact assessment template" } },
     { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Korea AI Basic Act fine grace period expected to end (extension under review; TBC)" } },
     { date: "2027-01-26", reg: "uk-approach", label: { ko: "영국 AI 챗봇 온라인안전법 적용안 의견 마감", en: "UK consultation on AI chatbots and the Online Safety Act closes" } },
+    { date: "2027-03-01", reg: "vn-ai-law", label: { ko: "베트남 기존 고위험 AI 의무 준수 기한 (의료·교육·금융 제외)", en: "Vietnam deadline for existing high-risk AI (outside healthcare, education and finance)" } },
     { date: "2027-03-09", label: { ko: "한국 개인정보 보호법 AI 개발 특례 시행", en: "Korea's PIPA exception for AI development takes effect" } },
-    { date: "2027-09-01", reg: "vn-ai-law", label: { ko: "베트남 기존 의료·교육·금융 AI 유예 종료 (예상)", en: "Vietnam grace for legacy healthcare, education and finance AI ends (expected)" } },
+    { date: "2027-04-21", reg: "kr-ai-basic-act", label: { ko: "개정 AI기본법 시행: 공공 재원 학습데이터 제공 의무", en: "Korea: duty to share publicly funded AI training data applies" } },
+    { date: "2027-07-01", label: { ko: "캘리포니아 SB 947 시행: 자동화 단독 해고·징계 금지", en: "California SB 947: no firing or discipline by automated system alone" } },
+    { date: "2027-09-01", reg: "vn-ai-law", label: { ko: "베트남 기존 의료·교육·금융 AI 유예 종료", en: "Vietnam grace for legacy healthcare, education and finance AI ends" } },
+    { date: "2027-10-01", reg: "us-ct-sb5", label: { ko: "코네티컷 고용 AI 고지 의무 적용", en: "Connecticut notice duties for AI in employment decisions apply" } },
     { date: "2027-12-02", reg: "eu-ai-act", label: { ko: "EU AI법 부속서 III 고위험 의무 적용", en: "EU AI Act Annex III high-risk obligations apply" } },
+    { date: "2028-01-01", reg: "us-il-sb315", label: { ko: "일리노이 프런티어 AI 독립 감사 의무 시작", en: "Illinois independent audits of frontier AI begin" } },
     { date: "2028-08-02", reg: "eu-ai-act", label: { ko: "EU AI법 제품 내장형 고위험 의무 적용", en: "EU AI Act high-risk rules for AI in regulated products apply" } }
   ]
 };
@@ -54,6 +64,12 @@ window.TRACKER_ENTRIES = [
     title: { ko: "콜로라도 법무부, 자동화 의사결정·챗봇 세부 규칙 최종본 제출", en: "Colorado files final rules on automated decisions and AI chatbots" },
     summary: { ko: "11월 19일 채택한 규칙을 법무장관 의견을 받아 12월 9일 주 국무장관실에 제출했습니다. 결정에 '실질적 영향'을 준 것으로 보는 기준과 사람의 재검토 방식을 구체화했으며, 2027년 1월 14일 시행될 예정입니다.", en: "The rules adopted on 19 November were filed with the Secretary of State on 9 December after a formal Attorney General opinion. They spell out when a tool is presumed to have materially influenced a decision and how human review should work, and are expected to take effect on 14 January 2027." },
     source: { name: "Colorado Attorney General", url: "https://coag.gov/ai/" }
+  },
+  {
+    id: "uk-2026-12-adm", date: "2026-12-09", reg: "uk-approach", region: "europe", category: "guidance", importance: 2,
+    title: { ko: "영국 ICO, 자동화 의사결정 최종 지침 발표", en: "UK's ICO issues final guidance on automated decision-making" },
+    summary: { ko: "데이터(이용·접근)법으로 바뀐 규칙을 반영한 지침입니다. 의미 있는 사람의 관여 없이 중대한 결정을 내리면, 당사자가 결정을 이해하고 이의를 제기할 수 있도록 보호조치를 갖춰야 합니다.", en: "The guidance reflects the rules changed by the Data (Use and Access) Act. Where significant decisions are made without meaningful human involvement, organisations need safeguards so people can understand and challenge them." },
+    source: { name: "ICO", url: "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/" }
   },
   {
     id: "uk-2026-12-osa", date: "2026-12-08", reg: "uk-approach", region: "europe", category: "policy", importance: 2,
@@ -108,10 +124,22 @@ window.TRACKER_ENTRIES = [
     source: { name: "ZDNet Korea", url: "https://zdnet.co.kr/view?no=20261116144303" }
   },
   {
+    id: "eu-2026-11-fria", date: "2026-11-16", reg: "eu-ai-act", region: "europe", category: "guidance", importance: 2,
+    title: { ko: "EU 집행위, 기본권 영향평가 양식 초안 공개", en: "EU Commission publishes draft template for fundamental rights impact assessments" },
+    summary: { ko: "AI법에 따라 일부 고위험 AI 배포자가 해야 하는 기본권 영향평가의 양식 초안입니다. 의견은 2027년 1월 15일까지 받습니다.", en: "The draft covers the fundamental rights impact assessment that certain deployers of high-risk AI must carry out under the AI Act. Feedback is open until 15 January 2027." },
+    source: { name: "European Commission", url: "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act" }
+  },
+  {
     id: "br-2026-11-stalled", date: "2026-11-05", reg: "br-pl-2338", region: "americas", category: "law", importance: 1,
     title: { ko: "브라질 AI 법안, 하원 위원회에서 여전히 계류", en: "Brazil's AI bill still stuck in Chamber committee" },
     summary: { ko: "상원 통과 2년이 지났지만 하원 특별위원회는 보고관 의견을 기다리고 있으며, 표결 일정은 없습니다.", en: "Two years after Senate approval, the Chamber's special committee is still waiting for the rapporteur's opinion, with no vote scheduled." },
     source: { name: "The Rio Times", url: "https://www.riotimesonline.com/brazil-ai-bill-news-copyright/" }
+  },
+  {
+    id: "us-ny-2026-10-minors", date: "2026-10-28", region: "americas", category: "law", importance: 2,
+    title: { ko: "뉴욕주, 미성년자 대상 AI 챗봇의 위험 기능 금지법 서명", en: "New York signs law barring unsafe AI chatbot features for minors" },
+    summary: { ko: "AI가 진짜 사람인 척하거나 미성년자와 연인 관계를 내세우는 기능 등을 금지하고 이용자 연령 확인을 요구합니다. 2027년 1월 1일 시행되며, 위반 1건당 최대 2만 5천 달러의 민사 벌금이 부과될 수 있습니다.", en: "The law bars features such as claiming to be a real person or a romantic partner, and requires age checks. It takes effect on 1 January 2027, with civil penalties of up to $25,000 per violation." },
+    source: { name: "New York Governor", url: "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby" }
   },
   {
     id: "it-2026-10-decree179", date: "2026-10-23", reg: "italy-ai-law", region: "europe", category: "law", importance: 2,
@@ -120,10 +148,67 @@ window.TRACKER_ENTRIES = [
     source: { name: "Sistema Penale", url: "https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026" }
   },
   {
+    id: "kr-2026-10-data", date: "2026-10-20", reg: "kr-ai-basic-act", region: "asia", category: "law", importance: 2,
+    title: { ko: "개정 AI기본법 공포: 공공 재원으로 만든 AI 학습데이터 제공 의무화", en: "Korea amends AI Basic Act: publicly funded AI training data must be shared" },
+    summary: { ko: "국가기관과 정부 출연금·보조금을 받는 사업자는 사업에서 만든 학습용데이터를 통합제공시스템에 연계하거나 제공해야 합니다(제15조의2). 영업비밀 등 예외가 있으며, 2027년 4월 21일 시행됩니다.", en: "Public bodies and recipients of government funding or subsidies must link or supply the training data they produce to a shared national system (Article 15-2), with exceptions such as trade secrets. It applies from 21 April 2027." },
+    source: { name: "법률신문 (대륙아주)", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=228919" }
+  },
+  {
+    id: "eu-2026-10-rfi", date: "2026-10-14", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 3,
+    title: { ko: "EU AI 사무국, AI법에 따른 첫 공식 정보 요청", en: "EU AI Office sends its first formal information requests under the AI Act" },
+    summary: { ko: "비르쿠넨 수석부집행위원장은 가장 앞선 모델을 만드는 전 세계 개발사에 보안, 외부 평가, 출시 후 모니터링에 관한 정보를 요청했다고 밝혔습니다. 집행위는 대상 기업을 공개하지 않았습니다.", en: "Executive Vice-President Virkkunen said providers of the most advanced models worldwide had been asked about security, external evaluation and post-market monitoring. The Commission has not named the companies." },
+    impact: { ko: "범용 AI 모델 제공자에 대한 실제 감독이 시작됐다는 뜻이므로, 보안·평가·모니터링 기록을 바로 제출할 수 있게 정리해 두어야 합니다.", en: "Supervision of general-purpose AI providers has begun in practice, so they should have records on security, evaluation and monitoring ready to hand over." },
+    source: { name: "Reed Smith", url: "https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102o6as/eu-ai-act-the-ai-office-sends-its-first-requests-for-information-to-leading-ai/" }
+  },
+  {
+    id: "eu-2026-10-en18286", date: "2026-10-14", reg: "eu-ai-act", region: "europe", category: "guidance", importance: 2,
+    title: { ko: "EU AI법 첫 조화표준 EN 18286 관보 게재", en: "First harmonised standard for the EU AI Act, EN 18286, is published" },
+    summary: { ko: "고위험 AI 제공자의 품질경영시스템(제17조)에 관한 표준입니다. 이 표준을 따르면 해당 요건을 지킨 것으로 추정받을 수 있습니다.", en: "It covers the quality management system required of high-risk AI providers (Article 17). Following it gives a presumption of conformity with the matching requirements." },
+    source: { name: "CEN-CENELEC", url: "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu/" }
+  },
+  {
+    id: "sg-2026-10-mas", date: "2026-10-07", region: "asia", category: "guidance", importance: 2,
+    title: { ko: "싱가포르 통화청, 금융권 AI 위험관리 지침 확정", en: "Singapore's MAS finalises AI risk management guidelines for finance" },
+    summary: { ko: "생성형 AI와 AI 에이전트를 포함해 AI를 쓰는 모든 금융기관에 적용되는 감독 기대사항입니다. 2027년 10월 7일부터 적용되고, 일부 항목은 2028년 10월까지 준비하면 됩니다.", en: "The guidelines set supervisory expectations for all financial institutions using AI, including generative AI and agents. They apply from 7 October 2027, with some sections due by October 2028." },
+    source: { name: "Allen & Gledhill", url: "https://www.allenandgledhill.com/sg/publication/articles/34686/mas-publishes-ai-risk-management-guidelines-setting-out-supervisory-expectations-on-responsible-ai-adoption" }
+  },
+  {
+    id: "kr-2026-10-network", date: "2026-10-01", region: "asia", category: "law", importance: 2,
+    title: { ko: "개정 정보통신망법 시행: 반복 해킹 사고에 매출 최대 3% 과징금", en: "Korea's amended Network Act: fines up to 3% of revenue for repeated security breaches" },
+    summary: { ko: "고의나 중과실로 중대한 침해사고를 되풀이한 기업에는 관련 매출의 최대 3%까지 과징금이 부과됩니다. 시정명령이나 자료 제출 요구를 따르지 않으면 이행강제금도 물게 됩니다.", en: "Companies that repeatedly suffer serious intrusions through intent or gross negligence can be fined up to 3% of related revenue. Ignoring corrective orders or data requests brings daily compulsory fines." },
+    source: { name: "전자신문", url: "https://www.etnews.com/20260930000210" }
+  },
+  {
+    id: "us-ca-2026-09-package", date: "2026-09-30", region: "americas", category: "law", importance: 3,
+    title: { ko: "캘리포니아, AI 법안 20여 건 서명: AI 단독 해고 금지, 표시 의무 확대", en: "California signs over two dozen AI laws, limiting firing by algorithm and widening labelling" },
+    summary: { ko: "SB 947은 2027년 7월 1일부터 고용주가 자동화 시스템만으로 징계·해고하지 못하게 합니다. SB 1000은 즉시 시행되어, 생성형 AI 표시 의무를 이용자 수와 관계없이 모든 제공자로 넓혔습니다.", en: "SB 947 stops employers from relying solely on automated systems to discipline or dismiss workers from 1 July 2027. SB 1000 took effect at once and extends generative-AI disclosure duties to providers of any size." },
+    impact: { ko: "캘리포니아의 고용주는 해고·징계 절차에 사람의 검토를 넣어야 하고, 규모가 작은 생성형 AI 제공자도 이제 표시 의무 대상인지 확인해야 합니다.", en: "Employers in California need a human review step in discipline and dismissal, and smaller generative-AI providers should check whether the disclosure duties now cover them." },
+    source: { name: "White & Case", url: "https://www.whitecase.com/insight-alert/californias-fall-2026-privacy-and-ai-legislative-wave-what-businesses-need-know" }
+  },
+  {
+    id: "kr-2026-09-pipa-fine", date: "2026-09-11", region: "asia", category: "law", importance: 3,
+    title: { ko: "개정 개인정보 보호법 시행: 과징금 최대 매출 10%, 유출 가능성만 있어도 통지", en: "Korea's amended PIPA: fines up to 10% of revenue and notice of possible leaks" },
+    summary: { ko: "과징금 상한은 원칙적으로 매출의 3%지만, 3년 내 같은 위반 반복, 고의·중과실로 1천만 명 이상 피해, 시정명령 불이행으로 인한 유출에는 10%까지 부과됩니다. 유출 가능성을 알게 된 때에도 당사자에게 알려야 합니다.", en: "The cap stays at 3% of revenue in general but rises to 10% for repeat violations within three years, harm to 10 million or more people through intent or gross negligence, or leaks after ignoring a corrective order. People must also be told when a leak is possible, not just confirmed." },
+    impact: { ko: "개인정보를 다루는 AI 서비스도 대상이므로, 유출이 확정되기 전에도 72시간 안에 통지할 수 있도록 대응 절차를 고쳐야 합니다.", en: "AI services that handle personal data are covered too, so incident plans should allow for notice within 72 hours even before a leak is confirmed." },
+    source: { name: "법률신문 (린)", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=226177" }
+  },
+  {
     id: "kr-2026-09-pipa-ai", date: "2026-09-08", region: "asia", category: "law", importance: 2,
     title: { ko: "AI 개발 특례 담은 개정 개인정보 보호법 공포, 2027년 3월 9일 시행", en: "Korea promulgates PIPA amendment easing use of personal data for AI development" },
     summary: { ko: "적법하게 수집한 개인정보를 가명처리 없이 AI 개발에 쓸 수 있는 길을 열되, 강화된 안전조치와 공익 등의 요건을 갖추고 개인정보위의 심의·의결을 거치도록 했습니다. 시행령 개정안 의견은 2027년 1월 4일까지 받습니다.", en: "Lawfully collected personal data can be used to develop AI without pseudonymisation, but only with stronger safeguards, a public-interest or similar purpose, and approval by the privacy regulator (PIPC). It applies from 9 March 2027; comments on the draft decree close on 4 January 2027." },
     source: { name: "법무법인 태평양", url: "https://www.bkl.co.kr/law/insight/newsletter/6749" }
+  },
+  {
+    id: "kr-2026-08-ethics", date: "2026-08-21", reg: "kr-ai-basic-act", region: "asia", category: "guidance", importance: 2,
+    title: { ko: "정부, '대한민국 인공지능 윤리원칙' 제정", en: "Korea adopts national AI ethics principles" },
+    summary: { ko: "AI기본법 제27조를 바탕으로 인간의 존엄성 등 3대 가치와 투명성·안전성 등 7대 원칙을 담았습니다. 법적 구속력은 없는 자율 규범입니다.", en: "Based on Article 27 of the AI Basic Act, the text sets three core values, such as human dignity, and seven principles, including transparency and safety. It is voluntary, not legally binding." },
+    source: { name: "김·장 법률사무소", url: "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=35698" }
+  },
+  {
+    id: "vn-2026-08-penalties", date: "2026-08-19", reg: "vn-ai-law", region: "asia", category: "law", importance: 2,
+    title: { ko: "베트남, AI·딥페이크로 본인 인증을 속이면 과태료", en: "Vietnam sets fines for using AI deepfakes to pass identity checks" },
+    summary: { ko: "사이버보안·개인정보 제재 시행령 제330/2026호에 따라, AI나 딥페이크로 얼굴·목소리를 꾸며 계정을 인증하면 개인은 3천만~5천만 동, 조직은 그 두 배의 과태료를 물게 됩니다.", en: "Under Decree 330/2026 on cybersecurity and personal data penalties, faking a face or voice with AI to verify an account costs individuals VND 30–50 million, and organisations twice that." },
+    source: { name: "LuatVietnam", url: "https://luatvietnam.vn/tin-van-ban-moi/dung-ai-deepfake-gia-mao-khuon-mat-de-xac-thuc-tai-khoan-bi-phat-den-50-trieu-dong-230-111794-article.html" }
   },
   {
     id: "eu-2026-08-art50", date: "2026-08-02", reg: "eu-ai-act", region: "europe", category: "enforcement", importance: 3,
@@ -146,6 +231,18 @@ window.TRACKER_ENTRIES = [
     source: { name: "법률신문 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" }
   },
   {
+    id: "eu-2026-07-art50guide", date: "2026-07-20", reg: "eu-ai-act", region: "europe", category: "guidance", importance: 2,
+    title: { ko: "EU 집행위, AI 투명성 의무(제50조) 최종 지침 발표", en: "EU Commission issues final guidelines on AI transparency duties (Article 50)" },
+    summary: { ko: "챗봇 고지와 딥페이크·AI 생성물 표시 의무가 누구에게 어떻게 적용되는지 설명합니다. 함께 쓰이는 'AI 생성 콘텐츠 투명성 행동규범'은 의무 이행에 적절한 수단으로 인정받았지만, 참여는 자율입니다.", en: "They explain who must disclose chatbots and label deepfakes and AI-generated content, and how. The companion code of practice was assessed as an adequate way to comply, though signing up is voluntary." },
+    source: { name: "European Commission", url: "https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content" }
+  },
+  {
+    id: "jp-2026-07-appi", date: "2026-07-17", region: "asia", category: "law", importance: 2,
+    title: { ko: "일본, 개인정보보호법 개정 공포: AI 개발 시 동의 예외, 과징금 신설", en: "Japan promulgates privacy law reform: consent exception for AI development, new fines" },
+    summary: { ko: "통계 작성에 해당하는 AI 개발이라면 공표와 서면 합의 등의 조건 아래 동의 없이 개인정보를 제공받을 수 있습니다. 위반으로 얻은 이익만큼 물리는 과징금 제도도 처음 도입되며, 대부분 공포 후 2년 안에 시행됩니다.", en: "AI development that counts as producing statistics can use shared personal data without consent, subject to conditions such as public notice and a written agreement. Administrative fines based on the gains from a violation are introduced for the first time. Most changes apply within two years." },
+    source: { name: "個人情報保護委員会", url: "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/" }
+  },
+  {
     id: "cn-2026-07-anthro", date: "2026-07-15", reg: "cn-genai-measures", region: "asia", category: "law", importance: 2,
     title: { ko: "중국, 사람처럼 대화하는 AI 서비스 관리 규정 시행", en: "China's rules on human-like AI interaction services take effect" },
     summary: { ko: "국가인터넷정보판공실 등 5개 부처가 4월 10일 공포한 잠정 규정으로, 제공자에게 안전 관리와 미성년자·고령자·개인정보 보호, 안전 평가 등을 요구합니다.", en: "The interim measures, issued on 10 April by the CAC and four other agencies, require providers to manage safety, protect minors, older users and personal information, and carry out security assessments." },
@@ -158,10 +255,35 @@ window.TRACKER_ENTRIES = [
     source: { name: "Cabinet Office (Japan)", url: "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf" }
   },
   {
+    id: "eu-2026-07-edpb", date: "2026-07-08", region: "europe", category: "guidance", importance: 2,
+    title: { ko: "EDPB, 생성형 AI 웹 스크래핑·익명화 지침 초안 채택", en: "EDPB adopts draft guidelines on web scraping for generative AI and on anonymisation" },
+    summary: { ko: "개인정보가 포함된 웹 자료를 AI 학습용으로 수집할 때도 GDPR이 적용되며, 민감정보에는 일반적인 예외가 없다고 밝혔습니다. 의견 수렴은 10월 30일 끝났고, 아직 최종본은 아닙니다.", en: "The drafts say GDPR applies when scraped web data includes personal data, with no general exemption for sensitive data. The consultation closed on 30 October; the guidelines are not final." },
+    source: { name: "EDPB", url: "https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en" }
+  },
+  {
     id: "tw-2026-07-risk", date: "2026-07-07", reg: "tw-ai-basic-act", region: "asia", category: "guidance", importance: 2,
     title: { ko: "대만 디지털발전부, AI 위험 분류 체계 발표", en: "Taiwan's digital ministry publishes its AI risk-classification framework" },
     summary: { ko: "AI 기본법 제16조에 따라 위험을 3개 범주 20개 항목으로 나누고, 활용 현황 파악부터 대응까지 4단계 절차를 권고합니다. 각 부처가 분야별 규칙을 만들 때 참고하는 기준입니다.", en: "Issued under Article 16 of the AI Basic Act, it sorts risks into three categories and 20 types and recommends four steps, from listing uses to responding to risks. Ministries are to draw on it when writing sector rules." },
     source: { name: "iThome", url: "https://www.ithome.com.tw/news/177184" }
+  },
+  {
+    id: "us-il-2026-07-sb315", date: "2026-07-06", reg: "us-il-sb315", region: "americas", category: "law", importance: 3,
+    title: { ko: "일리노이주, 프런티어 AI 외부 감사 의무화법 서명", en: "Illinois signs law requiring independent audits of frontier AI developers" },
+    summary: { ko: "연매출 5억 달러를 넘는 대형 개발사는 2028년 1월 1일부터 안전 프레임워크를 공개하고 매년 독립 감사를 받아야 합니다. 중대 안전사고는 72시간 안에 신고해야 하며, 법은 2027년 1월 1일 시행됩니다.", en: "From 1 January 2028, developers with over $500 million in revenue must publish a safety framework and undergo yearly independent audits. Critical safety incidents must be reported within 72 hours. The law takes effect on 1 January 2027." },
+    impact: { ko: "캘리포니아·뉴욕에는 없는 외부 감사 의무가 생겼으므로, 대형 프런티어 AI 개발사는 2028년 전에 독립 감사인을 확보해야 합니다.", en: "It adds an audit duty that California and New York do not have, so large frontier developers need an independent auditor in place before 2028." },
+    source: { name: "Covington", url: "https://www.insideglobaltech.com/2026/07/07/illinois-enacts-frontier-model-safety-law/" }
+  },
+  {
+    id: "vn-2026-07-list", date: "2026-07-02", reg: "vn-ai-law", region: "asia", category: "law", importance: 2,
+    title: { ko: "베트남, 고위험 AI 시스템 목록 확정", en: "Vietnam publishes its list of high-risk AI systems" },
+    summary: { ko: "총리 결정 제33/2026호는 교육 자동 채점, 자동 대출 심사, AI 수술 보조 등을 고위험으로 정했습니다. 2026년 8월 15일 이전부터 운영된 시스템은 2027년 3월 1일까지, 의료·교육·금융은 9월 1일까지 의무를 갖춰야 합니다.", en: "Decision 33/2026 lists uses such as automated grading, automated credit decisions and AI-assisted surgery. Systems running before 15 August 2026 must comply by 1 March 2027, or by 1 September 2027 in healthcare, education and finance." },
+    source: { name: "Báo Chính phủ", url: "https://baochinhphu.vn/danh-muc-he-thong-tri-tue-nhan-tao-co-rui-ro-cao-102260702152849868.htm" }
+  },
+  {
+    id: "ca-2026-06-c36", date: "2026-06-15", reg: "ca-ai-strategy", region: "americas", category: "law", importance: 2,
+    title: { ko: "캐나다, 자동화 결정 설명권 담은 개인정보 법안(C-36) 발의", en: "Canada tables privacy bill C-36 with a right to explanation of automated decisions" },
+    summary: { ko: "법적 효과나 그에 준하는 영향을 주는 자동화 결정을 요청에 따라 설명하고, 사람이 다시 검토할 수 있게 하는 내용입니다. 11월 30일 하원 2독회 토론이 시작됐으며 아직 법이 아닙니다.", en: "Organisations would have to explain automated decisions with legal or similarly significant effects on request and allow human review. Second-reading debate began on 30 November; it is not law." },
+    source: { name: "Parliament of Canada", url: "https://www.parl.ca/legisinfo/en/bill/45-1/c-36" }
   },
   {
     id: "ca-2026-06-strategy", date: "2026-06-04", reg: "ca-ai-strategy", region: "americas", category: "policy", importance: 2,
@@ -176,11 +298,36 @@ window.TRACKER_ENTRIES = [
     source: { name: "FPF", url: "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/" }
   },
   {
+    id: "us-ct-2026-06-sb5", date: "2026-06-02", reg: "us-ct-sb5", region: "americas", category: "law", importance: 2,
+    title: { ko: "코네티컷주, AI 챗봇·채용 AI 규율하는 종합법 제정", en: "Connecticut enacts broad law on AI companions and AI in hiring" },
+    summary: { ko: "AI 동반자 챗봇은 2027년 1월 1일부터 자해 위험 신호에 대응하는 절차와 AI 고지를 갖춰야 합니다. 채용 등 고용 결정에 쓰는 AI의 고지 의무는 2027년 10월 1일부터 적용됩니다.", en: "From 1 January 2027, AI companion chatbots need protocols for signs of self-harm and must disclose they are AI. Notice duties for AI used in employment decisions apply from 1 October 2027." },
+    source: { name: "Connecticut Governor", url: "https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US" }
+  },
+  {
+    id: "us-2026-06-eo14409", date: "2026-06-02", reg: "us-eo-14365", region: "americas", category: "policy", importance: 3,
+    title: { ko: "트럼프, 프런티어 AI 보안 행정명령 14409호 서명", en: "Trump signs EO 14409 on frontier AI security" },
+    summary: { ko: "개발사가 원하면 신모델을 다른 협력사에 내놓기 최대 30일 전에 정부에 먼저 제공하는 자율 체계를 만들도록 했습니다. 의무 허가나 사전 승인 제도는 두지 않는다고 못 박았습니다.", en: "It calls for a voluntary framework under which developers can give the government access to new frontier models up to 30 days before other trusted partners. It states that it creates no mandatory licensing or pre-clearance." },
+    impact: { ko: "프런티어 모델 개발사가 대상이며 참여는 자율이므로, 법적 의무는 여전히 캘리포니아·뉴욕·일리노이 등 주법을 기준으로 확인해야 합니다.", en: "It concerns frontier developers and is optional, so binding duties still come from state laws such as those of California, New York and Illinois." },
+    source: { name: "White House", url: "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17" }
+  },
+  {
+    id: "us-2026-05-tida", date: "2026-05-19", region: "americas", category: "enforcement", importance: 2,
+    title: { ko: "미국, 동의 없는 성적 이미지 48시간 내 삭제 의무 집행 시작", en: "US begins enforcing 48-hour removal of non-consensual intimate images" },
+    summary: { ko: "'테이크 잇 다운법'에 따라 플랫폼은 유효한 신고를 받으면 48시간 안에 해당 이미지와 동일 사본을 지워야 합니다. AI로 만든 딥페이크도 대상이며, FTC가 집행합니다.", en: "Under the TAKE IT DOWN Act, platforms must remove the images and known identical copies within 48 hours of a valid request. AI-made deepfakes are covered, and the FTC enforces the rule." },
+    source: { name: "FTC", url: "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act" }
+  },
+  {
     id: "us-co-2026-05-replace", date: "2026-05-14", reg: "us-co-admt", region: "americas", category: "law", importance: 3,
     title: { ko: "콜로라도, 시행 직전 AI법 폐지하고 축소된 ADMT법으로 대체", en: "Colorado repeals its AI Act weeks before launch, replaces it with narrower ADMT law" },
     summary: { ko: "영향평가와 차별 방지 주의의무가 사라지고, 중대한 결정에 쓰이는 자동화 의사결정 기술만 규율합니다. 2027년 1월 시행.", en: "Impact assessments and the anti-discrimination duty of care are gone; only automated decision tools used in consequential decisions are covered. Effective January 2027." },
     impact: { ko: "미국에서 가장 포괄적이던 주(州) AI 법이 크게 축소되어, 콜로라도 대응 부담이 줄고 다른 주들이 따를 모델도 바뀌었습니다.", en: "The most comprehensive US state AI law has been sharply narrowed, cutting the compliance load in Colorado and changing the template other states may follow." },
     source: { name: "DLA Piper", url: "https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation" }
+  },
+  {
+    id: "cn-2026-05-agents", date: "2026-05-08", reg: "cn-genai-measures", region: "asia", category: "guidance", importance: 1,
+    title: { ko: "중국, AI 에이전트 활용·관리 시행 의견 발표", en: "China issues policy opinions on AI agents" },
+    summary: { ko: "안전하고 통제 가능한 개발을 원칙으로, 민감 분야의 AI 에이전트를 등록·검사 등으로 차등 관리하겠다는 정책 문서입니다.", en: "The policy document calls for safe, controllable development and tiered management of agents in sensitive fields, including filing and testing." },
+    source: { name: "CAC", url: "https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm" }
   },
   {
     id: "vn-2026-05-decree", date: "2026-05-01", reg: "vn-ai-law", region: "asia", category: "guidance", importance: 1,
@@ -221,6 +368,12 @@ window.TRACKER_ENTRIES = [
     source: { name: "U.S. Trade.gov", url: "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act" }
   },
   {
+    id: "kz-2026-01-effective", date: "2026-01-18", reg: "kz-ai-law", region: "asia", category: "law", importance: 2,
+    title: { ko: "카자흐스탄 AI법 시행", en: "Kazakhstan's AI law takes effect" },
+    summary: { ko: "AI 시스템을 세 단계 위험으로 나누고 사회적 점수화, 조작적 기법 등을 금지합니다. 합성 콘텐츠에는 기계가 읽을 수 있는 표시와 이용자 경고가 필요합니다.", en: "The law sorts AI systems into three risk levels and bans practices such as social scoring and manipulation. Synthetic content needs machine-readable marking and a visible warning." },
+    source: { name: "EY", url: "https://www.ey.com/ru_kz/technical/tax-alerts/2025/12/law-on-artificial-intelligence-kazakhstan" }
+  },
+  {
     id: "tw-2026-01-effective", date: "2026-01-14", reg: "tw-ai-basic-act", region: "asia", category: "law", importance: 2,
     title: { ko: "대만 AI 기본법 공포·시행", en: "Taiwan's AI Basic Act promulgated and in force" },
     summary: { ko: "국가과학기술위원회를 주관기관으로, 7대 원칙과 위험 분류 체계 마련을 규정했습니다.", en: "Names the NSTC as lead authority and sets seven principles plus a risk-classification framework." },
@@ -232,6 +385,12 @@ window.TRACKER_ENTRIES = [
     summary: { ko: "프런티어 AI 투명성(캘리포니아)과 유해 목적 AI 금지(텍사스)가 같은 날 시행되며 미국 주 단위 AI 규제가 본격화했습니다.", en: "Frontier-AI transparency in California and bans on harmful-purpose AI in Texas started on the same day, marking the arrival of state-level AI rules in the US." },
     impact: { ko: "연방 차원의 AI 법이 없는 상태에서 주별 규칙이 먼저 적용되기 시작해, 미국에서 서비스하는 기업은 주마다 다른 의무를 따로 확인해야 합니다.", en: "With no federal AI law, state rules now apply first, so companies operating in the US have to track obligations state by state." },
     source: { name: "Texas Attorney General", url: "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights" }
+  },
+  {
+    id: "cn-2026-01-csl", date: "2026-01-01", reg: "cn-genai-measures", region: "asia", category: "law", importance: 2,
+    title: { ko: "중국, AI 조항 신설한 개정 사이버보안법 시행", en: "China's amended Cybersecurity Law, with a new AI article, takes effect" },
+    summary: { ko: "신설된 제20조는 AI 연구와 인프라를 지원하면서 윤리 규범, 위험 모니터링·평가, 안전 감독을 강화하도록 했습니다.", en: "New Article 20 backs AI research and infrastructure while calling for stronger ethics rules, risk monitoring and assessment, and safety supervision." },
+    source: { name: "CAC", url: "https://www.cac.gov.cn/2026-01/02/c_1769093523928606.htm" }
   },
   {
     id: "us-2025-12-eo", date: "2025-12-11", reg: "us-eo-14365", region: "americas", category: "policy", importance: 3,

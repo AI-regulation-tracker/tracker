@@ -48,8 +48,11 @@ window.TRACKER_REGULATIONS = [
       { date: "2024-08-01", ko: "규정 발효", en: "Regulation enters into force" },
       { date: "2025-02-02", ko: "금지 관행 및 AI 리터러시 의무 적용", en: "Prohibitions and AI literacy duty apply" },
       { date: "2025-08-02", ko: "범용 AI 모델 의무 적용", en: "General-purpose AI model obligations apply" },
+      { date: "2026-07-20", ko: "제50조 투명성 의무 최종 지침 발표", en: "Final guidelines on Article 50 transparency duties" },
       { date: "2026-07-27", ko: "디지털 옴니버스(AI) 개정 발효", en: "Digital Omnibus on AI amendment enters into force" },
       { date: "2026-08-02", ko: "제50조 투명성 의무 및 집행 권한 본격 가동", en: "Article 50 transparency duties and enforcement powers start" },
+      { date: "2026-10-14", ko: "첫 조화표준 EN 18286 관보 게재, AI 사무국의 첫 공식 정보 요청 발표", en: "First harmonised standard (EN 18286) published; AI Office announces its first formal information requests" },
+      { date: "2026-11-16", ko: "기본권 영향평가 양식 초안 공개 (의견 2027년 1월 15일까지)", en: "Draft fundamental rights impact assessment template published (comments until 15 January 2027)" },
       { date: "2026-12-02", ko: "누디파이 앱 등 비동의 성적 딥페이크·아동 성착취물 생성 AI 금지 적용, 기존 출시 시스템의 기계판독 워터마크 유예 종료", en: "Ban on AI that generates non-consensual intimate deepfakes (e.g. nudification apps) or child sexual abuse material applies; marking grace period ends for systems already on the market" },
       { date: "2027-12-02", ko: "부속서 III 단독형 고위험 AI 의무 적용", en: "Stand-alone (Annex III) high-risk obligations apply" },
       { date: "2028-08-02", ko: "제품 내장형 고위험 AI 의무 적용", en: "High-risk obligations for AI embedded in regulated products apply" }
@@ -59,6 +62,9 @@ window.TRACKER_REGULATIONS = [
       en: "The Omnibus ban on 'nudification' apps has applied since 2 December 2026, and the Commission is taking comments on draft guidelines for the new bans until 8 January 2027. High-risk duties were postponed — the deadlines moved, not the requirements."
     },
     sources: [
+      { name: "European Commission — Article 50 guidelines", url: "https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content" },
+      { name: "CEN-CENELEC — EN 18286 (Oct 2026)", url: "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu/" },
+      { name: "Reed Smith — first AI Office information requests", url: "https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102o6as/eu-ai-act-the-ai-office-sends-its-first-requests-for-information-to-leading-ai/" },
       { name: "EUR-Lex — Regulation (EU) 2024/1689", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" },
       { name: "Council of the EU — Omnibus final approval", url: "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en" },
       { name: "European Commission — nudification ban applies (Dec 2026)", url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" },
@@ -163,6 +169,7 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-11-18", ko: "의회 위원회, 'AI 안전·보안법' 제정 권고", en: "Parliamentary committee recommends an AI Safety and Security Bill" },
       { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" },
       { date: "2026-12-08", ko: "AI 챗봇에 온라인안전법 불법 콘텐츠 의무를 적용하는 방안 의견 수렴 시작 (2027년 1월 26일까지)", en: "Consultation opens on applying Online Safety Act illegal-content duties to AI chatbots (until 26 January 2027)" },
+      { date: "2026-12-09", ko: "ICO, 자동화 의사결정 최종 지침 발표", en: "ICO issues final guidance on automated decision-making" },
       { date: "2026-12-15", ko: "총리, 공공서비스 AI 결정에 대한 고지·설명 원칙 예고 (입법 아님)", en: "Prime Minister announces notice and explanation principles for AI in public services (policy, not law)" }
     ],
     latest: {
@@ -224,14 +231,19 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-12-30", ko: "개정안 국회 통과 (진흥 조항 보강)", en: "Amendment passed (strengthened promotion provisions)" },
       { date: "2026-01-22", ko: "법·시행령 시행, 가이드라인 5종 공개", en: "Act and decree take effect; five guidelines published" },
       { date: "2026-07-21", ko: "개정법 시행: 공공조달 우대, AI 제품·서비스 확인제 신설", en: "Amended act applies: public-procurement preference and an AI product/service confirmation scheme" },
+      { date: "2026-08-21", ko: "'대한민국 인공지능 윤리원칙' 제정 (자율 규범)", en: "National AI ethics principles adopted (voluntary)" },
+      { date: "2026-10-20", ko: "개정법 공포: 공공 재원 학습데이터 제공 의무 (제15조의2)", en: "Amendment promulgated: publicly funded training data must be shared (Art. 15-2)" },
       { date: "2026-12-18", ko: "AI기본법 개정 공청회 예정 (서울 포스트타워)", en: "Public hearing on revising the act scheduled (Seoul)" },
-      { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" }
+      { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" },
+      { date: "2027-04-21", ko: "학습데이터 제공 의무 시행", en: "Training-data sharing duty applies" }
     ],
     latest: {
       ko: "과기정통부는 내년 초 끝나는 과태료 계도기간을 늘릴지 검토하고 있지만, 연장 여부와 기간은 아직 정하지 않았습니다. 12월 18일 공청회에서 고영향 AI 판단 기준 등 제도 개선안을 내놓을 예정입니다.",
       en: "MSIT is weighing whether to extend the fine grace period that ends early next year, but has not decided whether or for how long. A public hearing is scheduled for 18 December on revisions, including how high-impact AI is defined."
     },
     sources: [
+      { name: "법률신문 — 학습데이터 개정 (대륙아주)", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=228919" },
+      { name: "김·장 — AI 윤리원칙", url: "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=35698" },
       { name: "Korea.net — grace period", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" },
       { name: "법률신문 — 시행령 개정 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" },
       { name: "디지털투데이 — 계도기간 연장 검토 (2026.12)", url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018" },
@@ -339,6 +351,8 @@ window.TRACKER_REGULATIONS = [
       { date: "2023-04-11", ko: "초안 공개", en: "Draft published" },
       { date: "2023-07-10", ko: "최종안 공포", en: "Final measures issued" },
       { date: "2023-08-15", ko: "시행", en: "Take effect" },
+      { date: "2026-01-01", ko: "관련 법: AI 조항(제20조)을 신설한 개정 사이버보안법 시행", en: "Related: amended Cybersecurity Law with a new AI article (Art. 20) takes effect" },
+      { date: "2026-05-08", ko: "AI 에이전트 시행 의견 발표 (정책 문서)", en: "Policy opinions on AI agents issued" },
       { date: "2026-07-15", ko: "관련 규정: 사람처럼 대화하는 AI 서비스 잠정 규정 시행", en: "Related: interim measures on human-like AI interaction services take effect" }
     ],
     latest: {
@@ -469,7 +483,7 @@ window.TRACKER_REGULATIONS = [
     authority: { ko: "과학기술부 등", en: "Ministry of Science and Technology and other agencies" },
     enacted: "2025-12-10",
     inForce: "2026-03-01",
-    nextDate: { date: "2027-09-01", label: { ko: "기존 의료·교육·금융 AI 유예 종료 (약 18개월)", en: "Grace period ends for legacy healthcare, education and finance AI (about 18 months)" } },
+    nextDate: { date: "2027-03-01", label: { ko: "기존 고위험 AI 의무 준수 기한 (의료·교육·금융 제외)", en: "Deadline for existing high-risk AI (outside healthcare, education and finance)" } },
     summary: {
       ko: "동남아시아 최초의 포괄적 AI법으로, EU AI법의 개념을 상당 부분 차용한 3단계 위험 분류 체계를 도입했습니다. 국가 AI 데이터베이스와 규제 샌드박스를 함께 운영합니다.",
       en: "Southeast Asia's first comprehensive AI law. It borrows heavily from EU AI Act concepts, with a three-tier risk classification, a national AI database and a regulatory sandbox."
@@ -502,16 +516,74 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-12-10", ko: "국회 통과", en: "Passed by the National Assembly" },
       { date: "2026-03-01", ko: "시행 (디지털기술산업법의 AI 조항 대체)", en: "Takes effect, replacing the AI provisions of the Digital Technology Industry Law" },
       { date: "2026-05-01", ko: "시행령 제142/2026호 시행", en: "Implementing Decree No. 142/2026 takes effect" },
-      { date: "2027-09-01", ko: "기존 의료·교육·금융 시스템 18개월 유예 종료 (예상)", en: "18-month grace for legacy healthcare, education and finance systems ends (expected)" }
+      { date: "2026-07-02", ko: "고위험 AI 목록(총리 결정 제33/2026호) 공개", en: "High-risk AI list (Decision 33/2026) published" },
+      { date: "2026-08-19", ko: "AI 딥페이크 인증 제재를 담은 시행령 제330/2026호 시행", en: "Decree 330/2026 takes effect, with fines for AI deepfakes in identity checks" },
+      { date: "2027-03-01", ko: "기존 고위험 AI 의무 준수 기한 (의료·교육·금융 제외)", en: "Deadline for existing high-risk AI (outside healthcare, education and finance)" },
+      { date: "2027-09-01", ko: "기존 의료·교육·금융 고위험 AI 의무 준수 기한", en: "Deadline for existing high-risk AI in healthcare, education and finance" }
     ],
     latest: {
-      ko: "베트남은 '발전을 위한 관리' 원칙을 내세우며 지역 기술 허브를 목표로 하고 있습니다.",
-      en: "Vietnam frames the law as 'managing for development' as it pushes to become a regional tech hub."
+      ko: "2026년 7월 고위험 AI 목록이 나왔습니다. 2026년 8월 15일 이전부터 운영된 시스템은 2027년 3월 1일까지, 의료·교육·금융 분야는 9월 1일까지 의무를 갖춰야 합니다.",
+      en: "The list of high-risk AI systems came out in July 2026. Systems running before 15 August 2026 must comply by 1 March 2027, or by 1 September 2027 in healthcare, education and finance."
     },
     sources: [
+      { name: "Báo Chính phủ — Decision 33/2026 high-risk list", url: "https://baochinhphu.vn/danh-muc-he-thong-tri-tue-nhan-tao-co-rui-ro-cao-102260702152849868.htm" },
       { name: "Baker McKenzie — Vietnam AI Law", url: "https://www.bakermckenzie.com/en/insight/publications/2026/02/vietnam-artificial-intelligence-law-foundation-and-outlook" },
       { name: "Hogan Lovells — Vietnam's AI law now in force", url: "https://www.hoganlovells.com/en/publications/vietnams-ai-law-now-in-force" },
       { name: "RMIT — Navigating Vietnam's AI law", url: "https://www.rmit.edu.vn/news/all-news/2026/jan/navigating-vietnams-new-law-on-artificial-intelligence" }
+    ]
+  },
+  {
+    id: "kz-ai-law",
+    flag: "🇰🇿",
+    region: "asia",
+    jurisdiction: { ko: "카자흐스탄", en: "Kazakhstan" },
+    status: "inforce",
+    type: { ko: "법률", en: "Law" },
+    name: { ko: "카자흐스탄 인공지능법", en: "Kazakhstan Law on Artificial Intelligence" },
+    official: "Law No. 230-VIII",
+    authority: { ko: "정부가 지정한 AI 주관 기관", en: "The authorised state body for AI" },
+    enacted: "2025-11-17",
+    inForce: "2026-01-18",
+    summary: {
+      ko: "중앙아시아에서 AI를 포괄적으로 규율하는 법률로, AI 시스템을 세 단계 위험으로 나누고 금지 행위와 표시 의무를 정했습니다.",
+      en: "A comprehensive AI law in Central Asia that sorts systems into three risk levels, bans certain practices and sets labelling duties."
+    },
+    scope: {
+      ko: "카자흐스탄에서 AI 시스템을 소유·운영하거나 이용하는 사업자와 이용자.",
+      en: "Owners, operators and users of AI systems in Kazakhstan."
+    },
+    obligations: {
+      ko: [
+        "최소·중간·고위험의 3단계 분류와 위험관리 (제17·18조)",
+        "사회적 점수화, 조작적 기법, 취약성 악용, 동의 없는 감정 인식 등 금지 (제17조)",
+        "AI로 제공되는 상품·서비스임을 이용자에게 고지 (제21조)",
+        "딥페이크 등 합성 콘텐츠의 기계판독 표시와 이용자 경고",
+        "사람의 창작적 기여가 있는 경우에만 AI 활용 저작물 보호"
+      ],
+      en: [
+        "Three risk classes — minimal, medium, high — with risk management (Art. 17, 18)",
+        "Bans on social scoring, manipulation, exploiting vulnerabilities and emotion recognition without consent (Art. 17)",
+        "Tell users when goods or services are provided with AI (Art. 21)",
+        "Machine-readable marking and visible warnings on deepfakes and other synthetic content",
+        "Copyright protection only where a person made a creative contribution"
+      ]
+    },
+    penalties: {
+      ko: "합성물 고지 위반이나 고위험 AI의 위험관리 소홀로 피해가 생긴 경우 행정법에 따른 과태료가 부과됩니다.",
+      en: "Administrative fines apply for failing to warn about synthetic content and for risk-management failures in high-risk systems that cause harm."
+    },
+    timeline: [
+      { date: "2025-11-17", ko: "대통령 서명", en: "Signed by the President" },
+      { date: "2026-01-18", ko: "시행", en: "Takes effect" }
+    ],
+    latest: {
+      ko: "2026년 1월 18일부터 시행 중입니다.",
+      en: "In force since 18 January 2026."
+    },
+    sources: [
+      { name: "Adilet — Law on Artificial Intelligence (official text)", url: "https://adilet.zan.kz/eng/docs/Z2500000230/info" },
+      { name: "PwC Kazakhstan — AI law", url: "https://www.pwc.com/kz/en/pwc-news/ta-reports/tax-legal-alert-fy19/278-december-2025.html" },
+      { name: "EY Kazakhstan — AI law", url: "https://www.ey.com/ru_kz/technical/tax-alerts/2025/12/law-on-artificial-intelligence-kazakhstan" }
     ]
   },
   {
@@ -611,6 +683,7 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-01-23", ko: "행정명령 14179호 (바이든 행정명령 14110호 폐지 후속)", en: "EO 14179 follows revocation of Biden-era EO 14110" },
       { date: "2025-07-23", ko: "AI 행동계획 발표", en: "AI Action Plan released" },
       { date: "2025-12-11", ko: "행정명령 14365호 서명", en: "EO 14365 signed" },
+      { date: "2026-06-02", ko: "행정명령 14409호 서명: 프런티어 AI 보안, 자율 사전 제공 체계", en: "EO 14409 signed: frontier AI security and a voluntary early-access framework" },
       { date: "2026-06-04", ko: "초당적 '그레이트 아메리칸 AI법' 초안 공개 (주법 3년 선점 조항)", en: "Bipartisan Great American AI Act discussion draft (3-year preemption clause)" },
       { date: "2026-11-18", ko: "백악관, 의회에 경량 규제 입법 청사진 제시", en: "White House sends Congress a light-touch legislative blueprint" }
     ],
@@ -619,6 +692,7 @@ window.TRACKER_REGULATIONS = [
       en: "The administration's preemption push stalled in court and the focus has shifted to Congress. No federal preemption law has passed."
     },
     sources: [
+      { name: "White House — EO 14409", url: "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17" },
       { name: "GovInfo — EO 14365", url: "https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm" },
       { name: "FPF — Great American AI Act", url: "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/" },
       { name: "Steptoe — Federal AI legislative tracker (Nov 2026)", url: "https://www.steptoe.com/a/web/u3UBoABYv2v3ehpGebnt9q/steptoe-federal-ai-legislative-tracker_november-2026.pdf" }
@@ -668,10 +742,11 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-01-01", ko: "시행", en: "In force" }
     ],
     latest: {
-      ko: "뉴욕주 RAISE법이 SB 53을 모델로 개정되어, 두 주의 프런티어 AI 규칙이 비슷한 틀을 갖게 되었습니다.",
-      en: "New York's RAISE Act was amended to mirror SB 53, so the two states now share a similar frontier-AI framework."
+      ko: "2026년 9월 캘리포니아는 SB 53과 별도로 AI 법 20여 건을 새로 제정했습니다. AI만으로 해고·징계하는 것을 막는 SB 947과 생성형 AI 표시 의무를 넓힌 SB 1000이 대표적입니다. SB 53과 비슷한 법은 뉴욕과 일리노이에도 있습니다.",
+      en: "In September 2026 California enacted over two dozen further AI laws separate from SB 53, including SB 947 on automated dismissal and SB 1000 on generative-AI disclosure. New York and Illinois now have laws similar to SB 53."
     },
     sources: [
+      { name: "White & Case — California's fall 2026 AI laws", url: "https://www.whitecase.com/insight-alert/californias-fall-2026-privacy-and-ai-legislative-wave-what-businesses-need-know" },
       { name: "Morrison Foerster — SB 53", url: "https://www.mofo.com/resources/insights/251001-california-enacts-ai-safety-transparency-regulation-tfaia-sb-53" },
       { name: "Clifford Chance — SB 53", url: "https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2025/10/sb-53--california-sets-standards-for-ai-transparency.html" }
     ]
@@ -781,6 +856,119 @@ window.TRACKER_REGULATIONS = [
     sources: [
       { name: "Texas Attorney General — TRAIGA", url: "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights" },
       { name: "Latham & Watkins — TRAIGA", url: "https://www.lw.com/en/insights/2025/06/texas-signs-responsible-ai-governance-act-into-law" }
+    ]
+  },
+  {
+    id: "us-il-sb315",
+    flag: "🇺🇸",
+    region: "americas",
+    jurisdiction: { ko: "미국 일리노이주", en: "Illinois, US" },
+    status: "phased",
+    type: { ko: "주법", en: "State law" },
+    name: { ko: "일리노이 AI 안전조치법 (SB 315)", en: "Illinois Artificial Intelligence Safety Measures Act (SB 315)" },
+    official: "Public Act 104-0538",
+    authority: { ko: "일리노이주 법무장관, 주 비상관리청", en: "Illinois Attorney General; Illinois Emergency Management Agency" },
+    enacted: "2026-07-06",
+    inForce: "2027-01-01",
+    nextDate: { date: "2027-01-01", label: { ko: "시행", en: "Takes effect" } },
+    summary: {
+      ko: "프런티어 AI 개발사에 안전 프레임워크 공개와 사고 신고를 요구하는 주법으로, 미국에서 처음으로 대형 개발사의 독립 외부 감사를 의무화했습니다. 캘리포니아 SB 53, 뉴욕 RAISE법과 구조가 비슷합니다.",
+      en: "A state law requiring frontier AI developers to publish safety frameworks and report incidents, and the first in the US to require independent audits of large developers. It resembles California's SB 53 and New York's RAISE Act."
+    },
+    scope: {
+      ko: "10^26 연산을 넘겨 학습한 프런티어 모델 개발사. 프레임워크와 감사 의무는 전년도 매출 5억 달러를 넘는 대형 개발사에 적용됩니다.",
+      en: "Developers of frontier models trained with more than 10^26 operations; framework and audit duties apply to large developers with over $500 million in prior-year revenue."
+    },
+    obligations: {
+      ko: [
+        "대형 개발사: 프런티어 AI 프레임워크 공개와 매년 갱신 (2028년부터)",
+        "대형 개발사: 매년 독립 외부 감사 (2028년부터)",
+        "모델 배포 또는 대폭 수정 전 투명성 보고서 게시",
+        "중대 안전사고 72시간 내 신고 (사망·중상 위험이 임박하면 24시간 내)",
+        "내부고발자 보호"
+      ],
+      en: [
+        "Large developers: publish a frontier AI framework and update it yearly (from 2028)",
+        "Large developers: yearly independent third-party audits (from 2028)",
+        "Publish a transparency report before deploying or substantially modifying a model",
+        "Report critical safety incidents within 72 hours (24 hours if death or serious injury is imminent)",
+        "Whistleblower protection"
+      ]
+    },
+    penalties: {
+      ko: "법무장관이 첫 위반에 최대 100만 달러, 이후 위반에 최대 300만 달러의 민사 벌금을 청구할 수 있습니다.",
+      en: "Civil penalties of up to $1 million for a first violation and $3 million for later ones, enforced by the Attorney General."
+    },
+    timeline: [
+      { date: "2026-07-06", ko: "주지사 서명", en: "Signed by Governor Pritzker" },
+      { date: "2027-01-01", ko: "시행", en: "Takes effect" },
+      { date: "2028-01-01", ko: "프레임워크·독립 감사 의무 시작", en: "Framework and independent-audit duties begin" }
+    ],
+    latest: {
+      ko: "2027년 1월 1일 시행을 앞두고 있으며, 핵심인 독립 감사 의무는 1년 뒤인 2028년부터 시작됩니다.",
+      en: "The law takes effect on 1 January 2027; its main novelty, the independent audit, starts a year later."
+    },
+    sources: [
+      { name: "Illinois General Assembly — Public Act 104-0538", url: "https://ilga.gov/documents/legislation/PublicActs/104/104-0538.htm" },
+      { name: "Covington — Illinois frontier model safety law", url: "https://www.insideglobaltech.com/2026/07/07/illinois-enacts-frontier-model-safety-law/" },
+      { name: "Crowell — SB 315", url: "https://www.crowell.com/en/insights/client-alerts/illinois-imposes-transparency-and-safety-obligations-on-frontier-ai-systems" },
+      { name: "DWT — Illinois frontier AI safety law", url: "https://dwt.com/blogs/artificial-intelligence-law-advisor/2026/07/illinois-frontier-ai-safety-law" }
+    ]
+  },
+  {
+    id: "us-ct-sb5",
+    flag: "🇺🇸",
+    region: "americas",
+    jurisdiction: { ko: "미국 코네티컷주", en: "Connecticut, US" },
+    status: "phased",
+    type: { ko: "주법", en: "State law" },
+    name: { ko: "코네티컷 온라인 안전·AI법 (SB 5)", en: "Connecticut online safety and AI law (SB 5)" },
+    official: "Public Act 26-15",
+    authority: { ko: "코네티컷주 법무장관", en: "Connecticut Attorney General" },
+    enacted: "2026-06-02",
+    inForce: "2026-10-01",
+    nextDate: { date: "2027-01-01", label: { ko: "AI 동반자 챗봇 의무 적용", en: "AI companion rules apply" } },
+    summary: {
+      ko: "AI 동반자 챗봇, 고용 결정용 AI, 프런티어 개발사 내부고발자 보호를 한 법에 담은 코네티컷주의 종합법입니다. 조항별로 2026년 10월부터 2028년까지 단계적으로 적용됩니다.",
+      en: "A broad Connecticut law covering AI companion chatbots, AI in employment decisions and whistleblowers at frontier developers. Its parts apply in stages from October 2026 to 2028."
+    },
+    scope: {
+      ko: "코네티컷에서 AI 동반자 챗봇을 제공하거나, 채용 등 고용 결정에 AI를 쓰는 사업자와 그 개발사, 프런티어 AI 개발사.",
+      en: "Providers of AI companions, employers using AI in employment decisions and their suppliers, and frontier AI developers."
+    },
+    obligations: {
+      ko: [
+        "AI 동반자 챗봇: 자살·자해 신호 대응 절차, AI임을 알리는 고지, 미성년자 보호 (2027년 1월 1일부터)",
+        "고용 결정용 AI: 사용 사실 고지와 결정 전 사전 안내 (2027년 10월 1일부터)",
+        "개발사: 고용 AI에 관한 자료를 사용 기업에 제공",
+        "프런티어 개발사: 재앙적 위험을 알린 내부고발자 보호"
+      ],
+      en: [
+        "AI companions: protocols for signs of suicide or self-harm, notices that the user is talking to AI, protection of minors (from 1 January 2027)",
+        "AI in employment decisions: disclosure and notice before the decision (from 1 October 2027)",
+        "Developers: supply documentation on employment tools to the companies using them",
+        "Frontier developers: protect whistleblowers who report catastrophic risks"
+      ]
+    },
+    penalties: {
+      ko: "고용 AI 위반은 불공정거래행위로 보아 법무장관이 집행하며, 2027년 말까지는 60일의 시정 기간이 주어집니다.",
+      en: "Employment-AI breaches are treated as unfair trade practices enforced by the Attorney General, with a 60-day cure period until the end of 2027."
+    },
+    timeline: [
+      { date: "2026-06-02", ko: "주지사, 서명 발표", en: "Governor announces signing" },
+      { date: "2026-10-01", ko: "일부 조항 시행", en: "First provisions take effect" },
+      { date: "2027-01-01", ko: "AI 동반자 챗봇 의무 적용", en: "AI companion rules apply" },
+      { date: "2027-10-01", ko: "고용 결정용 AI 의무 적용", en: "Employment-decision duties apply" },
+      { date: "2028-01-01", ko: "소셜미디어 미성년자 보호 규칙 적용", en: "Social media rules for minors apply" }
+    ],
+    latest: {
+      ko: "첫 조항은 2026년 10월부터 시행 중이며, 다음 주요 일정은 2027년 1월 1일 AI 동반자 챗봇 의무입니다.",
+      en: "The first provisions have applied since October 2026; the AI companion rules are next, on 1 January 2027."
+    },
+    sources: [
+      { name: "Connecticut Governor — Public Act 26-15", url: "https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US" },
+      { name: "Morrison Foerster — Connecticut's AI law", url: "https://www.mofo.com/resources/insights/260608-connecticut-enacts-sweeping-ai-law" },
+      { name: "DLA Piper — Unpacking SB 5", url: "https://www.dlapiper.com/en-us/insights/publications/2026/05/unpacking-connecticuts-new-ai-law" }
     ]
   },
   {
@@ -937,13 +1125,16 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-01-06", ko: "의회 정회로 AIDA 폐기", en: "AIDA dies when Parliament is prorogued" },
       { date: "2025-05-13", ko: "첫 AI 전담 장관 임명", en: "First AI minister appointed" },
       { date: "2026-06-04", ko: "국가 AI 전략 'AI for All' 발표", en: "'AI for All' national AI strategy launched" },
-      { date: "2026-07-23", ko: "AI 투명성 공개 의견수렴 시작", en: "Public consultation on AI transparency opens" }
+      { date: "2026-06-15", ko: "개인정보 법안 C-36 발의 (자동화 결정 설명권 포함)", en: "Privacy bill C-36 tabled, with a right to explanation of automated decisions" },
+      { date: "2026-07-23", ko: "AI 투명성 공개 의견수렴 시작", en: "Public consultation on AI transparency opens" },
+      { date: "2026-11-30", ko: "C-36 하원 2독회 토론 시작", en: "Second-reading debate on C-36 begins" }
     ],
     latest: {
       ko: "정부는 규제에 '과도하게 치중하지 않겠다'는 입장을 유지하고 있으며, 포괄적 AI법 일정은 정해지지 않았습니다.",
       en: "The government says it won't 'over-index' on regulation, and there is no timeline for a comprehensive AI law."
     },
     sources: [
+      { name: "Parliament of Canada — Bill C-36", url: "https://www.parl.ca/legisinfo/en/bill/45-1/c-36" },
       { name: "Baker McKenzie — Canada AI strategy", url: "https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy" },
       { name: "Government of Canada — AI transparency consultation", url: "https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html" }
     ]
@@ -990,7 +1181,7 @@ window.TRACKER_REGULATIONS = [
     timeline: [
       { date: "2024-05-17", ko: "각료위원회 채택", en: "Adopted by the Committee of Ministers" },
       { date: "2024-09-05", ko: "서명 개방 (빌뉴스)", en: "Opened for signature in Vilnius" },
-      { date: "2026", ko: "EU 비준 (EU AI법으로 이행)", en: "EU ratifies, implementing through the EU AI Act" }
+      { date: "2026-05-15", ko: "EU 비준 (EU AI법으로 이행)", en: "EU ratifies, implementing through the EU AI Act" }
     ],
     latest: {
       ko: "발효하려면 5개국(유럽평의회 회원국 3개국 이상) 비준이 필요하며, 최근 확인 기준 아직 발효 전입니다.",

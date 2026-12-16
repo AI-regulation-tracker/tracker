@@ -53,6 +53,14 @@
       <description><![CDATA[<p>The rules adopted on 19 November were filed with the Secretary of State on 9 December after a formal Attorney General opinion. They spell out when a tool is presumed to have materially influenced a decision and how human review should work, and are expected to take effect on 14 January 2027.</p><p>Source: <a href="https://coag.gov/ai/">Colorado Attorney General</a></p>]]></description>
     </item>
     <item>
+      <title>🇬🇧 UK's ICO issues final guidance on automated decision-making</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-adm</link>
+      <guid isPermaLink="false">uk-2026-12-adm</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>UK approach to AI regulation</category>
+      <description><![CDATA[<p>The guidance reflects the rules changed by the Data (Use and Access) Act. Where significant decisions are made without meaningful human involvement, organisations need safeguards so people can understand and challenge them.</p><p>Source: <a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/">ICO</a></p>]]></description>
+    </item>
+    <item>
       <title>🇬🇧 UK consults on applying Online Safety Act illegal-content duties to AI chatbots</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-osa</link>
       <guid isPermaLink="false">uk-2026-12-osa</guid>
@@ -117,12 +125,27 @@
       <description><![CDATA[<p>Drawing on its review group's findings, the ministry said it will rework detailed rules so they protect rights without blocking business innovation.</p><p><b>Why it matters:</b> Detailed rules and guidelines may change, so companies should keep their high-impact AI assessments and compliance plans provisional until the revised texts are out.</p><p>Source: <a href="https://zdnet.co.kr/view?no=20261116144303">ZDNet Korea</a></p>]]></description>
     </item>
     <item>
+      <title>🇪🇺 EU Commission publishes draft template for fundamental rights impact assessments</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-11-fria</link>
+      <guid isPermaLink="false">eu-2026-11-fria</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>The draft covers the fundamental rights impact assessment that certain deployers of high-risk AI must carry out under the AI Act. Feedback is open until 15 January 2027.</p><p>Source: <a href="https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act">European Commission</a></p>]]></description>
+    </item>
+    <item>
       <title>🇧🇷 Brazil's AI bill still stuck in Chamber committee</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-11-stalled</link>
       <guid isPermaLink="false">br-2026-11-stalled</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <category>Brazil AI Bill (PL 2338/2023)</category>
       <description><![CDATA[<p>Two years after Senate approval, the Chamber's special committee is still waiting for the rapporteur's opinion, with no vote scheduled.</p><p>Source: <a href="https://www.riotimesonline.com/brazil-ai-bill-news-copyright/">The Rio Times</a></p>]]></description>
+    </item>
+    <item>
+      <title>New York signs law barring unsafe AI chatbot features for minors</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ny-2026-10-minors</link>
+      <guid isPermaLink="false">us-ny-2026-10-minors</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The law bars features such as claiming to be a real person or a romantic partner, and requires age checks. It takes effect on 1 January 2027, with civil penalties of up to $25,000 per violation.</p><p>Source: <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby">New York Governor</a></p>]]></description>
     </item>
     <item>
       <title>🇮🇹 Italy's decree on AI supervisors and fines takes effect</title>
@@ -133,11 +156,79 @@
       <description><![CDATA[<p>Legislative Decree 179/2026 sets out the powers of ACN and AgID and fines of up to €35 million or 7% of turnover for prohibited practices. Decree 160/2026, on police use of AI and civil and criminal liability, took effect earlier, on 30 September.</p><p>Source: <a href="https://www.sistemapenale.it/it/notizie/intelligenza-artificiale-pubblicati-in-gazzetta-ufficiale-i-decreti-attuativi-dlgs-160-2026-179-2026">Sistema Penale</a></p>]]></description>
     </item>
     <item>
+      <title>🇰🇷 Korea amends AI Basic Act: publicly funded AI training data must be shared</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-10-data</link>
+      <guid isPermaLink="false">kr-2026-10-data</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
+      <description><![CDATA[<p>Public bodies and recipients of government funding or subsidies must link or supply the training data they produce to a shared national system (Article 15-2), with exceptions such as trade secrets. It applies from 21 April 2027.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=228919">법률신문 (대륙아주)</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 EU AI Office sends its first formal information requests under the AI Act</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-10-rfi</link>
+      <guid isPermaLink="false">eu-2026-10-rfi</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>Executive Vice-President Virkkunen said providers of the most advanced models worldwide had been asked about security, external evaluation and post-market monitoring. The Commission has not named the companies.</p><p><b>Why it matters:</b> Supervision of general-purpose AI providers has begun in practice, so they should have records on security, evaluation and monitoring ready to hand over.</p><p>Source: <a href="https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102o6as/eu-ai-act-the-ai-office-sends-its-first-requests-for-information-to-leading-ai/">Reed Smith</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇪🇺 First harmonised standard for the EU AI Act, EN 18286, is published</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-10-en18286</link>
+      <guid isPermaLink="false">eu-2026-10-en18286</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>It covers the quality management system required of high-risk AI providers (Article 17). Following it gives a presumption of conformity with the matching requirements.</p><p>Source: <a href="https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu/">CEN-CENELEC</a></p>]]></description>
+    </item>
+    <item>
+      <title>Singapore's MAS finalises AI risk management guidelines for finance</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/sg-2026-10-mas</link>
+      <guid isPermaLink="false">sg-2026-10-mas</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The guidelines set supervisory expectations for all financial institutions using AI, including generative AI and agents. They apply from 7 October 2027, with some sections due by October 2028.</p><p>Source: <a href="https://www.allenandgledhill.com/sg/publication/articles/34686/mas-publishes-ai-risk-management-guidelines-setting-out-supervisory-expectations-on-responsible-ai-adoption">Allen &amp; Gledhill</a></p>]]></description>
+    </item>
+    <item>
+      <title>Korea's amended Network Act: fines up to 3% of revenue for repeated security breaches</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-10-network</link>
+      <guid isPermaLink="false">kr-2026-10-network</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Companies that repeatedly suffer serious intrusions through intent or gross negligence can be fined up to 3% of related revenue. Ignoring corrective orders or data requests brings daily compulsory fines.</p><p>Source: <a href="https://www.etnews.com/20260930000210">전자신문</a></p>]]></description>
+    </item>
+    <item>
+      <title>California signs over two dozen AI laws, limiting firing by algorithm and widening labelling</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ca-2026-09-package</link>
+      <guid isPermaLink="false">us-ca-2026-09-package</guid>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>SB 947 stops employers from relying solely on automated systems to discipline or dismiss workers from 1 July 2027. SB 1000 took effect at once and extends generative-AI disclosure duties to providers of any size.</p><p><b>Why it matters:</b> Employers in California need a human review step in discipline and dismissal, and smaller generative-AI providers should check whether the disclosure duties now cover them.</p><p>Source: <a href="https://www.whitecase.com/insight-alert/californias-fall-2026-privacy-and-ai-legislative-wave-what-businesses-need-know">White &amp; Case</a></p>]]></description>
+    </item>
+    <item>
+      <title>Korea's amended PIPA: fines up to 10% of revenue and notice of possible leaks</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-09-pipa-fine</link>
+      <guid isPermaLink="false">kr-2026-09-pipa-fine</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The cap stays at 3% of revenue in general but rises to 10% for repeat violations within three years, harm to 10 million or more people through intent or gross negligence, or leaks after ignoring a corrective order. People must also be told when a leak is possible, not just confirmed.</p><p><b>Why it matters:</b> AI services that handle personal data are covered too, so incident plans should allow for notice within 72 hours even before a leak is confirmed.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=226177">법률신문 (린)</a></p>]]></description>
+    </item>
+    <item>
       <title>Korea promulgates PIPA amendment easing use of personal data for AI development</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-09-pipa-ai</link>
       <guid isPermaLink="false">kr-2026-09-pipa-ai</guid>
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>Lawfully collected personal data can be used to develop AI without pseudonymisation, but only with stronger safeguards, a public-interest or similar purpose, and approval by the privacy regulator (PIPC). It applies from 9 March 2027; comments on the draft decree close on 4 January 2027.</p><p>Source: <a href="https://www.bkl.co.kr/law/insight/newsletter/6749">법무법인 태평양</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇰🇷 Korea adopts national AI ethics principles</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-08-ethics</link>
+      <guid isPermaLink="false">kr-2026-08-ethics</guid>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
+      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
+      <description><![CDATA[<p>Based on Article 27 of the AI Basic Act, the text sets three core values, such as human dignity, and seven principles, including transparency and safety. It is voluntary, not legally binding.</p><p>Source: <a href="https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&amp;idx=35698">김·장 법률사무소</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇻🇳 Vietnam sets fines for using AI deepfakes to pass identity checks</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/vn-2026-08-penalties</link>
+      <guid isPermaLink="false">vn-2026-08-penalties</guid>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Vietnam Law on Artificial Intelligence (No. 134/2025/QH15)</category>
+      <description><![CDATA[<p>Under Decree 330/2026 on cybersecurity and personal data penalties, faking a face or voice with AI to verify an account costs individuals VND 30–50 million, and organisations twice that.</p><p>Source: <a href="https://luatvietnam.vn/tin-van-ban-moi/dung-ai-deepfake-gia-mao-khuon-mat-de-xac-thuc-tai-khoan-bi-phat-den-50-trieu-dong-230-111794-article.html">LuatVietnam</a></p>]]></description>
     </item>
     <item>
       <title>🇪🇺 EU AI Act transparency duties (Art. 50) and enforcement powers kick in</title>
@@ -164,6 +255,21 @@
       <description><![CDATA[<p>Promotion provisions — public-sector AI adoption, support for AI-vulnerable groups, rules for AI research institutes — took effect with the revised decree.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
     </item>
     <item>
+      <title>🇪🇺 EU Commission issues final guidelines on AI transparency duties (Article 50)</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-art50guide</link>
+      <guid isPermaLink="false">eu-2026-07-art50guide</guid>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
+      <category>EU Artificial Intelligence Act</category>
+      <description><![CDATA[<p>They explain who must disclose chatbots and label deepfakes and AI-generated content, and how. The companion code of practice was assessed as an adequate way to comply, though signing up is voluntary.</p><p>Source: <a href="https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content">European Commission</a></p>]]></description>
+    </item>
+    <item>
+      <title>Japan promulgates privacy law reform: consent exception for AI development, new fines</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-appi</link>
+      <guid isPermaLink="false">jp-2026-07-appi</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>AI development that counts as producing statistics can use shared personal data without consent, subject to conditions such as public notice and a written agreement. Administrative fines based on the gains from a violation are introduced for the first time. Most changes apply within two years.</p><p>Source: <a href="https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/">個人情報保護委員会</a></p>]]></description>
+    </item>
+    <item>
       <title>🇨🇳 China's rules on human-like AI interaction services take effect</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-07-anthro</link>
       <guid isPermaLink="false">cn-2026-07-anthro</guid>
@@ -180,12 +286,43 @@
       <description><![CDATA[<p>The plan centres on AI transformation and trustworthy AI as levers for national competitiveness.</p><p>Source: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
     </item>
     <item>
+      <title>EDPB adopts draft guidelines on web scraping for generative AI and on anonymisation</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-edpb</link>
+      <guid isPermaLink="false">eu-2026-07-edpb</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The drafts say GDPR applies when scraped web data includes personal data, with no general exemption for sensitive data. The consultation closed on 30 October; the guidelines are not final.</p><p>Source: <a href="https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en">EDPB</a></p>]]></description>
+    </item>
+    <item>
       <title>🇹🇼 Taiwan's digital ministry publishes its AI risk-classification framework</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/tw-2026-07-risk</link>
       <guid isPermaLink="false">tw-2026-07-risk</guid>
       <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
       <category>Taiwan AI Basic Act</category>
       <description><![CDATA[<p>Issued under Article 16 of the AI Basic Act, it sorts risks into three categories and 20 types and recommends four steps, from listing uses to responding to risks. Ministries are to draw on it when writing sector rules.</p><p>Source: <a href="https://www.ithome.com.tw/news/177184">iThome</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 Illinois signs law requiring independent audits of frontier AI developers</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-il-2026-07-sb315</link>
+      <guid isPermaLink="false">us-il-2026-07-sb315</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Illinois Artificial Intelligence Safety Measures Act (SB 315)</category>
+      <description><![CDATA[<p>From 1 January 2028, developers with over $500 million in revenue must publish a safety framework and undergo yearly independent audits. Critical safety incidents must be reported within 72 hours. The law takes effect on 1 January 2027.</p><p><b>Why it matters:</b> It adds an audit duty that California and New York do not have, so large frontier developers need an independent auditor in place before 2028.</p><p>Source: <a href="https://www.insideglobaltech.com/2026/07/07/illinois-enacts-frontier-model-safety-law/">Covington</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇻🇳 Vietnam publishes its list of high-risk AI systems</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/vn-2026-07-list</link>
+      <guid isPermaLink="false">vn-2026-07-list</guid>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
+      <category>Vietnam Law on Artificial Intelligence (No. 134/2025/QH15)</category>
+      <description><![CDATA[<p>Decision 33/2026 lists uses such as automated grading, automated credit decisions and AI-assisted surgery. Systems running before 15 August 2026 must comply by 1 March 2027, or by 1 September 2027 in healthcare, education and finance.</p><p>Source: <a href="https://baochinhphu.vn/danh-muc-he-thong-tri-tue-nhan-tao-co-rui-ro-cao-102260702152849868.htm">Báo Chính phủ</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇨🇦 Canada tables privacy bill C-36 with a right to explanation of automated decisions</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/ca-2026-06-c36</link>
+      <guid isPermaLink="false">ca-2026-06-c36</guid>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Canada: AIDA abandoned, 'AI for All' strategy</category>
+      <description><![CDATA[<p>Organisations would have to explain automated decisions with legal or similarly significant effects on request and allow human review. Second-reading debate began on 30 November; it is not law.</p><p>Source: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-36">Parliament of Canada</a></p>]]></description>
     </item>
     <item>
       <title>🇨🇦 Canada launches 'AI for All' national AI strategy</title>
@@ -204,12 +341,43 @@
       <description><![CDATA[<p>The Great American AI Act draft pairs frontier-model safety rules with a three-year preemption of state laws that regulate AI model development.</p><p>Source: <a href="https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/">FPF</a></p>]]></description>
     </item>
     <item>
+      <title>🇺🇸 Connecticut enacts broad law on AI companions and AI in hiring</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ct-2026-06-sb5</link>
+      <guid isPermaLink="false">us-ct-2026-06-sb5</guid>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Connecticut online safety and AI law (SB 5)</category>
+      <description><![CDATA[<p>From 1 January 2027, AI companion chatbots need protocols for signs of self-harm and must disclose they are AI. Notice duties for AI used in employment decisions apply from 1 October 2027.</p><p>Source: <a href="https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US">Connecticut Governor</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 Trump signs EO 14409 on frontier AI security</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-eo14409</link>
+      <guid isPermaLink="false">us-2026-06-eo14409</guid>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
+      <category>Executive Order 14365: National Policy Framework for AI</category>
+      <description><![CDATA[<p>It calls for a voluntary framework under which developers can give the government access to new frontier models up to 30 days before other trusted partners. It states that it creates no mandatory licensing or pre-clearance.</p><p><b>Why it matters:</b> It concerns frontier developers and is optional, so binding duties still come from state laws such as those of California, New York and Illinois.</p><p>Source: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
+    </item>
+    <item>
+      <title>US begins enforcing 48-hour removal of non-consensual intimate images</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-05-tida</link>
+      <guid isPermaLink="false">us-2026-05-tida</guid>
+      <pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Under the TAKE IT DOWN Act, platforms must remove the images and known identical copies within 48 hours of a valid request. AI-made deepfakes are covered, and the FTC enforces the rule.</p><p>Source: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act">FTC</a></p>]]></description>
+    </item>
+    <item>
       <title>🇺🇸 Colorado repeals its AI Act weeks before launch, replaces it with narrower ADMT law</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-05-replace</link>
       <guid isPermaLink="false">us-co-2026-05-replace</guid>
       <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
       <category>Colorado Automated Decision-Making Technology Act (SB 26-189)</category>
       <description><![CDATA[<p>Impact assessments and the anti-discrimination duty of care are gone; only automated decision tools used in consequential decisions are covered. Effective January 2027.</p><p><b>Why it matters:</b> The most comprehensive US state AI law has been sharply narrowed, cutting the compliance load in Colorado and changing the template other states may follow.</p><p>Source: <a href="https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation">DLA Piper</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇨🇳 China issues policy opinions on AI agents</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-05-agents</link>
+      <guid isPermaLink="false">cn-2026-05-agents</guid>
+      <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
+      <category>Interim Measures for Generative AI Services</category>
+      <description><![CDATA[<p>The policy document calls for safe, controllable development and tiered management of agents in sensitive fields, including filing and testing.</p><p>Source: <a href="https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm">CAC</a></p>]]></description>
     </item>
     <item>
       <title>🇻🇳 Vietnam's AI Law implementing decree (No. 142/2026) takes effect</title>
@@ -226,102 +394,6 @@
       <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
       <category>New York RAISE Act (Responsible AI Safety and Education Act)</category>
       <description><![CDATA[<p>The law now closely mirrors California's SB 53 and sets up an oversight office in the Department of Financial Services. Effective 1 January 2027.</p><p>Source: <a href="https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences">Cooley</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇻🇳 Vietnam's AI Law takes effect — a first in Southeast Asia</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/vn-2026-03-effective</link>
-      <guid isPermaLink="false">vn-2026-03-effective</guid>
-      <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
-      <category>Vietnam Law on Artificial Intelligence (No. 134/2025/QH15)</category>
-      <description><![CDATA[<p>Brings in an EU-influenced three-tier risk classification, a national AI database and a sandbox.</p><p>Source: <a href="https://www.hoganlovells.com/en/publications/vietnams-ai-law-now-in-force">Hogan Lovells</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇮🇳 India's AI-content labelling and fast-takedown rules take effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/in-2026-02-sgi</link>
-      <guid isPermaLink="false">in-2026-02-sgi</guid>
-      <pubDate>Fri, 20 Feb 2026 00:00:00 GMT</pubDate>
-      <category>India IT Rules Amendment 2026 (Synthetically Generated Information)</category>
-      <description><![CDATA[<p>Labels and metadata are now mandatory for deepfakes and other synthetic content, and large platforms must verify user declarations.</p><p>Source: <a href="https://www.hoganlovells.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content">Hogan Lovells</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇰🇷 MSIT delays administrative fines for at least one year</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-01-grace</link>
-      <guid isPermaLink="false">kr-2026-01-grace</guid>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 GMT</pubDate>
-      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
-      <description><![CDATA[<p>Fines and fact-finding are suspended for at least a year after the law takes effect, with the government focusing on guidance and support. The maximum fine is KRW 30 million.</p><p><b>Why it matters:</b> No fines during the grace period, but the duties are already in force — use the time to get compliant.</p><p>Source: <a href="https://www.korea.net/NewsFocus/policies/view?articleId=286183">Korea.net</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇰🇷 Korea AI Basic Act and Enforcement Decree take effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-01-effective</link>
-      <guid isPermaLink="false">kr-2026-01-effective</guid>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 GMT</pubDate>
-      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
-      <description><![CDATA[<p>Korea's national AI framework, combining industry promotion with trust, safety and transparency duties, is now in force, along with five guidelines on operator obligations.</p><p><b>Why it matters:</b> Companies developing or providing AI in Korea now have duties on high-impact AI assessment, generative-AI labelling and transparency, and larger foreign companies must appoint a local representative.</p><p>Source: <a href="https://www.trade.gov/market-intelligence/south-korea-ai-basic-act">U.S. Trade.gov</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇹🇼 Taiwan's AI Basic Act promulgated and in force</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/tw-2026-01-effective</link>
-      <guid isPermaLink="false">tw-2026-01-effective</guid>
-      <pubDate>Wed, 14 Jan 2026 00:00:00 GMT</pubDate>
-      <category>Taiwan AI Basic Act</category>
-      <description><![CDATA[<p>Names the NSTC as lead authority and sets seven principles plus a risk-classification framework.</p><p>Source: <a href="https://fsi.stanford.edu/publication/taiwans-ai-basic-act-can-be-model-asia">Stanford FSI</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 California SB 53 and Texas TRAIGA take effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-01-statelaws</link>
-      <guid isPermaLink="false">us-2026-01-statelaws</guid>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 GMT</pubDate>
-      <category>California Transparency in Frontier AI Act (SB 53)</category>
-      <description><![CDATA[<p>Frontier-AI transparency in California and bans on harmful-purpose AI in Texas started on the same day, marking the arrival of state-level AI rules in the US.</p><p><b>Why it matters:</b> With no federal AI law, state rules now apply first, so companies operating in the US have to track obligations state by state.</p><p>Source: <a href="https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights">Texas Attorney General</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇯🇵 Japan adopts its first AI Basic Plan</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2025-12-plan1</link>
-      <guid isPermaLink="false">jp-2025-12-plan1</guid>
-      <pubDate>Tue, 23 Dec 2025 00:00:00 GMT</pubDate>
-      <category>Japan AI Promotion Act</category>
-      <description><![CDATA[<p>Sets out strategies to adopt and build AI under the banner of rebooting Japan through trustworthy AI.</p><p>Source: <a href="https://oecd.ai/en/dashboards/policy-initiatives/ai-basic-plan">OECD.AI</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 Trump signs EO 14365 targeting state AI laws</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2025-12-eo</link>
-      <guid isPermaLink="false">us-2025-12-eo</guid>
-      <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
-      <category>Executive Order 14365: National Policy Framework for AI</category>
-      <description><![CDATA[<p>Creates a DOJ AI Litigation Task Force and allows some federal funding to be withheld from states with conflicting AI laws.</p><p><b>Why it matters:</b> The federal government can now challenge state AI laws in court and through funding, adding uncertainty about whether those laws will survive.</p><p>Source: <a href="https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm">GovInfo</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇮🇹 Italy's national AI law — the EU's first — takes effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/it-2025-10-effective</link>
-      <guid isPermaLink="false">it-2025-10-effective</guid>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 GMT</pubDate>
-      <category>Italian AI Law (Law No. 132/2025)</category>
-      <description><![CDATA[<p>Names AgID and ACN as supervisors and adds rules for healthcare, work and copyright, plus a deepfake offence.</p><p>Source: <a href="https://oecd.ai/en/dashboards/policy-initiatives/italy-ai-law-1322025">OECD.AI</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇳 China's mandatory AI-content labelling takes effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2025-09-labels</link>
-      <guid isPermaLink="false">cn-2025-09-labels</guid>
-      <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
-      <category>Measures for Labelling AI-Generated Content</category>
-      <description><![CDATA[<p>Visible labels and metadata labels are now required on AI-generated text, images, audio and video.</p><p>Source: <a href="https://www.caixinglobal.com/2025-09-03/china-enforces-ai-content-labeling-rules-to-curb-misuse-102358308.html">Caixin Global</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇪🇺 EU AI Act obligations for general-purpose AI models apply</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2025-08-gpai</link>
-      <guid isPermaLink="false">eu-2025-08-gpai</guid>
-      <pubDate>Sat, 02 Aug 2025 00:00:00 GMT</pubDate>
-      <category>EU Artificial Intelligence Act</category>
-      <description><![CDATA[<p>Providers of general-purpose AI models must now keep technical documentation, adopt a copyright policy and publish a training-data summary.</p><p>Source: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">EUR-Lex</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇪🇺 EU AI Act bans and AI literacy duty apply</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2025-02-prohibited</link>
-      <guid isPermaLink="false">eu-2025-02-prohibited</guid>
-      <pubDate>Sun, 02 Feb 2025 00:00:00 GMT</pubDate>
-      <category>EU Artificial Intelligence Act</category>
-      <description><![CDATA[<p>Unacceptable-risk AI practices are banned, and organisations must ensure AI literacy among staff.</p><p>Source: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">EUR-Lex</a></p>]]></description>
     </item>
   </channel>
 </rss>

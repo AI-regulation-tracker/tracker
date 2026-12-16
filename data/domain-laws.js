@@ -96,7 +96,7 @@ window.DOM_LAWS = [
     source: { name: "국가법령정보센터", url: "https://www.law.go.kr/법령/개인정보보호법" } },
   { j: "kr", kind: "privacy", law: { ko: "개인정보 보호법", en: "PIPA" }, ref: { ko: "제29·34조", en: "Art. 29, 34" },
     duties: ["safety", "incident"], when: [["pdata"]],
-    note: { ko: "안전성 확보조치를 갖추고, 유출 시 72시간 안에 정보주체에게 통지하며 1천 명 이상·민감정보·외부 불법접근의 경우 개인정보위 또는 KISA에 신고해야 합니다.", en: "Security measures are required; breaches must be notified to people within 72 hours, and reported to the PIPC or KISA when 1,000+ people, sensitive data or external hacking are involved." },
+    note: { ko: "안전성 확보조치를 갖추고, 유출 시 72시간 안에 정보주체에게 통지하며 1천 명 이상·민감정보·외부 불법접근의 경우 개인정보위 또는 KISA에 신고해야 합니다. 2026.9.11부터는 유출 가능성을 알게 된 때에도 통지해야 하고, 중대·반복 위반의 과징금은 매출의 최대 10%입니다.", en: "Security measures are required; breaches must be notified to people within 72 hours, and reported to the PIPC or KISA when 1,000+ people, sensitive data or external hacking are involved. Since 11 Sep 2026, people must also be told when a leak is possible, and fines for serious or repeat violations reach 10% of revenue." },
     source: { name: "찾기쉬운 생활법령정보", url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/1257/3-2-3-11/parsed/content.view.html" } },
   { j: "kr", kind: "privacy", law: { ko: "개인정보 보호법", en: "PIPA" }, ref: { ko: "제31조의2", en: "Art. 31-2" },
     duties: ["rep"], when: [["pdata", "foreign"]],
@@ -129,6 +129,6 @@ window.DOM_LAWS = [
     source: { name: "KLRI 영문법령", url: "https://elaw.klri.re.kr/kor_service/lawViewTitle.do?hseq=64720" } },
   { j: "kr", kind: "cyber", law: { ko: "정보통신망법", en: "Network Act" }, ref: { ko: "제48조의3", en: "Art. 48-3" },
     duties: ["incident"], when: [["chat"], ["platform"]],
-    note: { ko: "정보통신서비스 제공자는 침해사고를 알게 된 때부터 24시간 안에 과기정통부 또는 KISA에 신고해야 합니다.", en: "Online service providers must report security intrusions to the Science Ministry or KISA within 24 hours of becoming aware." },
+    note: { ko: "정보통신서비스 제공자는 침해사고를 알게 된 때부터 24시간 안에 과기정통부 또는 KISA에 신고해야 합니다. 2026.10.1부터 고의·중과실로 중대 사고를 반복하면 관련 매출의 최대 3% 과징금이 부과됩니다.", en: "Online service providers must report security intrusions to the Science Ministry or KISA within 24 hours of becoming aware. Since 1 Oct 2026, repeated serious intrusions through intent or gross negligence can bring fines of up to 3% of related revenue." },
     source: { name: "법률신문", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=230317" } }
 ];
