@@ -170,13 +170,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-12-06", ko: "레이놀즈 산업부 장관, 독립 AI법 제정 요구 거부", en: "Business Secretary Jonathan Reynolds rejects calls for a standalone AI law" },
       { date: "2026-12-08", ko: "AI 챗봇에 온라인안전법 불법 콘텐츠 의무를 적용하는 방안 의견 수렴 시작 (2027년 1월 26일까지)", en: "Consultation opens on applying Online Safety Act illegal-content duties to AI chatbots (until 26 January 2027)" },
       { date: "2026-12-09", ko: "ICO, 자동화 의사결정 최종 지침 발표", en: "ICO issues final guidance on automated decision-making" },
-      { date: "2026-12-15", ko: "총리, 공공서비스 AI 결정에 대한 고지·설명 원칙 예고 (입법 아님)", en: "Prime Minister announces notice and explanation principles for AI in public services (policy, not law)" }
+      { date: "2026-12-15", ko: "총리, 공공서비스 AI 결정에 대한 고지·설명 원칙 예고 (입법 아님)", en: "Prime Minister announces notice and explanation principles for AI in public services (policy, not law)" },
+      { date: "2026-12-17", ko: "'Hope for Britain' 계획 발표: 경찰 AI 도구 공개 등록부, 얼굴인식 법적 근거 정비", en: "'Hope for Britain' plan: public register of police AI tools, clearer legal framework for facial recognition" }
     ],
     latest: {
-      ko: "의회 위원회가 프런티어 모델 규제 법안을 권고했지만, 정부는 2026년 12월 새 AI법이 프런티어 모델 접근을 막을 수 있다며 선을 그었습니다. 12월 15일 총리는 공공서비스의 중요한 결정에 AI가 쓰이면 알리고 설명해야 한다는 원칙을 예고했지만, 입법 계획은 언급하지 않았습니다.",
-      en: "A parliamentary committee recommended a frontier-AI bill, but in December 2026 the government pushed back, saying a new AI law could cost the UK access to frontier models. On 15 December the Prime Minister said people should be told, and given an explanation, when AI plays a material part in important public-service decisions, but mentioned no legislation."
+      ko: "의회 위원회가 프런티어 모델 규제 법안을 권고했지만, 정부는 2026년 12월 새 AI법이 프런티어 모델 접근을 막을 수 있다며 선을 그었습니다. 12월 15일 총리는 공공서비스의 중요한 결정에 AI가 쓰이면 알리고 설명해야 한다는 원칙을 예고했지만, 입법 계획은 언급하지 않았습니다. 17일 발표한 10개년 계획에는 경찰 AI 도구 공개 등록부와 곧 나올 AI 전략이 담겼습니다.",
+      en: "A parliamentary committee recommended a frontier-AI bill, but in December 2026 the government pushed back, saying a new AI law could cost the UK access to frontier models. On 15 December the Prime Minister said people should be told, and given an explanation, when AI plays a material part in important public-service decisions, but mentioned no legislation. The ten-year plan published on 17 December adds a public register of police AI tools and promises an AI Strategy shortly."
     },
     sources: [
+      { name: "GOV.UK — Hope for Britain (17 Dec 2026)", url: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control" },
       { name: "GOV.UK — Plan for Britain and AI (Dec 2026)", url: "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy" },
       { name: "Akin — UK committee report (Nov 2026)", url: "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed" },
       { name: "The Guardian — Reynolds rejects new AI law (Dec 2026)", url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai" },
@@ -1043,8 +1045,8 @@ window.TRACKER_REGULATIONS = [
     name: { ko: "브라질 AI 법안 (PL 2338/2023)", en: "Brazil AI Bill (PL 2338/2023)" },
     authority: { ko: "국가데이터보호청(ANPD) 중심의 국가 AI 체계 (제안)", en: "Proposed national AI system coordinated by the data-protection authority (ANPD)" },
     summary: {
-      ko: "EU AI법과 유사한 위험 기반 AI 법안으로, 2024년 12월 상원을 만장일치로 통과했습니다. 하원 특별위원회에서 보고서를 기다리고 있으며, 2026년 선거 일정 등으로 표결이 계속 미뤄지고 있습니다.",
-      en: "A risk-based AI bill modelled on the EU AI Act that passed the Senate unanimously in December 2024. It is waiting for a rapporteur's report in a Chamber of Deputies special committee, and votes keep slipping, partly because of the 2026 election."
+      ko: "EU AI법과 유사한 위험 기반 AI 법안으로, 2024년 12월 상원을 만장일치로 통과했습니다. 2026년 선거 일정 등으로 표결이 계속 미뤄지다가, 2026년 12월 하원이 긴급 처리를 의결해 본회의에서 바로 표결할 수 있게 됐습니다.",
+      en: "A risk-based AI bill modelled on the EU AI Act that passed the Senate unanimously in December 2024. Votes kept slipping, partly because of the 2026 election, until the Chamber of Deputies approved urgency in December 2026, allowing a direct plenary vote."
     },
     scope: {
       ko: "브라질 내 AI 시스템의 개발·배포·사용 전반 (법안 기준).",
@@ -1074,13 +1076,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-04", ko: "하원 AI 특별위원회 구성", en: "Chamber of Deputies creates special AI committee" },
       { date: "2026-03", ko: "정부안 PL 6237/2025 병합", en: "Government bill PL 6237/2025 attached" },
       { date: "2026-05-27", ko: "예정됐던 본회의 표결 무산", en: "Planned plenary vote does not happen" },
-      { date: "2026-12-15", ko: "하원 본회의 안건에 포함 (표결 결과 미확인)", en: "Placed on the Chamber's plenary agenda (no vote result confirmed yet)" }
+      { date: "2026-12-15", ko: "하원 본회의 안건에 포함 (당일 표결은 없었음)", en: "Placed on the Chamber's plenary agenda (not voted that day)" },
+      { date: "2026-12-16", ko: "하원, 긴급 처리 가결 (찬성 298, 반대 154). 법안 표결은 아직", en: "Chamber approves urgency, 298 to 154; the bill itself is not yet voted on" }
     ],
     latest: {
-      ko: "하원이 2026년 12월 15일 본회의 안건에 법안을 올렸지만, 긴급 처리 요청이 먼저 통과해야 하고 표결 결과는 아직 확인되지 않았습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
-      en: "The Chamber put the bill on its plenary agenda for 15 December 2026, but an urgency request must pass first and no vote result has been confirmed. If deputies change the text, it goes back to the Senate."
+      ko: "하원이 2026년 12월 16일 긴급 처리 요청을 찬성 298, 반대 154로 통과시켜 본회의에서 바로 표결할 수 있게 됐습니다. 보고관 의견서는 아직 제출되지 않았고 법안 표결일도 정해지지 않았습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
+      en: "The Chamber approved urgency on 16 December 2026 by 298 votes to 154, so the bill can go straight to a plenary vote. The rapporteur's report had not been filed and no date is set for that vote. If deputies change the text, it goes back to the Senate."
     },
     sources: [
+      { name: "Congresso em Foco — urgency approved (Dec 2026)", url: "https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia" },
       { name: "Câmara dos Deputados — plenary agenda (Dec 2026)", url: "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher" },
       { name: "TozziniFreire — without a legal framework (Aug 2026)", url: "https://tozzinifreire.com.br/en/artigos/sem-marco-legal-anpd-e-setores-avancam-na-regulacao-da-ia" },
       { name: "Chambers — Brazil AI 2026", url: "https://chambers.com/practice-guides/guides/artificial-intelligence-2026/brazil/trends-and-developments" }

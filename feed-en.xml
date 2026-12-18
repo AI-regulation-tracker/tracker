@@ -6,7 +6,44 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇬🇧 UK ten-year plan promises a public register of police AI tools</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-tenyear</link>
+      <guid isPermaLink="false">uk-2026-12-tenyear</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>UK approach to AI regulation</category>
+      <description><![CDATA[<p>The 'Hope for Britain' plan commits to a public register of every AI tool the police use and a clearer legal framework for facial recognition. An AI Strategy is to follow shortly; the announcement does not mention a general AI law.</p><p>Source: <a href="https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control">GOV.UK</a></p>]]></description>
+    </item>
+    <item>
+      <title>Four US states sue frontier AI developers over safety</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-states-suit</link>
+      <guid isPermaLink="false">us-2026-12-states-suit</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies in federal court in Rhode Island. They want training and release of new high-risk AI barred until independent assessment shows it is reasonably safe. These are allegations; the court has not ruled.</p><p><b>Why it matters:</b> Frontier developers should follow the case: it relies on existing law such as negligence and public nuisance rather than an AI statute, and asks for court-approved safety monitors.</p><p>Source: <a href="https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/">New Mexico Department of Justice</a></p>]]></description>
+    </item>
+    <item>
+      <title>FTC and Google agree $1 billion settlement over Gemini and children</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-ftc-gemini</link>
+      <guid isPermaLink="false">us-2026-12-ftc-gemini</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The FTC alleges Google broke the COPPA children's privacy rule by turning Gemini on by default for under-13s without adequate notice to, or consent from, parents and schools. The proposed order was filed in federal court in Northern California and takes effect only once a judge approves it.</p><p><b>Why it matters:</b> Companies adding generative AI to services children use should check default settings, parental consent and whether the AI features can be switched off.</p><p>Source: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 Brazil's Chamber fast-tracks the AI bill</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-urgency</link>
+      <guid isPermaLink="false">br-2026-12-urgency</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Brazil AI Bill (PL 2338/2023)</category>
+      <description><![CDATA[<p>Deputies approved urgency for PL 2338/2023 by 298 votes to 154 with two abstentions, so it can go straight to the plenary without finishing committee review. The bill itself has not been voted on, and the rapporteur's report had not been filed.</p><p>Source: <a href="https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia">Congresso em Foco</a></p>]]></description>
+    </item>
+    <item>
+      <title>European Parliament approves directive criminalising AI built to make child abuse material</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-csam</link>
+      <guid isPermaLink="false">eu-2026-12-csam</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The vote was 637 to 2 with 9 abstentions. Acquiring, possessing or distributing AI systems specifically designed or adapted to generate child sexual abuse material becomes an offence. The Council must still formally approve the directive; Member States then have three years to transpose it.</p><p>Source: <a href="https://www.brusselstimes.com/eu-affairs/2451647/meps-back-tighter-child-abuse-laws-to-target-ai-crime-and-delay-prosecutions">The Brussels Times</a></p>]]></description>
+    </item>
     <item>
       <title>EU Commission proposes Quality Jobs Act barring dismissal by algorithm</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-qja</link>
@@ -355,45 +392,6 @@
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
       <category>Executive Order 14365: National Policy Framework for AI</category>
       <description><![CDATA[<p>It calls for a voluntary framework under which developers can give the government access to new frontier models up to 30 days before other trusted partners. It states that it creates no mandatory licensing or pre-clearance.</p><p><b>Why it matters:</b> It concerns frontier developers and is optional, so binding duties still come from state laws such as those of California, New York and Illinois.</p><p>Source: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
-    </item>
-    <item>
-      <title>US begins enforcing 48-hour removal of non-consensual intimate images</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-05-tida</link>
-      <guid isPermaLink="false">us-2026-05-tida</guid>
-      <pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Under the TAKE IT DOWN Act, platforms must remove the images and known identical copies within 48 hours of a valid request. AI-made deepfakes are covered, and the FTC enforces the rule.</p><p>Source: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act">FTC</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 Colorado repeals its AI Act weeks before launch, replaces it with narrower ADMT law</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-05-replace</link>
-      <guid isPermaLink="false">us-co-2026-05-replace</guid>
-      <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
-      <category>Colorado Automated Decision-Making Technology Act (SB 26-189)</category>
-      <description><![CDATA[<p>Impact assessments and the anti-discrimination duty of care are gone; only automated decision tools used in consequential decisions are covered. Effective January 2027.</p><p><b>Why it matters:</b> The most comprehensive US state AI law has been sharply narrowed, cutting the compliance load in Colorado and changing the template other states may follow.</p><p>Source: <a href="https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation">DLA Piper</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇳 China issues policy opinions on AI agents</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-05-agents</link>
-      <guid isPermaLink="false">cn-2026-05-agents</guid>
-      <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
-      <category>Interim Measures for Generative AI Services</category>
-      <description><![CDATA[<p>The policy document calls for safe, controllable development and tiered management of agents in sensitive fields, including filing and testing.</p><p>Source: <a href="https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm">CAC</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇻🇳 Vietnam's AI Law implementing decree (No. 142/2026) takes effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/vn-2026-05-decree</link>
-      <guid isPermaLink="false">vn-2026-05-decree</guid>
-      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
-      <category>Vietnam Law on Artificial Intelligence (No. 134/2025/QH15)</category>
-      <description><![CDATA[<p>Detailed rules applying to all AI providers, developers, deployers and users, including foreign companies.</p><p>Source: <a href="https://www.mofo.com/artificial-intelligence/vietnam">Morrison Foerster</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 New York signs final RAISE Act amendments</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ny-2026-03-final</link>
-      <guid isPermaLink="false">us-ny-2026-03-final</guid>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
-      <category>New York RAISE Act (Responsible AI Safety and Education Act)</category>
-      <description><![CDATA[<p>The law now closely mirrors California's SB 53 and sets up an oversight office in the Department of Financial Services. Effective 1 January 2027.</p><p>Source: <a href="https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences">Cooley</a></p>]]></description>
     </item>
   </channel>
 </rss>

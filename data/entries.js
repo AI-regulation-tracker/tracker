@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-16",
+  lastUpdated: "2026-12-18",
   deadlines: [
     { date: "2026-12-18", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 개정 공청회 (서울 포스트타워)", en: "Public hearing on revising Korea's AI Basic Act (Seoul)" } },
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
@@ -29,6 +29,38 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "uk-2026-12-tenyear", date: "2026-12-17", reg: "uk-approach", region: "europe", category: "policy", importance: 1,
+    title: { ko: "영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진", en: "UK ten-year plan promises a public register of police AI tools" },
+    summary: { ko: "정부는 'Hope for Britain' 계획에서 경찰이 쓰는 모든 AI 도구를 공개 등록부에 올리고 얼굴인식의 법적 근거를 더 명확히 하겠다고 밝혔습니다. AI 전략도 곧 내놓을 예정이지만, 포괄적 AI법은 언급하지 않았습니다.", en: "The 'Hope for Britain' plan commits to a public register of every AI tool the police use and a clearer legal framework for facial recognition. An AI Strategy is to follow shortly; the announcement does not mention a general AI law." },
+    source: { name: "GOV.UK", url: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control" }
+  },
+  {
+    id: "us-2026-12-states-suit", date: "2026-12-16", region: "americas", category: "enforcement", importance: 3,
+    title: { ko: "미국 4개 주, 프런티어 AI 기업들에 안전 소송 제기", en: "Four US states sue frontier AI developers over safety" },
+    summary: { ko: "뉴멕시코·로드아일랜드·켄터키·뉴햄프셔주 법무장관이 OpenAI, 앤트로픽, 구글, 메타, 스페이스X와 중국 AI 기업 4곳을 로드아일랜드 연방지방법원에 제소했습니다. 독립적인 안전 평가를 거치기 전에는 고위험 AI를 새로 학습·출시하지 못하게 해 달라는 청구로, 법원 판단은 아직 나오지 않았습니다.", en: "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies in federal court in Rhode Island. They want training and release of new high-risk AI barred until independent assessment shows it is reasonably safe. These are allegations; the court has not ruled." },
+    impact: { ko: "피고 기업뿐 아니라 프런티어 모델을 개발하는 기업이라면, AI 전용 법이 없어도 과실·공적 생활방해 같은 기존 법리로 책임을 물을 수 있다는 점을 염두에 두고 소송 경과를 지켜봐야 합니다.", en: "Frontier developers should follow the case: it relies on existing law such as negligence and public nuisance rather than an AI statute, and asks for court-approved safety monitors." },
+    source: { name: "New Mexico Department of Justice", url: "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/" }
+  },
+  {
+    id: "us-2026-12-ftc-gemini", date: "2026-12-16", region: "americas", category: "enforcement", importance: 3,
+    title: { ko: "미국 FTC, 아동 대상 제미나이 문제로 구글과 10억 달러 합의", en: "FTC and Google agree $1 billion settlement over Gemini and children" },
+    summary: { ko: "FTC는 구글이 부모와 학교에 제대로 알리거나 동의를 받지 않고 13세 미만 이용자에게 제미나이를 기본으로 켜 두어 아동 온라인 개인정보 보호규칙(COPPA)을 위반했다고 주장했습니다. 합의안은 캘리포니아 북부 연방지방법원에 제출됐으며, 판사가 승인해야 효력이 생깁니다.", en: "The FTC alleges Google broke the COPPA children's privacy rule by turning Gemini on by default for under-13s without adequate notice to, or consent from, parents and schools. The proposed order was filed in federal court in Northern California and takes effect only once a judge approves it." },
+    impact: { ko: "아동이 쓸 수 있는 서비스에 생성형 AI를 넣는 기업은 기본 활성화 여부, 부모 동의 절차, AI 기능을 끄는 설정을 점검해야 합니다.", en: "Companies adding generative AI to services children use should check default settings, parental consent and whether the AI features can be switched off." },
+    source: { name: "FTC", url: "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" }
+  },
+  {
+    id: "br-2026-12-urgency", date: "2026-12-16", reg: "br-pl-2338", region: "americas", category: "law", importance: 2,
+    title: { ko: "브라질 하원, AI 법안 긴급 처리 가결", en: "Brazil's Chamber fast-tracks the AI bill" },
+    summary: { ko: "하원이 PL 2338/2023의 긴급 처리 요청을 찬성 298, 반대 154, 기권 2로 통과시켜, 위원회 심사를 마치지 않아도 본회의에서 바로 표결할 수 있게 됐습니다. 법안 자체는 아직 표결하지 않았고 보고관 의견서도 나오지 않았습니다.", en: "Deputies approved urgency for PL 2338/2023 by 298 votes to 154 with two abstentions, so it can go straight to the plenary without finishing committee review. The bill itself has not been voted on, and the rapporteur's report had not been filed." },
+    source: { name: "Congresso em Foco", url: "https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia" }
+  },
+  {
+    id: "eu-2026-12-csam", date: "2026-12-15", region: "europe", category: "law", importance: 2,
+    title: { ko: "유럽의회, 아동 성착취물 생성용 AI를 범죄로 규정한 지침 승인", en: "European Parliament approves directive criminalising AI built to make child abuse material" },
+    summary: { ko: "찬성 637, 반대 2, 기권 9로 통과됐습니다. 아동 성착취물을 만들도록 특별히 설계하거나 개조한 AI를 취득·보유·유포하는 행위가 범죄가 됩니다. 이사회의 공식 승인이 남아 있고, 이후 회원국은 3년 안에 국내법에 반영해야 합니다.", en: "The vote was 637 to 2 with 9 abstentions. Acquiring, possessing or distributing AI systems specifically designed or adapted to generate child sexual abuse material becomes an offence. The Council must still formally approve the directive; Member States then have three years to transpose it." },
+    source: { name: "The Brussels Times", url: "https://www.brusselstimes.com/eu-affairs/2451647/meps-back-tighter-child-abuse-laws-to-target-ai-crime-and-delay-prosecutions" }
+  },
   {
     id: "eu-2026-12-qja", date: "2026-12-15", region: "europe", category: "policy", importance: 2,
     title: { ko: "EU 집행위, 알고리즘만으로 해고하지 못하게 하는 '양질의 일자리법' 제안", en: "EU Commission proposes Quality Jobs Act barring dismissal by algorithm" },

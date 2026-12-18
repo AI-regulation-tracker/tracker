@@ -6,7 +6,44 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇬🇧 영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-tenyear</link>
+      <guid isPermaLink="false">uk-2026-12-tenyear</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>영국 AI 규제 접근법</category>
+      <description><![CDATA[<p>정부는 'Hope for Britain' 계획에서 경찰이 쓰는 모든 AI 도구를 공개 등록부에 올리고 얼굴인식의 법적 근거를 더 명확히 하겠다고 밝혔습니다. AI 전략도 곧 내놓을 예정이지만, 포괄적 AI법은 언급하지 않았습니다.</p><p>출처: <a href="https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control">GOV.UK</a></p>]]></description>
+    </item>
+    <item>
+      <title>미국 4개 주, 프런티어 AI 기업들에 안전 소송 제기</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-states-suit</link>
+      <guid isPermaLink="false">us-2026-12-states-suit</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>뉴멕시코·로드아일랜드·켄터키·뉴햄프셔주 법무장관이 OpenAI, 앤트로픽, 구글, 메타, 스페이스X와 중국 AI 기업 4곳을 로드아일랜드 연방지방법원에 제소했습니다. 독립적인 안전 평가를 거치기 전에는 고위험 AI를 새로 학습·출시하지 못하게 해 달라는 청구로, 법원 판단은 아직 나오지 않았습니다.</p><p><b>왜 중요한가:</b> 피고 기업뿐 아니라 프런티어 모델을 개발하는 기업이라면, AI 전용 법이 없어도 과실·공적 생활방해 같은 기존 법리로 책임을 물을 수 있다는 점을 염두에 두고 소송 경과를 지켜봐야 합니다.</p><p>출처: <a href="https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/">New Mexico Department of Justice</a></p>]]></description>
+    </item>
+    <item>
+      <title>미국 FTC, 아동 대상 제미나이 문제로 구글과 10억 달러 합의</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-ftc-gemini</link>
+      <guid isPermaLink="false">us-2026-12-ftc-gemini</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>FTC는 구글이 부모와 학교에 제대로 알리거나 동의를 받지 않고 13세 미만 이용자에게 제미나이를 기본으로 켜 두어 아동 온라인 개인정보 보호규칙(COPPA)을 위반했다고 주장했습니다. 합의안은 캘리포니아 북부 연방지방법원에 제출됐으며, 판사가 승인해야 효력이 생깁니다.</p><p><b>왜 중요한가:</b> 아동이 쓸 수 있는 서비스에 생성형 AI를 넣는 기업은 기본 활성화 여부, 부모 동의 절차, AI 기능을 끄는 설정을 점검해야 합니다.</p><p>출처: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 브라질 하원, AI 법안 긴급 처리 가결</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-urgency</link>
+      <guid isPermaLink="false">br-2026-12-urgency</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>브라질 AI 법안 (PL 2338/2023)</category>
+      <description><![CDATA[<p>하원이 PL 2338/2023의 긴급 처리 요청을 찬성 298, 반대 154, 기권 2로 통과시켜, 위원회 심사를 마치지 않아도 본회의에서 바로 표결할 수 있게 됐습니다. 법안 자체는 아직 표결하지 않았고 보고관 의견서도 나오지 않았습니다.</p><p>출처: <a href="https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia">Congresso em Foco</a></p>]]></description>
+    </item>
+    <item>
+      <title>유럽의회, 아동 성착취물 생성용 AI를 범죄로 규정한 지침 승인</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-csam</link>
+      <guid isPermaLink="false">eu-2026-12-csam</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>찬성 637, 반대 2, 기권 9로 통과됐습니다. 아동 성착취물을 만들도록 특별히 설계하거나 개조한 AI를 취득·보유·유포하는 행위가 범죄가 됩니다. 이사회의 공식 승인이 남아 있고, 이후 회원국은 3년 안에 국내법에 반영해야 합니다.</p><p>출처: <a href="https://www.brusselstimes.com/eu-affairs/2451647/meps-back-tighter-child-abuse-laws-to-target-ai-crime-and-delay-prosecutions">The Brussels Times</a></p>]]></description>
+    </item>
     <item>
       <title>EU 집행위, 알고리즘만으로 해고하지 못하게 하는 '양질의 일자리법' 제안</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-qja</link>
@@ -355,45 +392,6 @@
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
       <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
       <description><![CDATA[<p>개발사가 원하면 신모델을 다른 협력사에 내놓기 최대 30일 전에 정부에 먼저 제공하는 자율 체계를 만들도록 했습니다. 의무 허가나 사전 승인 제도는 두지 않는다고 못 박았습니다.</p><p><b>왜 중요한가:</b> 프런티어 모델 개발사가 대상이며 참여는 자율이므로, 법적 의무는 여전히 캘리포니아·뉴욕·일리노이 등 주법을 기준으로 확인해야 합니다.</p><p>출처: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
-    </item>
-    <item>
-      <title>미국, 동의 없는 성적 이미지 48시간 내 삭제 의무 집행 시작</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-05-tida</link>
-      <guid isPermaLink="false">us-2026-05-tida</guid>
-      <pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>'테이크 잇 다운법'에 따라 플랫폼은 유효한 신고를 받으면 48시간 안에 해당 이미지와 동일 사본을 지워야 합니다. AI로 만든 딥페이크도 대상이며, FTC가 집행합니다.</p><p>출처: <a href="https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act">FTC</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 콜로라도, 시행 직전 AI법 폐지하고 축소된 ADMT법으로 대체</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-05-replace</link>
-      <guid isPermaLink="false">us-co-2026-05-replace</guid>
-      <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
-      <category>콜로라도 자동화 의사결정 기술법 (SB 26-189)</category>
-      <description><![CDATA[<p>영향평가와 차별 방지 주의의무가 사라지고, 중대한 결정에 쓰이는 자동화 의사결정 기술만 규율합니다. 2027년 1월 시행.</p><p><b>왜 중요한가:</b> 미국에서 가장 포괄적이던 주(州) AI 법이 크게 축소되어, 콜로라도 대응 부담이 줄고 다른 주들이 따를 모델도 바뀌었습니다.</p><p>출처: <a href="https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation">DLA Piper</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇳 중국, AI 에이전트 활용·관리 시행 의견 발표</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-05-agents</link>
-      <guid isPermaLink="false">cn-2026-05-agents</guid>
-      <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
-      <category>생성형 AI 서비스 관리 잠정 방법</category>
-      <description><![CDATA[<p>안전하고 통제 가능한 개발을 원칙으로, 민감 분야의 AI 에이전트를 등록·검사 등으로 차등 관리하겠다는 정책 문서입니다.</p><p>출처: <a href="https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm">CAC</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇻🇳 베트남 AI법 시행령(제142/2026호) 시행</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/vn-2026-05-decree</link>
-      <guid isPermaLink="false">vn-2026-05-decree</guid>
-      <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
-      <category>베트남 인공지능법 (법률 제134/2025/QH15호)</category>
-      <description><![CDATA[<p>외국 기업을 포함해 AI 제공자·개발자·배포자·이용자 모두에 적용되는 세부 규정입니다.</p><p>출처: <a href="https://www.mofo.com/artificial-intelligence/vietnam">Morrison Foerster</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 뉴욕 RAISE법 최종 개정안 서명</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ny-2026-03-final</link>
-      <guid isPermaLink="false">us-ny-2026-03-final</guid>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
-      <category>뉴욕 RAISE법 (책임 있는 AI 안전·교육법)</category>
-      <description><![CDATA[<p>캘리포니아 SB 53과 유사한 구조로 정비되었고, 금융서비스국에 감독기구가 신설됩니다. 2027년 1월 1일 시행.</p><p>출처: <a href="https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences">Cooley</a></p>]]></description>
     </item>
   </channel>
 </rss>
