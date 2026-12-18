@@ -235,6 +235,7 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-07-21", ko: "개정법 시행: 공공조달 우대, AI 제품·서비스 확인제 신설", en: "Amended act applies: public-procurement preference and an AI product/service confirmation scheme" },
       { date: "2026-08-21", ko: "'대한민국 인공지능 윤리원칙' 제정 (자율 규범)", en: "National AI ethics principles adopted (voluntary)" },
       { date: "2026-10-20", ko: "개정법 공포: 공공 재원 학습데이터 제공 의무 (제15조의2)", en: "Amendment promulgated: publicly funded training data must be shared (Art. 15-2)" },
+      { date: "2026-12-17", ko: "과기정통부, 연구반 개선안 공개: 'AI 운용자' 신설, 딥페이크 표시를 유통 단계로 확대 (확정 전)", en: "MSIT releases expert group's reform proposals: new 'AI operator' role, deepfake labelling extended to distribution (not final)" },
       { date: "2026-12-18", ko: "AI기본법 개정 공청회 예정 (서울 포스트타워)", en: "Public hearing on revising the act scheduled (Seoul)" },
       { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" },
       { date: "2027-04-21", ko: "학습데이터 제공 의무 시행", en: "Training-data sharing duty applies" }

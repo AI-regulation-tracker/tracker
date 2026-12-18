@@ -30,6 +30,19 @@ window.TRACKER_META = {
 };
 window.TRACKER_ENTRIES = [
   {
+    id: "kr-2026-12-reform", date: "2026-12-17", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
+    title: { ko: "과기정통부, AI기본법 개선안 공개: 'AI 운용자' 신설, 책임 재분배", en: "Korea unveils AI Basic Act reform proposals: new 'AI operator' role, duties reallocated" },
+    summary: { ko: "전문가 연구반 안은 사업자를 모델 개발자, 시스템 개발자, 제품·서비스 제공자로 나누고, 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 두어 고지와 사람의 감독을 맡기는 내용입니다. 딥페이크 표시는 게시·유통 단계까지 넓힙니다. 정부 확정안이 아니며, 계도기간 연장 여부도 정해지지 않았습니다.", en: "An expert group's proposals split businesses into model developers, system developers and product or service providers, and add an 'AI operator' role for hospitals, banks and hiring companies that use high-impact AI to decide about people, with notice and human-oversight duties. Deepfake labelling would extend to posting and distribution. This is not a final government bill, and no decision has been made on extending the grace period." },
+    impact: { ko: "확정되면 고영향 AI를 업무에 쓰는 병원·은행·채용 기업도 고지와 사람의 감독 의무를 지게 되므로, 입법 과정을 지켜봐야 합니다.", en: "If adopted, hospitals, banks and employers using high-impact AI would take on notice and oversight duties themselves, so they should follow the legislative process." },
+    source: { name: "아시아경제", url: "https://view.asiae.co.kr/article/2026121618423120220" }
+  },
+  {
+    id: "eu-2026-12-ropa", date: "2026-12-11", region: "europe", category: "law", importance: 2,
+    title: { ko: "EU, 직원 1,000명 미만 조직의 GDPR 처리기록 의무 완화 확정", en: "EU eases GDPR record-keeping for organisations under 1,000 staff" },
+    summary: { ko: "이사회가 '옴니버스 IV'를 최종 승인했습니다. 직원 1,000명 미만 조직은 고위험 처리 등 일부 경우를 빼고 처리활동 기록 의무(GDPR 제30조)에서 면제됩니다. 관보 게재 20일 뒤 발효되며, 게재일은 아직 확인되지 않았습니다.", en: "The Council gave final approval to Omnibus IV. Organisations with fewer than 1,000 employees will be exempt from keeping processing records (GDPR Article 30), except in cases such as high-risk processing. It enters into force 20 days after publication in the Official Journal, a date not yet confirmed." },
+    source: { name: "PPC Land", url: "https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/" }
+  },
+  {
     id: "uk-2026-12-tenyear", date: "2026-12-17", reg: "uk-approach", region: "europe", category: "policy", importance: 1,
     title: { ko: "영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진", en: "UK ten-year plan promises a public register of police AI tools" },
     summary: { ko: "정부는 'Hope for Britain' 계획에서 경찰이 쓰는 모든 AI 도구를 공개 등록부에 올리고 얼굴인식의 법적 근거를 더 명확히 하겠다고 밝혔습니다. AI 전략도 곧 내놓을 예정이지만, 포괄적 AI법은 언급하지 않았습니다.", en: "The 'Hope for Britain' plan commits to a public register of every AI tool the police use and a clearer legal framework for facial recognition. An AI Strategy is to follow shortly; the announcement does not mention a general AI law." },

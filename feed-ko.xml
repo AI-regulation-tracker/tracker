@@ -8,6 +8,14 @@
     <language>ko</language>
     <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>🇰🇷 과기정통부, AI기본법 개선안 공개: 'AI 운용자' 신설, 책임 재분배</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-12-reform</link>
+      <guid isPermaLink="false">kr-2026-12-reform</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (AI기본법)</category>
+      <description><![CDATA[<p>전문가 연구반 안은 사업자를 모델 개발자, 시스템 개발자, 제품·서비스 제공자로 나누고, 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 두어 고지와 사람의 감독을 맡기는 내용입니다. 딥페이크 표시는 게시·유통 단계까지 넓힙니다. 정부 확정안이 아니며, 계도기간 연장 여부도 정해지지 않았습니다.</p><p><b>왜 중요한가:</b> 확정되면 고영향 AI를 업무에 쓰는 병원·은행·채용 기업도 고지와 사람의 감독 의무를 지게 되므로, 입법 과정을 지켜봐야 합니다.</p><p>출처: <a href="https://view.asiae.co.kr/article/2026121618423120220">아시아경제</a></p>]]></description>
+    </item>
+    <item>
       <title>🇬🇧 영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-tenyear</link>
       <guid isPermaLink="false">uk-2026-12-tenyear</guid>
@@ -66,6 +74,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <category>영국 AI 규제 접근법</category>
       <description><![CDATA[<p>AI가 중요한 공공서비스 결정에 실질적으로 쓰이면 당사자가 그 사실을 알고, 이해할 수 있는 설명을 듣고, 잘못을 바로잡아 줄 담당자와 연락할 수 있어야 한다고 밝혔습니다. 12월 17일 발표될 '영국을 위한 계획(Plan for Britain)'에 담길 정책 방향으로, 입법 계획은 언급되지 않았습니다.</p><p>출처: <a href="https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy">GOV.UK</a></p>]]></description>
+    </item>
+    <item>
+      <title>EU, 직원 1,000명 미만 조직의 GDPR 처리기록 의무 완화 확정</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-ropa</link>
+      <guid isPermaLink="false">eu-2026-12-ropa</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>이사회가 '옴니버스 IV'를 최종 승인했습니다. 직원 1,000명 미만 조직은 고위험 처리 등 일부 경우를 빼고 처리활동 기록 의무(GDPR 제30조)에서 면제됩니다. 관보 게재 20일 뒤 발효되며, 게재일은 아직 확인되지 않았습니다.</p><p>출처: <a href="https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/">PPC Land</a></p>]]></description>
     </item>
     <item>
       <title>호주, 개인정보처리방침에 자동화 의사결정 공개 의무 시행</title>
@@ -376,22 +391,6 @@
       <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
       <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
       <description><![CDATA[<p>'그레이트 아메리칸 AI법' 초안은 프런티어 모델 안전 규정과 함께, AI 모델 개발을 직접 규율하는 주법을 3년간 선점합니다.</p><p>출처: <a href="https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/">FPF</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 코네티컷주, AI 챗봇·채용 AI 규율하는 종합법 제정</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ct-2026-06-sb5</link>
-      <guid isPermaLink="false">us-ct-2026-06-sb5</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>코네티컷 온라인 안전·AI법 (SB 5)</category>
-      <description><![CDATA[<p>AI 동반자 챗봇은 2027년 1월 1일부터 자해 위험 신호에 대응하는 절차와 AI 고지를 갖춰야 합니다. 채용 등 고용 결정에 쓰는 AI의 고지 의무는 2027년 10월 1일부터 적용됩니다.</p><p>출처: <a href="https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US">Connecticut Governor</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 트럼프, 프런티어 AI 보안 행정명령 14409호 서명</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-eo14409</link>
-      <guid isPermaLink="false">us-2026-06-eo14409</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
-      <description><![CDATA[<p>개발사가 원하면 신모델을 다른 협력사에 내놓기 최대 30일 전에 정부에 먼저 제공하는 자율 체계를 만들도록 했습니다. 의무 허가나 사전 승인 제도는 두지 않는다고 못 박았습니다.</p><p><b>왜 중요한가:</b> 프런티어 모델 개발사가 대상이며 참여는 자율이므로, 법적 의무는 여전히 캘리포니아·뉴욕·일리노이 등 주법을 기준으로 확인해야 합니다.</p><p>출처: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
     </item>
   </channel>
 </rss>
