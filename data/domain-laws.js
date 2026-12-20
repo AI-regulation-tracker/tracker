@@ -41,7 +41,7 @@ window.DOM_LAWS = [
     source: { name: "EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" } },
   { j: "eu", kind: "privacy", law: { ko: "GDPR", en: "GDPR" }, ref: { ko: "제30조", en: "Art. 30" },
     duties: ["docs"], when: [["pdata"]],
-    note: { ko: "처리활동 기록을 작성·유지해야 합니다.", en: "Records of processing activities must be kept." },
+    note: { ko: "처리활동 기록을 작성·유지해야 합니다. 2026년 12월 11일 승인된 개정(옴니버스 IV)이 발효되면 직원 1,000명 미만 조직은 고위험 처리 등을 빼고 면제됩니다.", en: "Records of processing activities must be kept. Once the amendment approved on 11 Dec 2026 (Omnibus IV) enters into force, organisations under 1,000 employees will be exempt except in cases such as high-risk processing." },
     source: { name: "EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" } },
   { j: "eu", kind: "privacy", law: { ko: "GDPR", en: "GDPR" }, ref: { ko: "제27조", en: "Art. 27" },
     duties: ["rep"], when: [["pdata", "foreign"]],

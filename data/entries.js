@@ -30,6 +30,12 @@ window.TRACKER_META = {
 };
 window.TRACKER_ENTRIES = [
   {
+    id: "eu-2026-12-ropa", date: "2026-12-11", region: "europe", category: "law", importance: 2,
+    title: { ko: "EU, 직원 1,000명 미만 조직의 GDPR 처리기록 의무 완화 확정", en: "EU eases GDPR record-keeping for organisations under 1,000 staff" },
+    summary: { ko: "이사회가 '옴니버스 IV'를 최종 승인했습니다. 직원 1,000명 미만 조직은 고위험 처리 등 일부 경우를 빼고 처리활동 기록 의무(GDPR 제30조)에서 면제됩니다. 관보 게재 20일 뒤 발효되며, 게재일은 아직 확인되지 않았습니다.", en: "The Council gave final approval to Omnibus IV. Organisations with fewer than 1,000 employees will be exempt from keeping processing records (GDPR Article 30), except in cases such as high-risk processing. It enters into force 20 days after publication in the Official Journal, a date not yet confirmed." },
+    source: { name: "PPC Land", url: "https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/" }
+  },
+  {
     id: "kr-2026-12-hearing", date: "2026-12-18", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
     title: { ko: "과기정통부, AI기본법 제도개선 공청회 개최: 'AI 운용자' 신설안 공개", en: "Korea holds public hearing on AI Basic Act reform, proposes new 'AI operator' role" },
     summary: { ko: "전문가 49명의 연구반이 마련한 개선안은 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 정해 당사자 고지와 사람의 관리·감독을 맡기고, 업무상 딥페이크를 게시하는 사람에게도 표시 의무를 지우며, 고성능 AI 개발사에 중대 안전사고 보고 의무를 두는 내용입니다. 확정된 개정안은 아니며, 정부는 과태료 계도기간 연장 여부를 아직 정하지 않았다고 밝혔습니다.", en: "An expert group of 49 proposed an 'AI operator' role for hospitals, banks and employers that use high-impact AI to decide about people, who would have to tell those affected and keep humans overseeing the results. People who post deepfakes in the course of business would have to label them, and developers of high-performance AI would report serious safety incidents. This is not a final bill, and the government said it has not decided whether to extend the fine grace period." },

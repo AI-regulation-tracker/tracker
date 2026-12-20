@@ -91,6 +91,13 @@
       <description><![CDATA[<p>AI가 중요한 공공서비스 결정에 실질적으로 쓰이면 당사자가 그 사실을 알고, 이해할 수 있는 설명을 듣고, 잘못을 바로잡아 줄 담당자와 연락할 수 있어야 한다고 밝혔습니다. 12월 17일 발표될 '영국을 위한 계획(Plan for Britain)'에 담길 정책 방향으로, 입법 계획은 언급되지 않았습니다.</p><p>출처: <a href="https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy">GOV.UK</a></p>]]></description>
     </item>
     <item>
+      <title>EU, 직원 1,000명 미만 조직의 GDPR 처리기록 의무 완화 확정</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-ropa</link>
+      <guid isPermaLink="false">eu-2026-12-ropa</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>이사회가 '옴니버스 IV'를 최종 승인했습니다. 직원 1,000명 미만 조직은 고위험 처리 등 일부 경우를 빼고 처리활동 기록 의무(GDPR 제30조)에서 면제됩니다. 관보 게재 20일 뒤 발효되며, 게재일은 아직 확인되지 않았습니다.</p><p>출처: <a href="https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
       <title>호주, 개인정보처리방침에 자동화 의사결정 공개 의무 시행</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/au-2026-12-adm</link>
       <guid isPermaLink="false">au-2026-12-adm</guid>
@@ -383,14 +390,6 @@
       <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
       <category>캐나다 AI 정책: AIDA 폐기와 'AI for All' 전략</category>
       <description><![CDATA[<p>법적 효과나 그에 준하는 영향을 주는 자동화 결정을 요청에 따라 설명하고, 사람이 다시 검토할 수 있게 하는 내용입니다. 11월 30일 하원 2독회 토론이 시작됐으며 아직 법이 아닙니다.</p><p>출처: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-36">Parliament of Canada</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇦 캐나다, 국가 AI 전략 'AI for All' 발표</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/ca-2026-06-strategy</link>
-      <guid isPermaLink="false">ca-2026-06-strategy</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
-      <category>캐나다 AI 정책: AIDA 폐기와 'AI for All' 전략</category>
-      <description><![CDATA[<p>AIDA 폐기 후 공백을 메우는 전략으로, 포괄적 AI법 대신 개인정보·아동 보호 입법을 예고했습니다.</p><p>출처: <a href="https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy">Baker McKenzie</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -91,6 +91,13 @@
       <description><![CDATA[<p>Where AI plays a material part in an important public-service decision, people should know, get an explanation they can understand and be able to reach someone who can fix a mistake. This is policy for the Plan for Britain, due on 17 December; the announcement mentions no legislation.</p><p>Source: <a href="https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy">GOV.UK</a></p>]]></description>
     </item>
     <item>
+      <title>EU eases GDPR record-keeping for organisations under 1,000 staff</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-12-ropa</link>
+      <guid isPermaLink="false">eu-2026-12-ropa</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>The Council gave final approval to Omnibus IV. Organisations with fewer than 1,000 employees will be exempt from keeping processing records (GDPR Article 30), except in cases such as high-risk processing. It enters into force 20 days after publication in the Official Journal, a date not yet confirmed.</p><p>Source: <a href="https://ppc.land/eu-ministers-clear-gdpr-records-exemption-for-firms-under-1-000-staff/">PPC Land</a></p>]]></description>
+    </item>
+    <item>
       <title>Australia: privacy policies must now disclose automated decision-making</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/au-2026-12-adm</link>
       <guid isPermaLink="false">au-2026-12-adm</guid>
@@ -383,14 +390,6 @@
       <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
       <category>Canada: AIDA abandoned, 'AI for All' strategy</category>
       <description><![CDATA[<p>Organisations would have to explain automated decisions with legal or similarly significant effects on request and allow human review. Second-reading debate began on 30 November; it is not law.</p><p>Source: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-36">Parliament of Canada</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇦 Canada launches 'AI for All' national AI strategy</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/ca-2026-06-strategy</link>
-      <guid isPermaLink="false">ca-2026-06-strategy</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
-      <category>Canada: AIDA abandoned, 'AI for All' strategy</category>
-      <description><![CDATA[<p>The strategy fills the gap left by AIDA, promising privacy and child-protection laws rather than a comprehensive AI act.</p><p>Source: <a href="https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy">Baker McKenzie</a></p>]]></description>
     </item>
   </channel>
 </rss>
