@@ -235,19 +235,21 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-07-21", ko: "개정법 시행: 공공조달 우대, AI 제품·서비스 확인제 신설", en: "Amended act applies: public-procurement preference and an AI product/service confirmation scheme" },
       { date: "2026-08-21", ko: "'대한민국 인공지능 윤리원칙' 제정 (자율 규범)", en: "National AI ethics principles adopted (voluntary)" },
       { date: "2026-10-20", ko: "개정법 공포: 공공 재원 학습데이터 제공 의무 (제15조의2)", en: "Amendment promulgated: publicly funded training data must be shared (Art. 15-2)" },
-      { date: "2026-12-18", ko: "AI기본법 개정 공청회 예정 (서울 포스트타워)", en: "Public hearing on revising the act scheduled (Seoul)" },
+      { date: "2026-12-18", ko: "제도개선 공청회 개최: 'AI 운용자' 신설, 딥페이크 게시자 표시, 고성능 AI 중대사고 보고 등 연구반 안 공개 (확정 전)", en: "Public hearing on reform: expert group proposes an 'AI operator' role, labelling by business deepfake posters and serious-incident reporting for high-performance AI (not final)" },
       { date: "2027-01-22", ko: "과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Fine grace period expected to end (extension under review; TBC)" },
       { date: "2027-04-21", ko: "학습데이터 제공 의무 시행", en: "Training-data sharing duty applies" }
     ],
     latest: {
-      ko: "과기정통부는 내년 초 끝나는 과태료 계도기간을 늘릴지 검토하고 있지만, 연장 여부와 기간은 아직 정하지 않았습니다. 12월 18일 공청회에서 고영향 AI 판단 기준 등 제도 개선안을 내놓을 예정입니다.",
-      en: "MSIT is weighing whether to extend the fine grace period that ends early next year, but has not decided whether or for how long. A public hearing is scheduled for 18 December on revisions, including how high-impact AI is defined."
+      ko: "과기정통부는 12월 18일 공청회에서 연구반 개선안을 공개했습니다. 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 정해 고지와 사람의 감독을 맡기고, 업무상 딥페이크 게시자 표시 의무, 고성능 AI 중대 안전사고 보고, 자율규약 이행 시 의무 이행 추정 등을 담았습니다. 확정안은 아니며, 내년 상반기 추가 공청회와 국회 협의를 거칠 예정입니다. 과태료 계도기간 연장 여부는 아직 정하지 않았습니다.",
+      en: "At a public hearing on 18 December, MSIT presented an expert group's proposals: an 'AI operator' role for hospitals, banks and employers that use high-impact AI to decide about people, with notice and human-oversight duties; labelling by those who post deepfakes in the course of business; serious-incident reporting for high-performance AI; and presumed compliance for firms that follow approved self-regulatory codes. These are not final; a further hearing is planned for the first half of next year, followed by talks with the National Assembly. No decision has been made on extending the fine grace period."
     },
     sources: [
       { name: "법률신문 — 학습데이터 개정 (대륙아주)", url: "https://www.lawtimes.co.kr/news/articleView.html?idxno=228919" },
       { name: "김·장 — AI 윤리원칙", url: "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=35698" },
       { name: "Korea.net — grace period", url: "https://www.korea.net/NewsFocus/policies/view?articleId=286183" },
       { name: "법률신문 — 시행령 개정 (화우)", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727" },
+      { name: "AI타임스 — 제도개선 공청회 (2026.12.18)", url: "https://www.aitimes.com/news/articleView.html?idxno=218615" },
+      { name: "ZDNet Korea — 공청회 쟁점·계도기간 (2026.12.18)", url: "https://zdnet.co.kr/view/?no=20261218171729" },
       { name: "디지털투데이 — 계도기간 연장 검토 (2026.12)", url: "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720018" },
       { name: "시사저널e — 12월 공청회 (2026.11)", url: "https://www.sisajournal-e.com/news/articleView.html?idxno=425423" },
       { name: "ZDNet Korea — 하위법령 정비 (2026.11)", url: "https://zdnet.co.kr/view?no=20261116144303" },
@@ -1077,13 +1079,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-03", ko: "정부안 PL 6237/2025 병합", en: "Government bill PL 6237/2025 attached" },
       { date: "2026-05-27", ko: "예정됐던 본회의 표결 무산", en: "Planned plenary vote does not happen" },
       { date: "2026-12-15", ko: "하원 본회의 안건에 포함 (당일 표결은 없었음)", en: "Placed on the Chamber's plenary agenda (not voted that day)" },
-      { date: "2026-12-16", ko: "하원, 긴급 처리 가결 (찬성 298, 반대 154). 법안 표결은 아직", en: "Chamber approves urgency, 298 to 154; the bill itself is not yet voted on" }
+      { date: "2026-12-16", ko: "하원, 긴급 처리 가결 (찬성 298, 반대 154). 법안 표결은 아직", en: "Chamber approves urgency, 298 to 154; the bill itself is not yet voted on" },
+      { date: "2026-12-17", ko: "예정된 표결이 미뤄짐. 상원의장, 12월 21일 처리 예고", en: "Planned vote slips; Senate President says it will be taken up on 21 December" }
     ],
     latest: {
-      ko: "하원이 2026년 12월 16일 긴급 처리 요청을 찬성 298, 반대 154로 통과시켜 본회의에서 바로 표결할 수 있게 됐습니다. 보고관 의견서는 아직 제출되지 않았고 법안 표결일도 정해지지 않았습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
-      en: "The Chamber approved urgency on 16 December 2026 by 298 votes to 154, so the bill can go straight to a plenary vote. The rapporteur's report had not been filed and no date is set for that vote. If deputies change the text, it goes back to the Senate."
+      ko: "하원이 2026년 12월 16일 긴급 처리 요청을 찬성 298, 반대 154로 통과시켜 본회의에서 바로 표결할 수 있게 됐습니다. 12월 17일로 잡혔던 표결은 의회 합동회의가 길어지며 미뤄졌고, 다비 아우콜룸브리 상원의장은 21일(월) 처리하겠다고 밝혔습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
+      en: "The Chamber approved urgency on 16 December 2026 by 298 votes to 154, so the bill can go straight to a plenary vote. A vote planned for 17 December slipped after a joint session of Congress ran long; Senate President Davi Alcolumbre said it would be taken up on Monday, 21 December. If deputies change the text, it goes back to the Senate."
     },
     sources: [
+      { name: "Mobile Time — vote postponed (Dec 2026)", url: "https://mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia" },
       { name: "Congresso em Foco — urgency approved (Dec 2026)", url: "https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia" },
       { name: "Câmara dos Deputados — plenary agenda (Dec 2026)", url: "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher" },
       { name: "TozziniFreire — without a legal framework (Aug 2026)", url: "https://tozzinifreire.com.br/en/artigos/sem-marco-legal-anpd-e-setores-avancam-na-regulacao-da-ia" },

@@ -3,9 +3,9 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-18",
+  lastUpdated: "2026-12-21",
   deadlines: [
-    { date: "2026-12-18", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 개정 공청회 (서울 포스트타워)", en: "Public hearing on revising Korea's AI Basic Act (Seoul)" } },
+    { date: "2026-12-21", label: { ko: "펜실베이니아 AI 기만광고법 시행", en: "Pennsylvania AI Deceptive Advertising Act takes effect" } },
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
     { date: "2027-01-01", reg: "us-il-sb315", label: { ko: "일리노이 AI 안전조치법 시행", en: "Illinois AI Safety Measures Act takes effect" } },
@@ -29,6 +29,25 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "kr-2026-12-hearing", date: "2026-12-18", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
+    title: { ko: "과기정통부, AI기본법 제도개선 공청회 개최: 'AI 운용자' 신설안 공개", en: "Korea holds public hearing on AI Basic Act reform, proposes new 'AI operator' role" },
+    summary: { ko: "전문가 49명의 연구반이 마련한 개선안은 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 정해 당사자 고지와 사람의 관리·감독을 맡기고, 업무상 딥페이크를 게시하는 사람에게도 표시 의무를 지우며, 고성능 AI 개발사에 중대 안전사고 보고 의무를 두는 내용입니다. 확정된 개정안은 아니며, 정부는 과태료 계도기간 연장 여부를 아직 정하지 않았다고 밝혔습니다.", en: "An expert group of 49 proposed an 'AI operator' role for hospitals, banks and employers that use high-impact AI to decide about people, who would have to tell those affected and keep humans overseeing the results. People who post deepfakes in the course of business would have to label them, and developers of high-performance AI would report serious safety incidents. This is not a final bill, and the government said it has not decided whether to extend the fine grace period." },
+    impact: { ko: "확정되면 고영향 AI를 업무에 쓰는 병원·은행·채용 기업도 고지와 감독 의무를 지게 되므로, 내년 상반기로 예정된 추가 공청회와 국회 논의를 지켜봐야 합니다.", en: "If adopted, hospitals, banks and employers using high-impact AI would carry notice and oversight duties themselves, so they should follow the further hearing planned for the first half of next year and the bill talks with the National Assembly." },
+    source: { name: "AI타임스", url: "https://www.aitimes.com/news/articleView.html?idxno=218615" }
+  },
+  {
+    id: "us-2026-12-pa-ads", date: "2026-12-21", region: "americas", category: "law", importance: 2,
+    title: { ko: "미국 펜실베이니아주, AI 기만광고법 시행", en: "Pennsylvania's AI Deceptive Advertising Act takes effect" },
+    summary: { ko: "AI로 만들거나 크게 고친 이미지·영상·음성을 써서 상품·서비스에 대해 소비자를 오인하게 하는 광고는 AI로 생성·수정한 콘텐츠라는 사실을 분명히 밝혀야 합니다(SB 806). 명백한 허구, 패러디·풍자, 텍스트만 있는 광고는 예외이며, 위반 시 법원이 최대 3,000달러의 민사벌금을 부과할 수 있습니다.", en: "Ads that use AI-generated or significantly AI-modified content in a way that gives consumers a false impression of the goods or services must clearly say the content was made or changed with AI (SB 806). Evidently fictional content, parody and satire, and text-only content are exempt; courts can impose civil fines of up to $3,000." },
+    source: { name: "Covington — Inside Global Tech", url: "https://www.insideglobaltech.com/2026/11/09/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/" }
+  },
+  {
+    id: "br-2026-12-postponed", date: "2026-12-17", reg: "br-pl-2338", region: "americas", category: "law", importance: 1,
+    title: { ko: "브라질 AI 법안 하원 표결, 12월 21일로 연기", en: "Brazil's Chamber pushes AI bill vote to 21 December" },
+    summary: { ko: "12월 17일 예정됐던 PL 2338/2023 표결이 의회 합동회의가 길어지면서 미뤄졌고, 다비 아우콜룸브리 상원의장이 21일(월) 하원과 상원에서 다루기로 했다고 밝혔습니다. 이 글을 쓰는 시점에 표결은 이뤄지지 않았습니다.", en: "The vote on PL 2338/2023 planned for 17 December slipped after a joint session of Congress ran long; Senate President Davi Alcolumbre said both houses would take it up on Monday, 21 December. No vote had taken place at the time of writing." },
+    source: { name: "Mobile Time", url: "https://mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia" }
+  },
   {
     id: "uk-2026-12-tenyear", date: "2026-12-17", reg: "uk-approach", region: "europe", category: "policy", importance: 1,
     title: { ko: "영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진", en: "UK ten-year plan promises a public register of police AI tools" },

@@ -6,7 +6,30 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Pennsylvania's AI Deceptive Advertising Act takes effect</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-pa-ads</link>
+      <guid isPermaLink="false">us-2026-12-pa-ads</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Ads that use AI-generated or significantly AI-modified content in a way that gives consumers a false impression of the goods or services must clearly say the content was made or changed with AI (SB 806). Evidently fictional content, parody and satire, and text-only content are exempt; courts can impose civil fines of up to $3,000.</p><p>Source: <a href="https://www.insideglobaltech.com/2026/11/09/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/">Covington — Inside Global Tech</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇰🇷 Korea holds public hearing on AI Basic Act reform, proposes new 'AI operator' role</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-12-hearing</link>
+      <guid isPermaLink="false">kr-2026-12-hearing</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
+      <description><![CDATA[<p>An expert group of 49 proposed an 'AI operator' role for hospitals, banks and employers that use high-impact AI to decide about people, who would have to tell those affected and keep humans overseeing the results. People who post deepfakes in the course of business would have to label them, and developers of high-performance AI would report serious safety incidents. This is not a final bill, and the government said it has not decided whether to extend the fine grace period.</p><p><b>Why it matters:</b> If adopted, hospitals, banks and employers using high-impact AI would carry notice and oversight duties themselves, so they should follow the further hearing planned for the first half of next year and the bill talks with the National Assembly.</p><p>Source: <a href="https://www.aitimes.com/news/articleView.html?idxno=218615">AI타임스</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 Brazil's Chamber pushes AI bill vote to 21 December</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-postponed</link>
+      <guid isPermaLink="false">br-2026-12-postponed</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Brazil AI Bill (PL 2338/2023)</category>
+      <description><![CDATA[<p>The vote on PL 2338/2023 planned for 17 December slipped after a joint session of Congress ran long; Senate President Davi Alcolumbre said both houses would take it up on Monday, 21 December. No vote had taken place at the time of writing.</p><p>Source: <a href="https://mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia">Mobile Time</a></p>]]></description>
+    </item>
     <item>
       <title>🇬🇧 UK ten-year plan promises a public register of police AI tools</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-tenyear</link>
@@ -368,30 +391,6 @@
       <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
       <category>Canada: AIDA abandoned, 'AI for All' strategy</category>
       <description><![CDATA[<p>The strategy fills the gap left by AIDA, promising privacy and child-protection laws rather than a comprehensive AI act.</p><p>Source: <a href="https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy">Baker McKenzie</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 Bipartisan US House draft would preempt state AI laws for three years</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-gaaia</link>
-      <guid isPermaLink="false">us-2026-06-gaaia</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
-      <category>Executive Order 14365: National Policy Framework for AI</category>
-      <description><![CDATA[<p>The Great American AI Act draft pairs frontier-model safety rules with a three-year preemption of state laws that regulate AI model development.</p><p>Source: <a href="https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/">FPF</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 Connecticut enacts broad law on AI companions and AI in hiring</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ct-2026-06-sb5</link>
-      <guid isPermaLink="false">us-ct-2026-06-sb5</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>Connecticut online safety and AI law (SB 5)</category>
-      <description><![CDATA[<p>From 1 January 2027, AI companion chatbots need protocols for signs of self-harm and must disclose they are AI. Notice duties for AI used in employment decisions apply from 1 October 2027.</p><p>Source: <a href="https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US">Connecticut Governor</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 Trump signs EO 14409 on frontier AI security</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-eo14409</link>
-      <guid isPermaLink="false">us-2026-06-eo14409</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>Executive Order 14365: National Policy Framework for AI</category>
-      <description><![CDATA[<p>It calls for a voluntary framework under which developers can give the government access to new frontier models up to 30 days before other trusted partners. It states that it creates no mandatory licensing or pre-clearance.</p><p><b>Why it matters:</b> It concerns frontier developers and is optional, so binding duties still come from state laws such as those of California, New York and Illinois.</p><p>Source: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
     </item>
   </channel>
 </rss>

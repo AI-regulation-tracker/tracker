@@ -6,7 +6,30 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>미국 펜실베이니아주, AI 기만광고법 시행</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-pa-ads</link>
+      <guid isPermaLink="false">us-2026-12-pa-ads</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>AI로 만들거나 크게 고친 이미지·영상·음성을 써서 상품·서비스에 대해 소비자를 오인하게 하는 광고는 AI로 생성·수정한 콘텐츠라는 사실을 분명히 밝혀야 합니다(SB 806). 명백한 허구, 패러디·풍자, 텍스트만 있는 광고는 예외이며, 위반 시 법원이 최대 3,000달러의 민사벌금을 부과할 수 있습니다.</p><p>출처: <a href="https://www.insideglobaltech.com/2026/11/09/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/">Covington — Inside Global Tech</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇰🇷 과기정통부, AI기본법 제도개선 공청회 개최: 'AI 운용자' 신설안 공개</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-12-hearing</link>
+      <guid isPermaLink="false">kr-2026-12-hearing</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (AI기본법)</category>
+      <description><![CDATA[<p>전문가 49명의 연구반이 마련한 개선안은 고영향 AI로 사람에 관한 결정을 내리는 병원·은행·채용 기업을 'AI 운용자'로 정해 당사자 고지와 사람의 관리·감독을 맡기고, 업무상 딥페이크를 게시하는 사람에게도 표시 의무를 지우며, 고성능 AI 개발사에 중대 안전사고 보고 의무를 두는 내용입니다. 확정된 개정안은 아니며, 정부는 과태료 계도기간 연장 여부를 아직 정하지 않았다고 밝혔습니다.</p><p><b>왜 중요한가:</b> 확정되면 고영향 AI를 업무에 쓰는 병원·은행·채용 기업도 고지와 감독 의무를 지게 되므로, 내년 상반기로 예정된 추가 공청회와 국회 논의를 지켜봐야 합니다.</p><p>출처: <a href="https://www.aitimes.com/news/articleView.html?idxno=218615">AI타임스</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇧🇷 브라질 AI 법안 하원 표결, 12월 21일로 연기</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/br-2026-12-postponed</link>
+      <guid isPermaLink="false">br-2026-12-postponed</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>브라질 AI 법안 (PL 2338/2023)</category>
+      <description><![CDATA[<p>12월 17일 예정됐던 PL 2338/2023 표결이 의회 합동회의가 길어지면서 미뤄졌고, 다비 아우콜룸브리 상원의장이 21일(월) 하원과 상원에서 다루기로 했다고 밝혔습니다. 이 글을 쓰는 시점에 표결은 이뤄지지 않았습니다.</p><p>출처: <a href="https://mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia">Mobile Time</a></p>]]></description>
+    </item>
     <item>
       <title>🇬🇧 영국 10개년 계획 발표: 경찰 AI 도구 공개 등록부 추진</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/uk-2026-12-tenyear</link>
@@ -368,30 +391,6 @@
       <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
       <category>캐나다 AI 정책: AIDA 폐기와 'AI for All' 전략</category>
       <description><![CDATA[<p>AIDA 폐기 후 공백을 메우는 전략으로, 포괄적 AI법 대신 개인정보·아동 보호 입법을 예고했습니다.</p><p>출처: <a href="https://www.bakermckenzie.com/en/insight/publications/2026/06/canada-federal-government-releases-refreshed-national-ai-strategy">Baker McKenzie</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 미 하원, 주 AI법 3년 선점 담은 초당적 법안 초안 공개</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-gaaia</link>
-      <guid isPermaLink="false">us-2026-06-gaaia</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
-      <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
-      <description><![CDATA[<p>'그레이트 아메리칸 AI법' 초안은 프런티어 모델 안전 규정과 함께, AI 모델 개발을 직접 규율하는 주법을 3년간 선점합니다.</p><p>출처: <a href="https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/">FPF</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 코네티컷주, AI 챗봇·채용 AI 규율하는 종합법 제정</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-ct-2026-06-sb5</link>
-      <guid isPermaLink="false">us-ct-2026-06-sb5</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>코네티컷 온라인 안전·AI법 (SB 5)</category>
-      <description><![CDATA[<p>AI 동반자 챗봇은 2027년 1월 1일부터 자해 위험 신호에 대응하는 절차와 AI 고지를 갖춰야 합니다. 채용 등 고용 결정에 쓰는 AI의 고지 의무는 2027년 10월 1일부터 적용됩니다.</p><p>출처: <a href="https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US">Connecticut Governor</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇺🇸 트럼프, 프런티어 AI 보안 행정명령 14409호 서명</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-06-eo14409</link>
-      <guid isPermaLink="false">us-2026-06-eo14409</guid>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
-      <description><![CDATA[<p>개발사가 원하면 신모델을 다른 협력사에 내놓기 최대 30일 전에 정부에 먼저 제공하는 자율 체계를 만들도록 했습니다. 의무 허가나 사전 승인 제도는 두지 않는다고 못 박았습니다.</p><p><b>왜 중요한가:</b> 프런티어 모델 개발사가 대상이며 참여는 자율이므로, 법적 의무는 여전히 캘리포니아·뉴욕·일리노이 등 주법을 기준으로 확인해야 합니다.</p><p>출처: <a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17">White House</a></p>]]></description>
     </item>
   </channel>
 </rss>
