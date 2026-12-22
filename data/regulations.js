@@ -689,14 +689,16 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-12-11", ko: "행정명령 14365호 서명", en: "EO 14365 signed" },
       { date: "2026-06-02", ko: "행정명령 14409호 서명: 프런티어 AI 보안, 자율 사전 제공 체계", en: "EO 14409 signed: frontier AI security and a voluntary early-access framework" },
       { date: "2026-06-04", ko: "초당적 '그레이트 아메리칸 AI법' 초안 공개 (주법 3년 선점 조항)", en: "Bipartisan Great American AI Act discussion draft (3-year preemption clause)" },
-      { date: "2026-11-18", ko: "백악관, 의회에 경량 규제 입법 청사진 제시", en: "White House sends Congress a light-touch legislative blueprint" }
+      { date: "2026-11-18", ko: "백악관, 의회에 경량 규제 입법 청사진 제시", en: "White House sends Congress a light-touch legislative blueprint" },
+      { date: "2026-12-22", ko: "백악관 AI 태스크포스, 기존 법 집행을 요구하는 메모 발표", en: "White House AI task force memo asks agencies to enforce existing laws on AI" }
     ],
     latest: {
-      ko: "행정부의 선점 시도는 법원에서 제동이 걸렸고, 초점이 의회로 옮겨갔습니다. 연방 선점 법안은 아직 통과되지 않았습니다.",
-      en: "The administration's preemption push stalled in court and the focus has shifted to Congress. No federal preemption law has passed."
+      ko: "행정부의 선점 시도는 법원에서 제동이 걸렸고, 초점이 의회로 옮겨갔습니다. 연방 선점 법안은 아직 통과되지 않았습니다. 2026년 12월 22일 백악관 AI 태스크포스는 각 기관에 기존 법으로 AI 위험을 단속하고 필요하면 규정 개정도 검토하라는 메모를 냈습니다.",
+      en: "The administration's preemption push stalled in court and the focus has shifted to Congress. No federal preemption law has passed. On 22 December 2026 the White House AI task force issued a memo asking agencies to use existing laws against AI risks and to consider updating rules where needed."
     },
     sources: [
       { name: "White House — EO 14409", url: "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/?ftag=YHF4eb9d17" },
+      { name: "Bloomberg Government — task force memo (Dec 2026)", url: "https://news.bgov.com/bloomberg-government-news/white-house-urges-agencies-to-enforce-weigh-updating-ai-rules" },
       { name: "GovInfo — EO 14365", url: "https://www.govinfo.gov/content/pkg/DCPD-202501186/html/DCPD-202501186.htm" },
       { name: "FPF — Great American AI Act", url: "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/" },
       { name: "Steptoe — Federal AI legislative tracker (Nov 2026)", url: "https://www.steptoe.com/a/web/u3UBoABYv2v3ehpGebnt9q/steptoe-federal-ai-legislative-tracker_november-2026.pdf" }
@@ -1021,15 +1023,17 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-04-27", ko: "연방 판사, 구법 집행 정지", en: "Federal magistrate judge stays enforcement of the old law" },
       { date: "2026-05-14", ko: "SB 26-189 서명, 구법 폐지·대체", en: "SB 26-189 signed, repealing and replacing the old law" },
       { date: "2026-12-09", ko: "법무부, 세부 규칙 최종본 제출", en: "Department of Law files final implementing rules" },
+      { date: "2026-12-11", ko: "법무장관, 시행 후 첫 3개월 집행 유예 방침 발표", en: "Attorney General says the ADMT Act will not be enforced for its first three months" },
       { date: "2027-01-01", ko: "새 법 시행", en: "New law takes effect" },
       { date: "2027-01-14", ko: "세부 규칙 시행 (예상)", en: "Implementing rules take effect (expected)" }
     ],
     latest: {
-      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했습니다.",
-      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026."
+      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했고, 법무장관은 12월 11일 시행 후 첫 3개월 동안은 집행하지 않겠다고 밝혔습니다.",
+      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026, and on 11 December the Attorney General said the ADMT Act will not be enforced for its first three months."
     },
     sources: [
       { name: "Colorado Attorney General — rulemaking", url: "https://coag.gov/ai/" },
+      { name: "Ogletree — rules take effect 14 Jan 2027 amid AG concerns (Dec 2026)", url: "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/" },
       { name: "Colorado General Assembly — SB 26-189", url: "https://leg.colorado.gov/bills/SB26-189" },
       { name: "Covington — Colorado ADMT rules (Dec 2026)", url: "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/" },
       { name: "DLA Piper — Colorado pulls back", url: "https://www.dlapiper.com/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation" },
@@ -1080,13 +1084,15 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-05-27", ko: "예정됐던 본회의 표결 무산", en: "Planned plenary vote does not happen" },
       { date: "2026-12-15", ko: "하원 본회의 안건에 포함 (당일 표결은 없었음)", en: "Placed on the Chamber's plenary agenda (not voted that day)" },
       { date: "2026-12-16", ko: "하원, 긴급 처리 가결 (찬성 298, 반대 154). 법안 표결은 아직", en: "Chamber approves urgency, 298 to 154; the bill itself is not yet voted on" },
-      { date: "2026-12-17", ko: "예정된 표결이 미뤄짐. 상원의장, 12월 21일 처리 예고", en: "Planned vote slips; Senate President says it will be taken up on 21 December" }
+      { date: "2026-12-17", ko: "예정된 표결이 미뤄짐. 상원의장, 12월 21일 처리 예고", en: "Planned vote slips; Senate President says it will be taken up on 21 December" },
+      { date: "2026-12-21", ko: "하원, 표결을 다시 미루고 2027년 2월에 다루기로", en: "Chamber delays the vote again, to February 2027" }
     ],
     latest: {
-      ko: "하원이 2026년 12월 16일 긴급 처리 요청을 찬성 298, 반대 154로 통과시켜 본회의에서 바로 표결할 수 있게 됐습니다. 12월 17일로 잡혔던 표결은 의회 합동회의가 길어지며 미뤄졌고, 다비 아우콜룸브리 상원의장은 21일(월) 처리하겠다고 밝혔습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
-      en: "The Chamber approved urgency on 16 December 2026 by 298 votes to 154, so the bill can go straight to a plenary vote. A vote planned for 17 December slipped after a joint session of Congress ran long; Senate President Davi Alcolumbre said it would be taken up on Monday, 21 December. If deputies change the text, it goes back to the Senate."
+      ko: "하원이 2026년 12월 16일 긴급 처리 요청을 찬성 298, 반대 154로 통과시켜 본회의에서 바로 표결할 수 있게 됐지만, 12월 17일과 21일 두 차례 표결이 미뤄졌습니다. 학습 데이터 저작권 보상과 과징금 수준 등을 두고 이견이 남아, 정기 회기가 재개되는 2027년 2월에 다루기로 했습니다. 하원이 내용을 고치면 상원이 다시 심의해야 합니다.",
+      en: "The Chamber approved urgency on 16 December 2026 by 298 votes to 154, so the bill can go straight to a plenary vote, but votes planned for 17 and 21 December were both put off. With disagreement over issues such as copyright payment for training data and the level of fines, deputies agreed to take it up in February 2027, when the regular session resumes. If deputies change the text, it goes back to the Senate."
     },
     sources: [
+      { name: "Metrópoles — vote moved to February 2027 (Dec 2026)", url: "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia" },
       { name: "Mobile Time — vote postponed (Dec 2026)", url: "https://mobiletime.com.br/noticias/18/12/2026/marco-legal-de-ia-adia" },
       { name: "Congresso em Foco — urgency approved (Dec 2026)", url: "https://www.congressoemfoco.com.br/noticia/132542/com-relatorio-pendente-camara-aprova-urgencia-ao-marco-legal-da-ia" },
       { name: "Câmara dos Deputados — plenary agenda (Dec 2026)", url: "https://www.camara.leg.br/noticias/1329503-camara-pode-votar-propostas-de-combate-a-violencia-contra-a-mulher" },

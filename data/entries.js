@@ -3,9 +3,8 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-21",
+  lastUpdated: "2026-12-23",
   deadlines: [
-    { date: "2026-12-21", label: { ko: "펜실베이니아 AI 기만광고법 시행", en: "Pennsylvania AI Deceptive Advertising Act takes effect" } },
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
     { date: "2027-01-01", reg: "us-il-sb315", label: { ko: "일리노이 AI 안전조치법 시행", en: "Illinois AI Safety Measures Act takes effect" } },
@@ -29,6 +28,30 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "us-2026-12-wh-memo", date: "2026-12-22", reg: "us-eo-14365", region: "americas", category: "policy", importance: 2,
+    title: { ko: "백악관 AI 태스크포스, 기존 법으로 AI 위험 단속하라는 메모 발표", en: "White House AI task force tells agencies to use existing laws against AI risks" },
+    summary: { ko: "새 규칙을 만들지는 않고, 아동·가족 보호, 사기·금융범죄, 사이버 공격·핵심 기반시설, 국가안보 등 분야에서 법무부·재무부·FTC 등이 이미 가진 권한을 적극 집행하라고 요구했습니다. FTC는 AI 성능·안전성에 관한 허위·과장 주장을 단속하게 되며, 메모는 필요하면 규정을 고치거나 새로 만드는 방안도 검토하라고 했습니다.", en: "The memo creates no new rules. It asks agencies such as the Justice Department, Treasury and the FTC to enforce the powers they already have on AI harms to children and families, fraud and financial crime, cyberattacks and critical infrastructure, and national security; the FTC is to act on false or misleading claims about AI performance or safety. It also asks agencies to consider updating rules or issuing new ones where needed." },
+    source: { name: "Bloomberg Government", url: "https://news.bgov.com/bloomberg-government-news/white-house-urges-agencies-to-enforce-weigh-updating-ai-rules" }
+  },
+  {
+    id: "br-2026-12-feb", date: "2026-12-21", reg: "br-pl-2338", region: "americas", category: "law", importance: 2,
+    title: { ko: "브라질 AI 법안 하원 표결, 2027년 2월로 다시 연기", en: "Brazil's Chamber delays the AI bill vote again, to February 2027" },
+    summary: { ko: "하원은 12월 21일 PL 2338/2023 표결을 다시 미루고, 정기 회기가 재개되는 2027년 2월에 다루기로 했습니다. 12월 들어 두 번째 연기로, 학습 데이터에 쓰인 저작물 보상 문제와 과징금 수준 등을 두고 이견이 남았습니다.", en: "On 21 December the Chamber of Deputies again put off its vote on PL 2338/2023 and agreed to take it up in February 2027, when the regular session resumes. It is the second delay this month, with disagreement remaining over issues such as paying rights holders for works used in AI training and the level of fines." },
+    source: { name: "Metrópoles", url: "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia" }
+  },
+  {
+    id: "us-2026-12-ny-provenance", date: "2026-12-20", region: "americas", category: "law", importance: 2,
+    title: { ko: "뉴욕주, AI 생성물 출처 메타데이터·학습 데이터 공개 법 서명", en: "New York signs laws on AI content metadata and training-data summaries" },
+    summary: { ko: "호컬 주지사가 두 법안에 서명했습니다. 디지털 콘텐츠 출처법(S6954B/A6540E)은 AI 제공자가 AI 생성물에 AI로 만들었다는 메타데이터를 넣도록 하고, 학습 데이터 투명성 법안(A6578B/S6955A)은 AI 개발사가 모델 개발에 쓴 데이터셋의 개요를 공개하도록 합니다.", en: "Governor Hochul signed two bills. The Digital Content Provenance Act (S6954B/A6540E) requires AI providers to include metadata showing that content is AI-generated, and the training-data transparency bill (A6578B/S6955A) requires AI developers to publish a high-level summary of the datasets used to build their models." },
+    source: { name: "New York Governor", url: "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency" }
+  },
+  {
+    id: "us-co-2026-12-pause", date: "2026-12-11", reg: "us-co-admt", region: "americas", category: "enforcement", importance: 2,
+    title: { ko: "콜로라도 법무장관, ADMT법 시행 후 첫 3개월은 집행하지 않기로", en: "Colorado attorney general will not enforce the ADMT Act for its first three months" },
+    summary: { ko: "와이저 법무장관은 법이 복잡해 준비할 시간이 필요하다며 시행 후 3개월 동안 집행하지 않겠다고 밝혔습니다. 또 ADMT법과 챗봇안전법이 정부기관과 학교에는 적용되지 않는 것으로 보인다며, 주의회에 두 법을 명확히 해 달라고 요청했습니다.", en: "Attorney General Phil Weiser said his office will not enforce the ADMT Act for the first three months after it takes effect, citing its complexity and the time businesses need to comply. He also said the ADMT Act and the Chatbot Safety Act do not appear to cover government bodies or schools, and asked lawmakers to clarify both laws." },
+    source: { name: "Ogletree Deakins", url: "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/" }
+  },
   {
     id: "kr-2026-12-hearing", date: "2026-12-18", reg: "kr-ai-basic-act", region: "asia", category: "policy", importance: 3,
     title: { ko: "과기정통부, AI기본법 제도개선 공청회 개최: 'AI 운용자' 신설안 공개", en: "Korea holds public hearing on AI Basic Act reform, proposes new 'AI operator' role" },
