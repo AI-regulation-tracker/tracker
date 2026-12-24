@@ -6,7 +6,14 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>네덜란드 법원, 메타 카메라 안경 판매 금지·AI 학습 이용 금지 결정</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/nl-2026-12-meta-glasses</link>
+      <guid isPermaLink="false">nl-2026-12-meta-glasses</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>암스테르담 지방법원은 12월 24일 Offlimits·The Firewall 재단과 소비자단체 Consumentenbond가 낸 가처분 사건에서, 카메라가 달린 메타 스마트 안경을 네덜란드에서 즉시 판매하지 못하게 하고 네덜란드 거주자를 찍은 녹화물을 AI 모델 학습에 쓰지 말라고 명령했습니다. 법원은 주변 사람이 모르게 촬영돼 개인정보가 대규모로 침해될 위험을 근거로 들었고, 위반 시 하루 10만 유로의 강제금을 정했습니다. 메타는 항소하겠다고 밝혔습니다.</p><p>출처: <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a></p>]]></description>
+    </item>
     <item>
       <title>🇺🇸 백악관 AI 태스크포스, 기존 법으로 AI 위험 단속하라는 메모 발표</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-wh-memo</link>
@@ -382,14 +389,6 @@
       <guid isPermaLink="false">eu-2026-07-edpb</guid>
       <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>개인정보가 포함된 웹 자료를 AI 학습용으로 수집할 때도 GDPR이 적용되며, 민감정보에는 일반적인 예외가 없다고 밝혔습니다. 의견 수렴은 10월 30일 끝났고, 아직 최종본은 아닙니다.</p><p>출처: <a href="https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en">EDPB</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇹🇼 대만 디지털발전부, AI 위험 분류 체계 발표</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/tw-2026-07-risk</link>
-      <guid isPermaLink="false">tw-2026-07-risk</guid>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
-      <category>대만 인공지능 기본법</category>
-      <description><![CDATA[<p>AI 기본법 제16조에 따라 위험을 3개 범주 20개 항목으로 나누고, 활용 현황 파악부터 대응까지 4단계 절차를 권고합니다. 각 부처가 분야별 규칙을 만들 때 참고하는 기준입니다.</p><p>출처: <a href="https://www.ithome.com.tw/news/177184">iThome</a></p>]]></description>
     </item>
   </channel>
 </rss>

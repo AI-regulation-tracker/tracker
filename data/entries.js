@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-23",
+  lastUpdated: "2026-12-25",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -28,6 +28,12 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "nl-2026-12-meta-glasses", date: "2026-12-24", region: "europe", category: "enforcement", importance: 2,
+    title: { ko: "네덜란드 법원, 메타 카메라 안경 판매 금지·AI 학습 이용 금지 결정", en: "Dutch court bans sales of Meta camera glasses and their use for AI training" },
+    summary: { ko: "암스테르담 지방법원은 12월 24일 Offlimits·The Firewall 재단과 소비자단체 Consumentenbond가 낸 가처분 사건에서, 카메라가 달린 메타 스마트 안경을 네덜란드에서 즉시 판매하지 못하게 하고 네덜란드 거주자를 찍은 녹화물을 AI 모델 학습에 쓰지 말라고 명령했습니다. 법원은 주변 사람이 모르게 촬영돼 개인정보가 대규모로 침해될 위험을 근거로 들었고, 위반 시 하루 10만 유로의 강제금을 정했습니다. 메타는 항소하겠다고 밝혔습니다.", en: "On 24 December the Amsterdam District Court, in summary proceedings brought by the Offlimits and The Firewall foundations and the consumer group Consumentenbond, ordered Meta to stop offering its camera-equipped smart glasses in the Netherlands with immediate effect and barred it from using recordings of people in the Netherlands to train AI models. The court pointed to the risk of large-scale privacy violations from filming bystanders without their knowledge and set penalties of €100,000 per day for non-compliance; Meta said it will appeal." },
+    source: { name: "TechCrunch", url: "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" }
+  },
   {
     id: "us-2026-12-wh-memo", date: "2026-12-22", reg: "us-eo-14365", region: "americas", category: "policy", importance: 2,
     title: { ko: "백악관 AI 태스크포스, 기존 법으로 AI 위험 단속하라는 메모 발표", en: "White House AI task force tells agencies to use existing laws against AI risks" },
