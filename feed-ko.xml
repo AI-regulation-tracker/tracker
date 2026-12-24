@@ -15,6 +15,13 @@
       <description><![CDATA[<p>암스테르담 지방법원은 12월 24일 Offlimits·The Firewall 재단과 소비자단체 Consumentenbond가 낸 가처분 사건에서, 카메라가 달린 메타 스마트 안경을 네덜란드에서 즉시 판매하지 못하게 하고 네덜란드 거주자를 찍은 녹화물을 AI 모델 학습에 쓰지 말라고 명령했습니다. 법원은 주변 사람이 모르게 촬영돼 개인정보가 대규모로 침해될 위험을 근거로 들었고, 위반 시 하루 10만 유로의 강제금을 정했습니다. 메타는 항소하겠다고 밝혔습니다.</p><p>출처: <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a></p>]]></description>
     </item>
     <item>
+      <title>뉴욕주, 대형 AI 데이터센터 신규 허가 중단 연장 법 서명</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-ny-datacenters</link>
+      <guid isPermaLink="false">us-2026-12-ny-datacenters</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>호컬 주지사가 '책임 있는 데이터센터 개발법'에 서명해 대형 데이터센터 신규 건설 중단을 2027년 말까지 연장했습니다. 주지사는 적용 기준을 36메가와트로 맞추는 수정안을 내년에 처리하는 조건으로 서명했습니다.</p><p>출처: <a href="https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill">WRVO</a></p>]]></description>
+    </item>
+    <item>
       <title>🇺🇸 백악관 AI 태스크포스, 기존 법으로 AI 위험 단속하라는 메모 발표</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-wh-memo</link>
       <guid isPermaLink="false">us-2026-12-wh-memo</guid>
@@ -382,13 +389,6 @@
       <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
       <category>일본 AI 추진법 (AI 관련 기술 연구개발·활용 추진법)</category>
       <description><![CDATA[<p>'AI 전환(AX)'과 신뢰할 수 있는 AI로 국가 경쟁력을 높이겠다는 방향을 제시했습니다.</p><p>출처: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
-    </item>
-    <item>
-      <title>EDPB, 생성형 AI 웹 스크래핑·익명화 지침 초안 채택</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-edpb</link>
-      <guid isPermaLink="false">eu-2026-07-edpb</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>개인정보가 포함된 웹 자료를 AI 학습용으로 수집할 때도 GDPR이 적용되며, 민감정보에는 일반적인 예외가 없다고 밝혔습니다. 의견 수렴은 10월 30일 끝났고, 아직 최종본은 아닙니다.</p><p>출처: <a href="https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en">EDPB</a></p>]]></description>
     </item>
   </channel>
 </rss>

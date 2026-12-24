@@ -29,6 +29,12 @@ window.TRACKER_META = {
 };
 window.TRACKER_ENTRIES = [
   {
+    id: "us-2026-12-ny-datacenters", date: "2026-12-23", region: "americas", category: "law", importance: 1,
+    title: { ko: "뉴욕주, 대형 AI 데이터센터 신규 허가 중단 연장 법 서명", en: "New York signs law extending its pause on large new data centers" },
+    summary: { ko: "호컬 주지사가 '책임 있는 데이터센터 개발법'에 서명해 대형 데이터센터 신규 건설 중단을 2027년 말까지 연장했습니다. 주지사는 적용 기준을 36메가와트로 맞추는 수정안을 내년에 처리하는 조건으로 서명했습니다.", en: "Governor Hochul signed the Responsible Data Center Development Act, extending the pause on building large new data centers through the end of 2027. She signed on condition that lawmakers pass an amendment next year setting the threshold at 36 megawatts." },
+    source: { name: "WRVO", url: "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill" }
+  },
+  {
     id: "nl-2026-12-meta-glasses", date: "2026-12-24", region: "europe", category: "enforcement", importance: 2,
     title: { ko: "네덜란드 법원, 메타 카메라 안경 판매 금지·AI 학습 이용 금지 결정", en: "Dutch court bans sales of Meta camera glasses and their use for AI training" },
     summary: { ko: "암스테르담 지방법원은 12월 24일 Offlimits·The Firewall 재단과 소비자단체 Consumentenbond가 낸 가처분 사건에서, 카메라가 달린 메타 스마트 안경을 네덜란드에서 즉시 판매하지 못하게 하고 네덜란드 거주자를 찍은 녹화물을 AI 모델 학습에 쓰지 말라고 명령했습니다. 법원은 주변 사람이 모르게 촬영돼 개인정보가 대규모로 침해될 위험을 근거로 들었고, 위반 시 하루 10만 유로의 강제금을 정했습니다. 메타는 항소하겠다고 밝혔습니다.", en: "On 24 December the Amsterdam District Court, in summary proceedings brought by the Offlimits and The Firewall foundations and the consumer group Consumentenbond, ordered Meta to stop offering its camera-equipped smart glasses in the Netherlands with immediate effect and barred it from using recordings of people in the Netherlands to train AI models. The court pointed to the risk of large-scale privacy violations from filming bystanders without their knowledge and set penalties of €100,000 per day for non-compliance; Meta said it will appeal." },
