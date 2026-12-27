@@ -633,15 +633,17 @@ window.TRACKER_REGULATIONS = [
       { date: "2025-10-22", ko: "초안 공개", en: "Draft published" },
       { date: "2025-11-05", ko: "AI 거버넌스 가이드라인 발표", en: "AI Governance Guidelines released" },
       { date: "2026-02-10", ko: "개정 규칙 고시", en: "Amendment notified" },
-      { date: "2026-02-20", ko: "시행", en: "In force" }
+      { date: "2026-02-20", ko: "시행", en: "In force" },
+      { date: "2026-12-24", ko: "전자정보기술부, AI 규제 프레임워크 협의안 공개", en: "MeitY publishes consultation paper on a regulatory framework for AI" }
     ],
     latest: {
-      ko: "고시 후 시행까지 10일밖에 없어 플랫폼들이 급히 대응했습니다. 별도의 포괄적 AI법은 아직 없습니다.",
-      en: "Platforms had only ten days between notification and enforcement. India still has no comprehensive AI law."
+      ko: "별도의 포괄적 AI법은 아직 없습니다. 전자정보기술부는 2026년 12월 24일 자 협의안을 내고 기존 법 집행, 부문별 규제, 별도 AI법 등 선택지에 대해 의견을 묻고 있습니다(협의안상 마감 2027년 1월 15일, MyGov 포털 표시 1월 31일).",
+      en: "India still has no comprehensive AI law. In a consultation paper dated 24 December 2026, MeitY is asking for views on options ranging from enforcing existing laws to sector rules or a dedicated AI law (the paper's deadline is 15 January 2027; the MyGov portal shows 31 January)."
     },
     sources: [
       { name: "Hogan Lovells — India labelling and takedown", url: "https://www.hoganlovells.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content" },
-      { name: "Bar & Bench — IT Rules amended", url: "https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced" }
+      { name: "Bar & Bench — IT Rules amended", url: "https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced" },
+      { name: "MeitY — AI regulatory framework consultation paper (24 Dec 2026)", url: "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf" }
     ]
   },
 
@@ -1024,15 +1026,17 @@ window.TRACKER_REGULATIONS = [
       { date: "2026-05-14", ko: "SB 26-189 서명, 구법 폐지·대체", en: "SB 26-189 signed, repealing and replacing the old law" },
       { date: "2026-12-09", ko: "법무부, 세부 규칙 최종본 제출", en: "Department of Law files final implementing rules" },
       { date: "2026-12-11", ko: "법무장관, 시행 후 첫 3개월 집행 유예 방침 발표", en: "Attorney General says the ADMT Act will not be enforced for its first three months" },
+      { date: "2026-12-23", ko: "미 연방 법무부, 구법(SB 24-205) 소송 자진 취하", en: "US Justice Department voluntarily dismisses its suit against the old law (SB 24-205)" },
       { date: "2027-01-01", ko: "새 법 시행", en: "New law takes effect" },
       { date: "2027-01-14", ko: "세부 규칙 시행 (예상)", en: "Implementing rules take effect (expected)" }
     ],
     latest: {
-      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했고, 법무장관은 12월 11일 시행 후 첫 3개월 동안은 집행하지 않겠다고 밝혔습니다.",
-      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026, and on 11 December the Attorney General said the ADMT Act will not be enforced for its first three months."
+      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했고, 법무장관은 12월 11일 시행 후 첫 3개월 동안은 집행하지 않겠다고 밝혔습니다. 미 연방 법무부는 12월 23일 구법 폐지를 이유로 소송을 취하했지만, 향후 소송 가능성은 열어 두었습니다.",
+      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026, and on 11 December the Attorney General said the ADMT Act will not be enforced for its first three months. On 23 December the US Justice Department dropped its suit because the old law had been repealed, but kept the option to sue again."
     },
     sources: [
       { name: "Colorado Attorney General — rulemaking", url: "https://coag.gov/ai/" },
+      { name: "US DOJ — suit dismissed (23 Dec 2026)", url: "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law" },
       { name: "Ogletree — rules take effect 14 Jan 2027 amid AG concerns (Dec 2026)", url: "https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/" },
       { name: "Colorado General Assembly — SB 26-189", url: "https://leg.colorado.gov/bills/SB26-189" },
       { name: "Covington — Colorado ADMT rules (Dec 2026)", url: "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/" },

@@ -6,13 +6,36 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Trump refuses to sign AI chip export-control bill but will let it become law</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-chip-export</link>
+      <guid isPermaLink="false">us-2026-12-chip-export</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>On 27 December President Trump said he would not sign the Export Controls Modernization Act of 2026, calling it unnecessary and harmful to relations with China, but that he would let it become law without his signature rather than veto it. The act requires exported advanced AI chips to carry location verification or other safeguards against diversion, makes the administration notify Congress when certain chip sales to China are approved, bans sales of Nvidia's Blackwell chips to China and raises penalties for export-control violations.</p><p>Source: <a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇮🇳 India's IT ministry opens consultation on a regulatory framework for AI</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/in-2026-12-consultation</link>
+      <guid isPermaLink="false">in-2026-12-consultation</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>India IT Rules Amendment 2026 (Synthetically Generated Information)</category>
+      <description><![CDATA[<p>In a consultation paper dated 24 December, India's Ministry of Electronics and IT (MeitY) asks 26 questions, including whether existing laws are enough to deal with AI risks or whether a dedicated AI law or sector rules are needed. Topics include how duties are split across the AI value chain, AI agents, pre-release testing of frontier models and the role of an AI Safety Institute; the paper says it is not a final government decision. It sets a comment deadline of 15 January 2027, while the MyGov portal shows 31 January.</p><p>Source: <a href="https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf">MeitY — Consultation paper (PDF)</a></p>]]></description>
+    </item>
     <item>
       <title>Dutch court bans sales of Meta camera glasses and their use for AI training</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/nl-2026-12-meta-glasses</link>
       <guid isPermaLink="false">nl-2026-12-meta-glasses</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>On 24 December the Amsterdam District Court, in summary proceedings brought by the Offlimits and The Firewall foundations and the consumer group Consumentenbond, ordered Meta to stop offering its camera-equipped smart glasses in the Netherlands with immediate effect and barred it from using recordings of people in the Netherlands to train AI models. The court pointed to the risk of large-scale privacy violations from filming bystanders without their knowledge and set penalties of €100,000 per day for non-compliance; Meta said it will appeal.</p><p>Source: <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 US Justice Department drops its suit against Colorado's old AI law</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-12-doj-drop</link>
+      <guid isPermaLink="false">us-co-2026-12-doj-drop</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Colorado Automated Decision-Making Technology Act (SB 26-189)</category>
+      <description><![CDATA[<p>On 23 December the Justice Department voluntarily dismissed the complaint it had filed in xAI's case after Colorado repealed its old AI Act (SB 24-205) with its 'algorithmic discrimination' provisions; xAI has also dropped its suit. The dismissal is without prejudice, and the Department said it will keep watching state efforts to regulate AI. The replacement ADMT Act takes effect on 1 January 2027.</p><p>Source: <a href="https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law">US Department of Justice</a></p>]]></description>
     </item>
     <item>
       <title>🇺🇸 White House AI task force tells agencies to use existing laws against AI risks</title>
@@ -366,29 +389,6 @@
       <guid isPermaLink="false">jp-2026-07-appi</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>AI development that counts as producing statistics can use shared personal data without consent, subject to conditions such as public notice and a written agreement. Administrative fines based on the gains from a violation are introduced for the first time. Most changes apply within two years.</p><p>Source: <a href="https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/">個人情報保護委員会</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇳 China's rules on human-like AI interaction services take effect</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-07-anthro</link>
-      <guid isPermaLink="false">cn-2026-07-anthro</guid>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
-      <category>Interim Measures for Generative AI Services</category>
-      <description><![CDATA[<p>The interim measures, issued on 10 April by the CAC and four other agencies, require providers to manage safety, protect minors, older users and personal information, and carry out security assessments.</p><p>Source: <a href="https://www.news.cn/politics/20260410/bc2a2172b4d64a539cf253e75044b494/c.html">Xinhua</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇯🇵 Japan adopts its second AI Basic Plan</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-plan2</link>
-      <guid isPermaLink="false">jp-2026-07-plan2</guid>
-      <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
-      <category>Japan AI Promotion Act</category>
-      <description><![CDATA[<p>The plan centres on AI transformation and trustworthy AI as levers for national competitiveness.</p><p>Source: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
-    </item>
-    <item>
-      <title>EDPB adopts draft guidelines on web scraping for generative AI and on anonymisation</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-edpb</link>
-      <guid isPermaLink="false">eu-2026-07-edpb</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>The drafts say GDPR applies when scraped web data includes personal data, with no general exemption for sensitive data. The consultation closed on 30 October; the guidelines are not final.</p><p>Source: <a href="https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en">EDPB</a></p>]]></description>
     </item>
   </channel>
 </rss>

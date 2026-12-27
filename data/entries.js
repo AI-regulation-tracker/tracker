@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-25",
+  lastUpdated: "2026-12-28",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -14,6 +14,7 @@ window.TRACKER_META = {
     { date: "2027-01-08", reg: "eu-ai-act", label: { ko: "EU AI법 신규 금지 조항 지침 초안 의견 마감", en: "Comments close on EU draft guidelines for the new AI Act bans" } },
     { date: "2027-01-14", reg: "us-co-admt", label: { ko: "콜로라도 ADMT·챗봇 세부 규칙 시행 (예상)", en: "Colorado ADMT and chatbot rules take effect (expected)" } },
     { date: "2027-01-15", reg: "eu-ai-act", label: { ko: "EU 기본권 영향평가 양식 초안 의견 마감", en: "Comments close on EU draft fundamental rights impact assessment template" } },
+    { date: "2027-01-15", reg: "in-it-rules-sgi", label: { ko: "인도 AI 규제 프레임워크 협의안 의견 마감 (MyGov 포털은 1월 31일로 표시, 확정 전)", en: "Comments close on India's AI regulatory framework consultation paper (MyGov portal shows 31 Jan; TBC)" } },
     { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Korea AI Basic Act fine grace period expected to end (extension under review; TBC)" } },
     { date: "2027-01-26", reg: "uk-approach", label: { ko: "영국 AI 챗봇 온라인안전법 적용안 의견 마감", en: "UK consultation on AI chatbots and the Online Safety Act closes" } },
     { date: "2027-03-01", reg: "vn-ai-law", label: { ko: "베트남 기존 고위험 AI 의무 준수 기한 (의료·교육·금융 제외)", en: "Vietnam deadline for existing high-risk AI (outside healthcare, education and finance)" } },
@@ -28,6 +29,24 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "us-2026-12-chip-export", date: "2026-12-27", region: "americas", category: "law", importance: 2,
+    title: { ko: "트럼프, AI 칩 수출통제 강화법에 서명 거부…서명 없이 법률로 성립시키기로", en: "Trump refuses to sign AI chip export-control bill but will let it become law" },
+    summary: { ko: "트럼프 대통령은 12월 27일 의회를 통과한 '2026 수출통제 현대화법'이 불필요하고 대중국 관계를 해친다며 서명하지 않겠다고 밝혔지만, 거부권은 행사하지 않고 서명 없이 법률이 되도록 두겠다고 했습니다. 이 법은 수출되는 첨단 AI 칩에 위치 확인 기술 등 우회 수출 방지 장치를 요구하고, 대중국 칩 판매 승인 시 의회 통보를 의무화하며, 엔비디아 블랙웰 칩의 중국 판매를 금지하고 수출통제 위반 처벌을 강화합니다.", en: "On 27 December President Trump said he would not sign the Export Controls Modernization Act of 2026, calling it unnecessary and harmful to relations with China, but that he would let it become law without his signature rather than veto it. The act requires exported advanced AI chips to carry location verification or other safeguards against diversion, makes the administration notify Congress when certain chip sales to China are approved, bans sales of Nvidia's Blackwell chips to China and raises penalties for export-control violations." },
+    source: { name: "CNBC", url: "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" }
+  },
+  {
+    id: "in-2026-12-consultation", date: "2026-12-24", reg: "in-it-rules-sgi", region: "asia", category: "policy", importance: 2,
+    title: { ko: "인도 전자정보기술부, AI 규제 프레임워크 협의안 공개", en: "India's IT ministry opens consultation on a regulatory framework for AI" },
+    summary: { ko: "인도 전자정보기술부(MeitY)는 12월 24일 자 협의안에서 기존 법으로 AI 위험에 충분히 대응할 수 있는지, 별도 AI법이나 부문별 규제가 필요한지 등을 26개 질문으로 묻고 있습니다. AI 가치사슬 전반의 책임 분담, AI 에이전트, 프런티어 모델 출시 전 평가, AI 안전연구소의 역할 등이 쟁점이며, 정부의 최종 결정이 아니라는 점을 문서에 밝혔습니다. 협의안은 2027년 1월 15일까지 의견을 받는다고 적었지만 MyGov 포털은 1월 31일로 표시하고 있습니다.", en: "In a consultation paper dated 24 December, India's Ministry of Electronics and IT (MeitY) asks 26 questions, including whether existing laws are enough to deal with AI risks or whether a dedicated AI law or sector rules are needed. Topics include how duties are split across the AI value chain, AI agents, pre-release testing of frontier models and the role of an AI Safety Institute; the paper says it is not a final government decision. It sets a comment deadline of 15 January 2027, while the MyGov portal shows 31 January." },
+    source: { name: "MeitY — Consultation paper (PDF)", url: "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf" }
+  },
+  {
+    id: "us-co-2026-12-doj-drop", date: "2026-12-23", reg: "us-co-admt", region: "americas", category: "enforcement", importance: 2,
+    title: { ko: "미 법무부, 콜로라도 구 AI법 소송 취하", en: "US Justice Department drops its suit against Colorado's old AI law" },
+    summary: { ko: "법무부는 12월 23일 콜로라도가 '알고리즘 차별' 조항을 담은 구 AI법(SB 24-205)을 폐지했다는 이유로 xAI 소송에 참가해 제기했던 소를 자진 취하했고, xAI도 소송을 취하했습니다. 취하는 향후 소송을 막지 않는 방식이며, 법무부는 주의 AI 규제를 계속 지켜보겠다고 밝혔습니다. 대체 입법인 ADMT법은 2027년 1월 1일 시행됩니다.", en: "On 23 December the Justice Department voluntarily dismissed the complaint it had filed in xAI's case after Colorado repealed its old AI Act (SB 24-205) with its 'algorithmic discrimination' provisions; xAI has also dropped its suit. The dismissal is without prejudice, and the Department said it will keep watching state efforts to regulate AI. The replacement ADMT Act takes effect on 1 January 2027." },
+    source: { name: "US Department of Justice", url: "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law" }
+  },
   {
     id: "nl-2026-12-meta-glasses", date: "2026-12-24", region: "europe", category: "enforcement", importance: 2,
     title: { ko: "네덜란드 법원, 메타 카메라 안경 판매 금지·AI 학습 이용 금지 결정", en: "Dutch court bans sales of Meta camera glasses and their use for AI training" },

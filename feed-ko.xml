@@ -6,13 +6,36 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>트럼프, AI 칩 수출통제 강화법에 서명 거부…서명 없이 법률로 성립시키기로</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-chip-export</link>
+      <guid isPermaLink="false">us-2026-12-chip-export</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>트럼프 대통령은 12월 27일 의회를 통과한 '2026 수출통제 현대화법'이 불필요하고 대중국 관계를 해친다며 서명하지 않겠다고 밝혔지만, 거부권은 행사하지 않고 서명 없이 법률이 되도록 두겠다고 했습니다. 이 법은 수출되는 첨단 AI 칩에 위치 확인 기술 등 우회 수출 방지 장치를 요구하고, 대중국 칩 판매 승인 시 의회 통보를 의무화하며, 엔비디아 블랙웰 칩의 중국 판매를 금지하고 수출통제 위반 처벌을 강화합니다.</p><p>출처: <a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html">CNBC</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇮🇳 인도 전자정보기술부, AI 규제 프레임워크 협의안 공개</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/in-2026-12-consultation</link>
+      <guid isPermaLink="false">in-2026-12-consultation</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>인도 IT 규칙 개정 2026 (합성 생성 정보)</category>
+      <description><![CDATA[<p>인도 전자정보기술부(MeitY)는 12월 24일 자 협의안에서 기존 법으로 AI 위험에 충분히 대응할 수 있는지, 별도 AI법이나 부문별 규제가 필요한지 등을 26개 질문으로 묻고 있습니다. AI 가치사슬 전반의 책임 분담, AI 에이전트, 프런티어 모델 출시 전 평가, AI 안전연구소의 역할 등이 쟁점이며, 정부의 최종 결정이 아니라는 점을 문서에 밝혔습니다. 협의안은 2027년 1월 15일까지 의견을 받는다고 적었지만 MyGov 포털은 1월 31일로 표시하고 있습니다.</p><p>출처: <a href="https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf">MeitY — Consultation paper (PDF)</a></p>]]></description>
+    </item>
     <item>
       <title>네덜란드 법원, 메타 카메라 안경 판매 금지·AI 학습 이용 금지 결정</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/nl-2026-12-meta-glasses</link>
       <guid isPermaLink="false">nl-2026-12-meta-glasses</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>암스테르담 지방법원은 12월 24일 Offlimits·The Firewall 재단과 소비자단체 Consumentenbond가 낸 가처분 사건에서, 카메라가 달린 메타 스마트 안경을 네덜란드에서 즉시 판매하지 못하게 하고 네덜란드 거주자를 찍은 녹화물을 AI 모델 학습에 쓰지 말라고 명령했습니다. 법원은 주변 사람이 모르게 촬영돼 개인정보가 대규모로 침해될 위험을 근거로 들었고, 위반 시 하루 10만 유로의 강제금을 정했습니다. 메타는 항소하겠다고 밝혔습니다.</p><p>출처: <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 미 법무부, 콜로라도 구 AI법 소송 취하</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-co-2026-12-doj-drop</link>
+      <guid isPermaLink="false">us-co-2026-12-doj-drop</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>콜로라도 자동화 의사결정 기술법 (SB 26-189)</category>
+      <description><![CDATA[<p>법무부는 12월 23일 콜로라도가 '알고리즘 차별' 조항을 담은 구 AI법(SB 24-205)을 폐지했다는 이유로 xAI 소송에 참가해 제기했던 소를 자진 취하했고, xAI도 소송을 취하했습니다. 취하는 향후 소송을 막지 않는 방식이며, 법무부는 주의 AI 규제를 계속 지켜보겠다고 밝혔습니다. 대체 입법인 ADMT법은 2027년 1월 1일 시행됩니다.</p><p>출처: <a href="https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law">US Department of Justice</a></p>]]></description>
     </item>
     <item>
       <title>🇺🇸 백악관 AI 태스크포스, 기존 법으로 AI 위험 단속하라는 메모 발표</title>
@@ -366,29 +389,6 @@
       <guid isPermaLink="false">jp-2026-07-appi</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>통계 작성에 해당하는 AI 개발이라면 공표와 서면 합의 등의 조건 아래 동의 없이 개인정보를 제공받을 수 있습니다. 위반으로 얻은 이익만큼 물리는 과징금 제도도 처음 도입되며, 대부분 공포 후 2년 안에 시행됩니다.</p><p>출처: <a href="https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/">個人情報保護委員会</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇨🇳 중국, 사람처럼 대화하는 AI 서비스 관리 규정 시행</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-07-anthro</link>
-      <guid isPermaLink="false">cn-2026-07-anthro</guid>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
-      <category>생성형 AI 서비스 관리 잠정 방법</category>
-      <description><![CDATA[<p>국가인터넷정보판공실 등 5개 부처가 4월 10일 공포한 잠정 규정으로, 제공자에게 안전 관리와 미성년자·고령자·개인정보 보호, 안전 평가 등을 요구합니다.</p><p>출처: <a href="https://www.news.cn/politics/20260410/bc2a2172b4d64a539cf253e75044b494/c.html">Xinhua</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇯🇵 일본, 제2차 AI 기본계획 각의 결정</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-plan2</link>
-      <guid isPermaLink="false">jp-2026-07-plan2</guid>
-      <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
-      <category>일본 AI 추진법 (AI 관련 기술 연구개발·활용 추진법)</category>
-      <description><![CDATA[<p>'AI 전환(AX)'과 신뢰할 수 있는 AI로 국가 경쟁력을 높이겠다는 방향을 제시했습니다.</p><p>출처: <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_eng_20260714.pdf">Cabinet Office (Japan)</a></p>]]></description>
-    </item>
-    <item>
-      <title>EDPB, 생성형 AI 웹 스크래핑·익명화 지침 초안 채택</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-edpb</link>
-      <guid isPermaLink="false">eu-2026-07-edpb</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>개인정보가 포함된 웹 자료를 AI 학습용으로 수집할 때도 GDPR이 적용되며, 민감정보에는 일반적인 예외가 없다고 밝혔습니다. 의견 수렴은 10월 30일 끝났고, 아직 최종본은 아닙니다.</p><p>출처: <a href="https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en">EDPB</a></p>]]></description>
     </item>
   </channel>
 </rss>
