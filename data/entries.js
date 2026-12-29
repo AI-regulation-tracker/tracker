@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-28",
+  lastUpdated: "2026-12-30",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -29,6 +29,19 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "cn-2026-12-ai-law-draft", date: "2026-12-28", reg: "cn-genai-measures", region: "asia", category: "law", importance: 3,
+    title: { ko: "중국, 첫 포괄적 'AI법' 초안 전인대 상무위원회 1차 심의 착수", en: "China sends its first comprehensive AI law to the top legislature for a first reading" },
+    summary: { ko: "국무원이 제출한 '인공지능법' 초안이 12월 28일 개막한 제14기 전인대 상무위원회 제26차 회의에서 1차 심의에 들어갔습니다. 신화통신에 따르면 초안은 6개 장 81개 조로 AI 발전·거버넌스·국제협력을 다루며, 분야·등급별로 차등 규제하는 체계를 도입하고 안전 의무를 다하지 않은 경우의 법적 책임을 정합니다. 초안 전문은 아직 공개되지 않았고, 1차 심의만으로는 법이 되지 않습니다.", en: "A draft Artificial Intelligence Law submitted by the State Council went to its first reading at the 26th session of the 14th NPC Standing Committee, which opened on 28 December. According to Xinhua, the draft has 81 articles in six chapters covering AI development, governance and international cooperation; it sets up a tiered, category-based regulatory system and legal liability for failing to meet safety obligations. The full text has not been published, and a first reading does not make it law." },
+    impact: { ko: "중국에서 AI 서비스를 제공하는 기업은 지금은 생성형 AI 잠정 방법과 AI 생성물 표시 규정을 계속 지키면서, 초안 공개와 의견수렴 일정을 지켜봐야 합니다.", en: "Companies offering AI services in China must keep complying with the generative AI measures and labelling rules for now, and should watch for publication of the draft text and any comment period." },
+    source: { name: "China Daily Asia (Xinhua)", url: "https://www.chinadailyasia.com/hk/article/644870" }
+  },
+  {
+    id: "kr-2026-12-pipc-agentic", date: "2026-12-28", region: "asia", category: "guidance", importance: 2,
+    title: { ko: "개인정보위, 'AI 에이전트' 첫 개인정보 처리 안내서 발표", en: "Korea's privacy regulator issues its first guide on personal data and AI agents" },
+    summary: { ko: "개인정보보호위원회는 12월 28일 '에이전틱 AI 개인정보 처리 안내서'를 내고, AI 에이전트가 스스로 작업하더라도 처리 목적과 범위를 실질적으로 정하는 운영 사업자가 개인정보처리자로서 보호 책임을 진다고 밝혔습니다. 에이전트는 작업에 필요한 정보만 쓰고, 이용자가 에이전트가 기억한 정보를 보고 고치고 지울 수 있어야 하며, 결제나 대량 삭제처럼 되돌리기 어려운 작업은 미리 이용자 의사를 확인하도록 권고했습니다. 새 법적 의무를 만드는 것은 아니지만 현행 개인정보 보호법에 근거한 원칙이며, 해외 사업자에게도 적용됩니다.", en: "On 28 December the Personal Information Protection Commission published a guide on personal data processing by agentic AI. It says the company that in practice decides the purpose and scope of processing is the data controller even when an agent acts on its own. Agents should use only the data a task needs, users should be able to view, edit and delete what an agent remembers, and the user's intent should be confirmed before hard-to-reverse actions such as payments or mass deletion. The guide creates no new legal duties but applies principles of the current Personal Information Protection Act, including to foreign providers." },
+    source: { name: "이투데이", url: "https://www.etoday.co.kr/news/view/2665819" }
+  },
   {
     id: "us-2026-12-chip-export", date: "2026-12-27", region: "americas", category: "law", importance: 2,
     title: { ko: "트럼프, AI 칩 수출통제 강화법에 서명 거부…서명 없이 법률로 성립시키기로", en: "Trump refuses to sign AI chip export-control bill but will let it become law" },

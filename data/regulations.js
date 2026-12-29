@@ -357,14 +357,17 @@ window.TRACKER_REGULATIONS = [
       { date: "2023-08-15", ko: "시행", en: "Take effect" },
       { date: "2026-01-01", ko: "관련 법: AI 조항(제20조)을 신설한 개정 사이버보안법 시행", en: "Related: amended Cybersecurity Law with a new AI article (Art. 20) takes effect" },
       { date: "2026-05-08", ko: "AI 에이전트 시행 의견 발표 (정책 문서)", en: "Policy opinions on AI agents issued" },
-      { date: "2026-07-15", ko: "관련 규정: 사람처럼 대화하는 AI 서비스 잠정 규정 시행", en: "Related: interim measures on human-like AI interaction services take effect" }
+      { date: "2026-07-15", ko: "관련 규정: 사람처럼 대화하는 AI 서비스 잠정 규정 시행", en: "Related: interim measures on human-like AI interaction services take effect" },
+      { date: "2026-12-28", ko: "관련 입법: 포괄적 '인공지능법' 초안(6개 장 81개 조) 전인대 상무위원회 1차 심의", en: "Related: draft comprehensive Artificial Intelligence Law (81 articles, six chapters) gets first reading at the NPC Standing Committee" }
     ],
     latest: {
-      ko: "알고리즘 추천 규정(2022), 딥합성 규정(2023), AI 생성물 표시 규정(2025)과 함께 중국 AI 규제 체계의 축을 이룹니다.",
-      en: "Forms the core of China's AI rulebook together with the algorithmic recommendation (2022), deep synthesis (2023) and AI labelling (2025) rules."
+      ko: "알고리즘 추천 규정(2022), 딥합성 규정(2023), AI 생성물 표시 규정(2025)과 함께 중국 AI 규제 체계의 축을 이룹니다. 2026년 12월 28일 분야·등급별 차등 규제와 안전 의무 위반 책임을 담은 포괄적 '인공지능법' 초안이 전인대 상무위원회 1차 심의에 들어갔으며, 전문은 아직 공개되지 않았습니다.",
+      en: "Forms the core of China's AI rulebook together with the algorithmic recommendation (2022), deep synthesis (2023) and AI labelling (2025) rules. On 28 December 2026 a draft comprehensive Artificial Intelligence Law, with tiered, category-based regulation and liability for failing safety obligations, went to its first reading at the NPC Standing Committee; the full text is not yet public."
     },
     sources: [
       { name: "FPF — Interim Measures analysis", url: "https://fpf.org/blog/chinas-interim-measures-for-the-management-of-generative-ai-services/" },
+      { name: "Reuters via Yahoo Finance — Draft AI bill first review (2026-12-28)", url: "https://ca.finance.yahoo.com/news/china-submits-draft-ai-bill-022846266.html" },
+      { name: "China Daily Asia — Top legislature mulls draft AI law", url: "https://www.chinadailyasia.com/hk/article/644870" },
       { name: "CMS — Framework regulations on generative AI", url: "https://cms.law/en/chn/publication/china-promulgated-framework-regulations-on-generative-artificial-intelligence" }
     ]
   },

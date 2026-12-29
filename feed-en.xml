@@ -6,7 +6,22 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇨🇳 China sends its first comprehensive AI law to the top legislature for a first reading</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-12-ai-law-draft</link>
+      <guid isPermaLink="false">cn-2026-12-ai-law-draft</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Interim Measures for Generative AI Services</category>
+      <description><![CDATA[<p>A draft Artificial Intelligence Law submitted by the State Council went to its first reading at the 26th session of the 14th NPC Standing Committee, which opened on 28 December. According to Xinhua, the draft has 81 articles in six chapters covering AI development, governance and international cooperation; it sets up a tiered, category-based regulatory system and legal liability for failing to meet safety obligations. The full text has not been published, and a first reading does not make it law.</p><p><b>Why it matters:</b> Companies offering AI services in China must keep complying with the generative AI measures and labelling rules for now, and should watch for publication of the draft text and any comment period.</p><p>Source: <a href="https://www.chinadailyasia.com/hk/article/644870">China Daily Asia (Xinhua)</a></p>]]></description>
+    </item>
+    <item>
+      <title>Korea's privacy regulator issues its first guide on personal data and AI agents</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-12-pipc-agentic</link>
+      <guid isPermaLink="false">kr-2026-12-pipc-agentic</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p>On 28 December the Personal Information Protection Commission published a guide on personal data processing by agentic AI. It says the company that in practice decides the purpose and scope of processing is the data controller even when an agent acts on its own. Agents should use only the data a task needs, users should be able to view, edit and delete what an agent remembers, and the user's intent should be confirmed before hard-to-reverse actions such as payments or mass deletion. The guide creates no new legal duties but applies principles of the current Personal Information Protection Act, including to foreign providers.</p><p>Source: <a href="https://www.etoday.co.kr/news/view/2665819">이투데이</a></p>]]></description>
+    </item>
     <item>
       <title>Trump refuses to sign AI chip export-control bill but will let it become law</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-chip-export</link>
@@ -374,21 +389,6 @@
       <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
       <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
       <description><![CDATA[<p>Promotion provisions — public-sector AI adoption, support for AI-vulnerable groups, rules for AI research institutes — took effect with the revised decree.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇪🇺 EU Commission issues final guidelines on AI transparency duties (Article 50)</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-art50guide</link>
-      <guid isPermaLink="false">eu-2026-07-art50guide</guid>
-      <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
-      <category>EU Artificial Intelligence Act</category>
-      <description><![CDATA[<p>They explain who must disclose chatbots and label deepfakes and AI-generated content, and how. The companion code of practice was assessed as an adequate way to comply, though signing up is voluntary.</p><p>Source: <a href="https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content">European Commission</a></p>]]></description>
-    </item>
-    <item>
-      <title>Japan promulgates privacy law reform: consent exception for AI development, new fines</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/jp-2026-07-appi</link>
-      <guid isPermaLink="false">jp-2026-07-appi</guid>
-      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>AI development that counts as producing statistics can use shared personal data without consent, subject to conditions such as public notice and a written agreement. Administrative fines based on the gains from a violation are introduced for the first time. Most changes apply within two years.</p><p>Source: <a href="https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/">個人情報保護委員会</a></p>]]></description>
     </item>
   </channel>
 </rss>
