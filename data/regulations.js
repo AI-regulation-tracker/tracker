@@ -767,13 +767,12 @@ window.TRACKER_REGULATIONS = [
     flag: "🇺🇸",
     region: "americas",
     jurisdiction: { ko: "미국 뉴욕주", en: "New York, US" },
-    status: "phased",
+    status: "inforce",
     type: { ko: "주법", en: "State law" },
     name: { ko: "뉴욕 RAISE법 (책임 있는 AI 안전·교육법)", en: "New York RAISE Act (Responsible AI Safety and Education Act)" },
     authority: { ko: "뉴욕주 금융서비스국(DFS) 산하 신설 감독기구", en: "New oversight office within the NY Department of Financial Services" },
     enacted: "2025-12-19",
     inForce: "2027-01-01",
-    nextDate: { date: "2027-01-01", label: { ko: "시행", en: "Takes effect" } },
     summary: {
       ko: "프런티어 AI 모델 개발사에 안전 프레임워크 공개, 투명성 보고, 사고 보고를 요구하는 뉴욕주 법입니다. 2026년 3월 개정으로 캘리포니아 SB 53과 유사한 구조가 되었고, 2027년 1월 1일 시행됩니다.",
       en: "A New York law requiring frontier AI developers to publish safety frameworks, issue transparency reports and report incidents. A March 2026 amendment aligned it closely with California's SB 53; it takes effect on 1 January 2027."
@@ -807,8 +806,8 @@ window.TRACKER_REGULATIONS = [
       { date: "2027-01-01", ko: "시행", en: "Takes effect" }
     ],
     latest: {
-      ko: "시행을 앞두고 있으며, 연방 선점 논의의 주요 대상 중 하나입니다.",
-      en: "About to take effect, and one of the state laws at the centre of the federal preemption debate."
+      ko: "2027년 1월 1일 시행됐으며, 연방 선점 논의의 주요 대상 중 하나입니다. 미 하원 에너지·상무위원회는 2027년 2월 9일 프런티어 AI 기업 CEO 청문회를 엽니다.",
+      en: "In force since 1 January 2027, and one of the state laws at the centre of the federal preemption debate. The House Energy and Commerce Committee holds a hearing with frontier AI CEOs on 9 February 2027."
     },
     sources: [
       { name: "NY Governor — RAISE Act signing", url: "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models" },
@@ -881,7 +880,7 @@ window.TRACKER_REGULATIONS = [
     authority: { ko: "일리노이주 법무장관, 주 비상관리청", en: "Illinois Attorney General; Illinois Emergency Management Agency" },
     enacted: "2026-07-06",
     inForce: "2027-01-01",
-    nextDate: { date: "2027-01-01", label: { ko: "시행", en: "Takes effect" } },
+    nextDate: { date: "2028-01-01", label: { ko: "프레임워크·독립 감사 의무 시작", en: "Framework and independent-audit duties begin" } },
     summary: {
       ko: "프런티어 AI 개발사에 안전 프레임워크 공개와 사고 신고를 요구하는 주법으로, 미국에서 처음으로 대형 개발사의 독립 외부 감사를 의무화했습니다. 캘리포니아 SB 53, 뉴욕 RAISE법과 구조가 비슷합니다.",
       en: "A state law requiring frontier AI developers to publish safety frameworks and report incidents, and the first in the US to require independent audits of large developers. It resembles California's SB 53 and New York's RAISE Act."
@@ -916,8 +915,8 @@ window.TRACKER_REGULATIONS = [
       { date: "2028-01-01", ko: "프레임워크·독립 감사 의무 시작", en: "Framework and independent-audit duties begin" }
     ],
     latest: {
-      ko: "2027년 1월 1일 시행을 앞두고 있으며, 핵심인 독립 감사 의무는 1년 뒤인 2028년부터 시작됩니다.",
-      en: "The law takes effect on 1 January 2027; its main novelty, the independent audit, starts a year later."
+      ko: "2027년 1월 1일 시행됐으며, 핵심인 독립 감사 의무는 1년 뒤인 2028년부터 시작됩니다.",
+      en: "The law took effect on 1 January 2027; its main novelty, the independent audit, starts a year later."
     },
     sources: [
       { name: "Illinois General Assembly — Public Act 104-0538", url: "https://ilga.gov/documents/legislation/PublicActs/104/104-0538.htm" },
@@ -938,7 +937,7 @@ window.TRACKER_REGULATIONS = [
     authority: { ko: "코네티컷주 법무장관", en: "Connecticut Attorney General" },
     enacted: "2026-06-02",
     inForce: "2026-10-01",
-    nextDate: { date: "2027-01-01", label: { ko: "AI 동반자 챗봇 의무 적용", en: "AI companion rules apply" } },
+    nextDate: { date: "2027-10-01", label: { ko: "고용 결정용 AI 의무 적용", en: "Employment-decision duties apply" } },
     summary: {
       ko: "AI 동반자 챗봇, 고용 결정용 AI, 프런티어 개발사 내부고발자 보호를 한 법에 담은 코네티컷주의 종합법입니다. 조항별로 2026년 10월부터 2028년까지 단계적으로 적용됩니다.",
       en: "A broad Connecticut law covering AI companion chatbots, AI in employment decisions and whistleblowers at frontier developers. Its parts apply in stages from October 2026 to 2028."
@@ -973,8 +972,8 @@ window.TRACKER_REGULATIONS = [
       { date: "2028-01-01", ko: "소셜미디어 미성년자 보호 규칙 적용", en: "Social media rules for minors apply" }
     ],
     latest: {
-      ko: "첫 조항은 2026년 10월부터 시행 중이며, 다음 주요 일정은 2027년 1월 1일 AI 동반자 챗봇 의무입니다.",
-      en: "The first provisions have applied since October 2026; the AI companion rules are next, on 1 January 2027."
+      ko: "첫 조항은 2026년 10월부터 시행 중이며, AI 동반자 챗봇 의무는 2027년 1월 1일부터 적용됩니다. 다음은 2027년 10월 1일 고용 결정용 AI 의무입니다.",
+      en: "The first provisions have applied since October 2026 and the AI companion rules since 1 January 2027; the employment-decision duties follow on 1 October 2027."
     },
     sources: [
       { name: "Connecticut Governor — Public Act 26-15", url: "https://portal.ct.gov/governor/news/press-releases/2026/06-2026/governor-lamont-signs-legislation-establishing-youth-online-safety-protections?language=en_US" },
@@ -987,13 +986,13 @@ window.TRACKER_REGULATIONS = [
     flag: "🇺🇸",
     region: "americas",
     jurisdiction: { ko: "미국 콜로라도주", en: "Colorado, US" },
-    status: "phased",
+    status: "inforce",
     type: { ko: "주법", en: "State law" },
     name: { ko: "콜로라도 자동화 의사결정 기술법 (SB 26-189)", en: "Colorado Automated Decision-Making Technology Act (SB 26-189)" },
     authority: { ko: "콜로라도주 법무장관", en: "Colorado Attorney General" },
     enacted: "2026-05-14",
     inForce: "2027-01-01",
-    nextDate: { date: "2027-01-01", label: { ko: "시행", en: "Takes effect" } },
+    nextDate: { date: "2027-01-14", label: { ko: "세부 규칙 시행 (예상)", en: "Implementing rules take effect (expected)" } },
     summary: {
       ko: "미국 최초의 포괄적 주 AI법이었던 2024년 콜로라도 AI법은 시행 직전 폐지되었고, 범위를 크게 줄인 새 법으로 대체되었습니다. 새 법은 고용·주거·교육 등 '중대한 결정'에 쓰이는 자동화 의사결정 기술만 규율합니다.",
       en: "Colorado's 2024 AI Act — the first comprehensive state AI law — was repealed just before it took effect and replaced with a much narrower law covering only automated decision-making technology used in 'consequential decisions' such as jobs, housing and education."
@@ -1034,8 +1033,8 @@ window.TRACKER_REGULATIONS = [
       { date: "2027-01-14", ko: "세부 규칙 시행 (예상)", en: "Implementing rules take effect (expected)" }
     ],
     latest: {
-      ko: "FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했고, 법무장관은 12월 11일 시행 후 첫 3개월 동안은 집행하지 않겠다고 밝혔습니다. 미 연방 법무부는 12월 23일 구법 폐지를 이유로 소송을 취하했지만, 향후 소송 가능성은 열어 두었습니다.",
-      en: "The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026, and on 11 December the Attorney General said the ADMT Act will not be enforced for its first three months. On 23 December the US Justice Department dropped its suit because the old law had been repealed, but kept the option to sue again."
+      ko: "새 ADMT법은 2027년 1월 1일 시행됐습니다. FTC는 개정 후에도 충분하지 않다는 입장을 밝혔고, 콜로라도는 연방 선점 논쟁의 대표 사례가 되었습니다. 주 법무부는 2026년 12월 9일 세부 규칙 최종본을 제출했고, 법무장관은 12월 11일 시행 후 첫 3개월 동안은 집행하지 않겠다고 밝혔습니다. 미 연방 법무부는 12월 23일 구법 폐지를 이유로 소송을 취하했지만, 향후 소송 가능성은 열어 두었습니다.",
+      en: "The new ADMT Act took effect on 1 January 2027. The FTC has said even the narrowed law goes too far, making Colorado a test case in the federal preemption fight. The state filed its final implementing rules on 9 December 2026, and on 11 December the Attorney General said the ADMT Act will not be enforced for its first three months. On 23 December the US Justice Department dropped its suit because the old law had been repealed, but kept the option to sue again."
     },
     sources: [
       { name: "Colorado Attorney General — rulemaking", url: "https://coag.gov/ai/" },
@@ -1202,7 +1201,8 @@ window.TRACKER_REGULATIONS = [
     timeline: [
       { date: "2024-05-17", ko: "각료위원회 채택", en: "Adopted by the Committee of Ministers" },
       { date: "2024-09-05", ko: "서명 개방 (빌뉴스)", en: "Opened for signature in Vilnius" },
-      { date: "2026-05-15", ko: "EU 비준 (EU AI법으로 이행)", en: "EU ratifies, implementing through the EU AI Act" }
+      { date: "2026-05-15", ko: "EU 비준 (EU AI법으로 이행)", en: "EU ratifies, implementing through the EU AI Act" },
+      { date: "2026-12-11", ko: "알바니아 비준", en: "Albania ratifies" }
     ],
     latest: {
       ko: "발효하려면 5개국(유럽평의회 회원국 3개국 이상) 비준이 필요하며, 최근 확인 기준 아직 발효 전입니다.",
@@ -1210,7 +1210,8 @@ window.TRACKER_REGULATIONS = [
     },
     sources: [
       { name: "Council of Europe — Framework Convention", url: "https://www.coe.int/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence" },
-      { name: "Council of Europe — EU ratification", url: "https://www.coe.int/en/web/artificial-intelligence/-/european-union-ratifies-the-council-of-europe-framework-convention-on-artificial-intelligence" }
+      { name: "Council of Europe — EU ratification", url: "https://www.coe.int/en/web/artificial-intelligence/-/european-union-ratifies-the-council-of-europe-framework-convention-on-artificial-intelligence" },
+      { name: "Council of Europe Treaty Office — December changes", url: "https://www.coe.int/web/conventions/December" }
     ]
   }
 ];

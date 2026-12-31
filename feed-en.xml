@@ -6,7 +6,23 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>The latest changes in AI laws, guidance and enforcement worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇺🇸 New York's RAISE Act, Illinois' AI Safety Measures Act, Colorado's ADMT Act and other state AI laws take effect on 1 January</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2027-01-state-laws</link>
+      <guid isPermaLink="false">us-2027-01-state-laws</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>New York RAISE Act (Responsible AI Safety and Education Act)</category>
+      <description><![CDATA[<p>On 1 January 2027 New York's RAISE Act and Illinois' AI Safety Measures Act took effect, requiring frontier AI developers to publish safety frameworks and report incidents, among other duties; Illinois' independent audits start in 2028. The same day Colorado's ADMT Act, covering automated decision-making technology used in consequential decisions such as jobs, housing, education and lending, and Connecticut's rules for AI companion chatbots began to apply. Colorado's Attorney General has said the ADMT Act will not be enforced for its first three months.</p><p><b>Why it matters:</b> Frontier AI developers serving New York or Illinois, especially large developers with over $500 million in revenue, need published frameworks and incident reporting in place, and companies using ADMT for consequential decisions in Colorado need notice, explanation and human-review procedures.</p><p>Source: <a href="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027">Wiley — RAISE Act takes effect 1 January 2027</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 US House Energy and Commerce Committee sets 9 February hearing with five frontier AI CEOs</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-house-hearing</link>
+      <guid isPermaLink="false">us-2026-12-house-hearing</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Executive Order 14365: National Policy Framework for AI</category>
+      <description><![CDATA[<p>On 29 December Frank Pallone, the incoming chair of the House Energy and Commerce Committee, announced that the committee will hold a hearing on 9 February 2027 with the CEOs of Anthropic, Google and Alphabet, Meta, OpenAI and SpaceX. Pallone said Congress should set rules for AI and that he hopes these companies will take part. A hearing does not make law, but it will signal where federal AI legislation and the debate over pre-empting state laws are heading.</p><p>Source: <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos">House Energy and Commerce Committee Democrats</a></p>]]></description>
+    </item>
     <item>
       <title>🇨🇳 China sends its first comprehensive AI law to the top legislature for a first reading</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-12-ai-law-draft</link>
@@ -373,22 +389,6 @@
       <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
       <category>EU Artificial Intelligence Act</category>
       <description><![CDATA[<p>Chatbot disclosure and deepfake labelling now apply, and enforcement powers over general-purpose AI models are live. High-risk duties were postponed by the Omnibus.</p><p><b>Why it matters:</b> Anyone running a chatbot or publishing AI-generated content in the EU must now meet the disclosure and labelling duties, and general-purpose AI model providers face real enforcement.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇪🇺 EU Digital Omnibus on AI in force: high-risk duties pushed to 2027–2028</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-omnibus</link>
-      <guid isPermaLink="false">eu-2026-07-omnibus</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
-      <category>EU Artificial Intelligence Act</category>
-      <description><![CDATA[<p>Stand-alone high-risk AI rules now apply from 2 December 2027 and product-embedded ones from 2 August 2028. A ban on sexual deepfakes was also added.</p><p><b>Why it matters:</b> High-risk compliance gets one to two more years, but the duties themselves are unchanged — a reason to re-plan, not to stop preparing.</p><p>Source: <a href="https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes">Orrick</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇰🇷 Amended Korean AI Basic Act applies: procurement preference and AI product confirmation</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-07-amended</link>
-      <guid isPermaLink="false">kr-2026-07-amended</guid>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
-      <category>AI Basic Act (Framework Act on AI Development and Trust)</category>
-      <description><![CDATA[<p>Promotion provisions — public-sector AI adoption, support for AI-vulnerable groups, rules for AI research institutes — took effect with the revised decree.</p><p>Source: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
     </item>
   </channel>
 </rss>

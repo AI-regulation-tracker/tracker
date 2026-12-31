@@ -6,7 +6,23 @@
     <atom:link href="https://ai-regulation-tracker.github.io/tracker/feed-ko.xml" rel="self" type="application/rss+xml"/>
     <description>세계 AI 법·가이드라인·집행의 최신 변화.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>🇺🇸 뉴욕 RAISE법·일리노이 AI 안전조치법·콜로라도 ADMT법 등 미국 주 AI법 1월 1일 일제히 시행</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2027-01-state-laws</link>
+      <guid isPermaLink="false">us-2027-01-state-laws</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>뉴욕 RAISE법 (책임 있는 AI 안전·교육법)</category>
+      <description><![CDATA[<p>2027년 1월 1일 뉴욕 RAISE법과 일리노이 AI 안전조치법이 시행돼 프런티어 AI 개발사에 안전 프레임워크 공개와 사고 보고 등의 의무가 생겼고, 일리노이의 독립 감사 의무는 2028년부터 적용됩니다. 같은 날 고용·주거·교육·금융 등 중대한 결정에 쓰이는 자동화 의사결정 기술(ADMT)을 규율하는 콜로라도 ADMT법과 코네티컷의 AI 동반자 챗봇 의무도 적용되기 시작했습니다. 콜로라도 법무장관은 시행 후 첫 3개월 동안은 ADMT법을 집행하지 않겠다고 밝힌 바 있습니다.</p><p><b>왜 중요한가:</b> 뉴욕·일리노이에서 모델을 제공하는 프런티어 AI 개발사(특히 매출 5억 달러 초과 대형 개발사)는 프레임워크 공개와 사고 보고 체계를 갖춰야 하고, 콜로라도에서 중대한 결정에 ADMT를 쓰는 기업은 사전 고지·설명·재검토 절차를 마련해야 합니다.</p><p>출처: <a href="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027">Wiley — RAISE Act takes effect 1 January 2027</a></p>]]></description>
+    </item>
+    <item>
+      <title>🇺🇸 미 하원 에너지·상무위원회, 2월 9일 프런티어 AI 기업 CEO 5명 청문회 개최</title>
+      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/us-2026-12-house-hearing</link>
+      <guid isPermaLink="false">us-2026-12-house-hearing</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>행정명령 14365호: 국가 AI 정책 프레임워크</category>
+      <description><![CDATA[<p>차기 하원 에너지·상무위원장인 프랭크 펄론 의원은 12월 29일 위원회가 2027년 2월 9일 앤트로픽, 구글·알파벳, 메타, 오픈AI, 스페이스X의 CEO가 출석하는 청문회를 연다고 발표했습니다. 펄론 의원은 의회가 AI 규칙을 정해야 하며 이들 기업이 그 과정에 참여하기를 바란다고 밝혔습니다. 청문회 자체가 법을 만드는 것은 아니지만, 연방 AI 입법과 주법 선점 논의의 흐름을 보여 줄 자리입니다.</p><p>출처: <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos">House Energy and Commerce Committee Democrats</a></p>]]></description>
+    </item>
     <item>
       <title>🇨🇳 중국, 첫 포괄적 'AI법' 초안 전인대 상무위원회 1차 심의 착수</title>
       <link>https://ai-regulation-tracker.github.io/tracker/#/updates/cn-2026-12-ai-law-draft</link>
@@ -373,22 +389,6 @@
       <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
       <category>EU 인공지능법 (AI Act)</category>
       <description><![CDATA[<p>챗봇 고지, 딥페이크 표시 의무가 적용되고 범용 AI 모델에 대한 집행 권한이 가동됐습니다. 고위험 AI 의무는 옴니버스로 연기되었습니다.</p><p><b>왜 중요한가:</b> EU에서 챗봇을 운영하거나 생성형 콘텐츠를 배포하는 기업은 지금부터 고지·표시 의무를 지켜야 하며, 범용 AI 모델 제공자는 실제 집행을 받을 수 있습니다.</p><p>출처: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇪🇺 EU 'AI 디지털 옴니버스' 발효: 고위험 의무 2027~2028년으로 연기</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/eu-2026-07-omnibus</link>
-      <guid isPermaLink="false">eu-2026-07-omnibus</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
-      <category>EU 인공지능법 (AI Act)</category>
-      <description><![CDATA[<p>단독형 고위험 AI는 2027년 12월 2일, 제품 내장형은 2028년 8월 2일부터 적용됩니다. 성적 딥페이크 금지도 추가되었습니다.</p><p><b>왜 중요한가:</b> 고위험 AI 의무 준비 기간이 1~2년 늘어났지만 의무 내용 자체는 그대로이므로, 준비를 멈추기보다 일정을 다시 잡는 계기로 보는 것이 맞습니다.</p><p>출처: <a href="https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes">Orrick</a></p>]]></description>
-    </item>
-    <item>
-      <title>🇰🇷 개정 AI기본법 시행: 공공조달 우대, AI 제품·서비스 확인제</title>
-      <link>https://ai-regulation-tracker.github.io/tracker/#/updates/kr-2026-07-amended</link>
-      <guid isPermaLink="false">kr-2026-07-amended</guid>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
-      <category>인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 (AI기본법)</category>
-      <description><![CDATA[<p>공공 분야 AI 도입 촉진, AI 취약계층 지원, AI연구소 설립 요건 등 진흥 조항이 시행령과 함께 시행되었습니다.</p><p>출처: <a href="https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=223727">법률신문 (화우)</a></p>]]></description>
     </item>
   </channel>
 </rss>

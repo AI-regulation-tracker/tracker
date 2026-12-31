@@ -3,7 +3,7 @@
 // region (europe | asia | americas | intl), category (law | guidance | enforcement | policy),
 // importance (1-3), title {ko,en}, summary {ko,en}, source {name,url}
 window.TRACKER_META = {
-  lastUpdated: "2026-12-30",
+  lastUpdated: "2027-01-01",
   deadlines: [
     { date: "2027-01-01", reg: "us-ny-raise", label: { ko: "뉴욕 RAISE법 시행", en: "New York RAISE Act takes effect" } },
     { date: "2027-01-01", reg: "us-co-admt", label: { ko: "콜로라도 ADMT법 시행", en: "Colorado ADMT Act takes effect" } },
@@ -17,6 +17,7 @@ window.TRACKER_META = {
     { date: "2027-01-15", reg: "in-it-rules-sgi", label: { ko: "인도 AI 규제 프레임워크 협의안 의견 마감 (MyGov 포털은 1월 31일로 표시, 확정 전)", en: "Comments close on India's AI regulatory framework consultation paper (MyGov portal shows 31 Jan; TBC)" } },
     { date: "2027-01-22", reg: "kr-ai-basic-act", label: { ko: "한국 AI기본법 과태료 계도기간 종료 예상 (연장 검토 중, 확정 전)", en: "Korea AI Basic Act fine grace period expected to end (extension under review; TBC)" } },
     { date: "2027-01-26", reg: "uk-approach", label: { ko: "영국 AI 챗봇 온라인안전법 적용안 의견 마감", en: "UK consultation on AI chatbots and the Online Safety Act closes" } },
+    { date: "2027-02-09", label: { ko: "미 하원 에너지·상무위원회, AI 기업 CEO 청문회", en: "US House Energy and Commerce hearing with AI company CEOs" } },
     { date: "2027-03-01", reg: "vn-ai-law", label: { ko: "베트남 기존 고위험 AI 의무 준수 기한 (의료·교육·금융 제외)", en: "Vietnam deadline for existing high-risk AI (outside healthcare, education and finance)" } },
     { date: "2027-03-09", label: { ko: "한국 개인정보 보호법 AI 개발 특례 시행", en: "Korea's PIPA exception for AI development takes effect" } },
     { date: "2027-04-21", reg: "kr-ai-basic-act", label: { ko: "개정 AI기본법 시행: 공공 재원 학습데이터 제공 의무", en: "Korea: duty to share publicly funded AI training data applies" } },
@@ -29,6 +30,19 @@ window.TRACKER_META = {
   ]
 };
 window.TRACKER_ENTRIES = [
+  {
+    id: "us-2027-01-state-laws", date: "2027-01-01", reg: "us-ny-raise", region: "americas", category: "law", importance: 3,
+    title: { ko: "뉴욕 RAISE법·일리노이 AI 안전조치법·콜로라도 ADMT법 등 미국 주 AI법 1월 1일 일제히 시행", en: "New York's RAISE Act, Illinois' AI Safety Measures Act, Colorado's ADMT Act and other state AI laws take effect on 1 January" },
+    summary: { ko: "2027년 1월 1일 뉴욕 RAISE법과 일리노이 AI 안전조치법이 시행돼 프런티어 AI 개발사에 안전 프레임워크 공개와 사고 보고 등의 의무가 생겼고, 일리노이의 독립 감사 의무는 2028년부터 적용됩니다. 같은 날 고용·주거·교육·금융 등 중대한 결정에 쓰이는 자동화 의사결정 기술(ADMT)을 규율하는 콜로라도 ADMT법과 코네티컷의 AI 동반자 챗봇 의무도 적용되기 시작했습니다. 콜로라도 법무장관은 시행 후 첫 3개월 동안은 ADMT법을 집행하지 않겠다고 밝힌 바 있습니다.", en: "On 1 January 2027 New York's RAISE Act and Illinois' AI Safety Measures Act took effect, requiring frontier AI developers to publish safety frameworks and report incidents, among other duties; Illinois' independent audits start in 2028. The same day Colorado's ADMT Act, covering automated decision-making technology used in consequential decisions such as jobs, housing, education and lending, and Connecticut's rules for AI companion chatbots began to apply. Colorado's Attorney General has said the ADMT Act will not be enforced for its first three months." },
+    impact: { ko: "뉴욕·일리노이에서 모델을 제공하는 프런티어 AI 개발사(특히 매출 5억 달러 초과 대형 개발사)는 프레임워크 공개와 사고 보고 체계를 갖춰야 하고, 콜로라도에서 중대한 결정에 ADMT를 쓰는 기업은 사전 고지·설명·재검토 절차를 마련해야 합니다.", en: "Frontier AI developers serving New York or Illinois, especially large developers with over $500 million in revenue, need published frameworks and incident reporting in place, and companies using ADMT for consequential decisions in Colorado need notice, explanation and human-review procedures." },
+    source: { name: "Wiley — RAISE Act takes effect 1 January 2027", url: "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027" }
+  },
+  {
+    id: "us-2026-12-house-hearing", date: "2026-12-29", reg: "us-eo-14365", region: "americas", category: "policy", importance: 2,
+    title: { ko: "미 하원 에너지·상무위원회, 2월 9일 프런티어 AI 기업 CEO 5명 청문회 개최", en: "US House Energy and Commerce Committee sets 9 February hearing with five frontier AI CEOs" },
+    summary: { ko: "차기 하원 에너지·상무위원장인 프랭크 펄론 의원은 12월 29일 위원회가 2027년 2월 9일 앤트로픽, 구글·알파벳, 메타, 오픈AI, 스페이스X의 CEO가 출석하는 청문회를 연다고 발표했습니다. 펄론 의원은 의회가 AI 규칙을 정해야 하며 이들 기업이 그 과정에 참여하기를 바란다고 밝혔습니다. 청문회 자체가 법을 만드는 것은 아니지만, 연방 AI 입법과 주법 선점 논의의 흐름을 보여 줄 자리입니다.", en: "On 29 December Frank Pallone, the incoming chair of the House Energy and Commerce Committee, announced that the committee will hold a hearing on 9 February 2027 with the CEOs of Anthropic, Google and Alphabet, Meta, OpenAI and SpaceX. Pallone said Congress should set rules for AI and that he hopes these companies will take part. A hearing does not make law, but it will signal where federal AI legislation and the debate over pre-empting state laws are heading." },
+    source: { name: "House Energy and Commerce Committee Democrats", url: "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos" }
+  },
   {
     id: "cn-2026-12-ai-law-draft", date: "2026-12-28", reg: "cn-genai-measures", region: "asia", category: "law", importance: 3,
     title: { ko: "중국, 첫 포괄적 'AI법' 초안 전인대 상무위원회 1차 심의 착수", en: "China sends its first comprehensive AI law to the top legislature for a first reading" },
